@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Previsão de falhas de localização · Clístenes Bento</title>
+  <meta name="description" content="Código do artigo da especialização em IA Aplicada da UFPR (2026). Compara Random Forest, SVM, MLP e XGBoost para prever falhas de localização em robôs…">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Previsão de falhas de localização · Clístenes Bento">
+  <meta property="og:description" content="Código do artigo da especialização em IA Aplicada da UFPR (2026). Compara Random Forest, SVM, MLP e XGBoost para prever falhas de localização em robôs…">
+  <meta property="og:image" content="https://hobbies-prof-bento.github.io/projetos/falhas-de-localizacao/img/00.jpg">
+  <meta property="og:url" content="https://hobbies-prof-bento.github.io/projetos/falhas-de-localizacao/">
+  <link rel="canonical" href="https://hobbies-prof-bento.github.io/projetos/falhas-de-localizacao/">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="marca" href="../../" aria-label="Clístenes Bento, página inicial">
+        <img src="../../img/favicon.svg" alt="" width="28" height="28"> Clístenes Bento
+      </a>
+      <nav aria-label="Seções do site"><ul class="menu"><li><a href="../../#sobre">Sobre</a></li><li><a href="../../#projetos">Projetos</a></li><li><a href="../../#jogos">Jogos</a></li><li><a href="../../#palestras">Palestras</a></li><li><a href="../../#cursos">Cursos e vídeos</a></li><li><a href="../../#contato" class="menu-destaque">Contato</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="projeto">
+    <p class="trilha"><a href="../../#projetos">← Todos os projetos</a></p>
+
+    <section class="proj-topo" aria-labelledby="titulo-projeto">
+      <div class="galeria">
+        <a class="galeria-principal" href="img/00.jpg" data-i="0" id="foto-link">
+          <img id="foto" src="img/00.jpg" alt="Gráfico de barras com o F1-score de quatro modelos, com o Random Forest à frente" width="1200" height="1059">
+          <span class="ampliar" aria-hidden="true">Ampliar</span>
+        </a>
+        <p class="galeria-legenda" id="foto-legenda">Gráfico de barras com o F1-score de quatro modelos, com o Random Forest à frente</p>
+        <ul class="miniaturas" aria-label="Fotos do projeto"><li><a class="mini" href="img/00.jpg" data-i="0" aria-label="Foto 1 de 5: Gráfico de barras com o F1-score de quatro modelos, com o Random Forest à frente" aria-current="true"><img src="img/00-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/01.jpg" data-i="1" aria-label="Foto 2 de 5: F1-score dos quatro modelos"><img src="img/01-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/02.jpg" data-i="2" aria-label="Foto 3 de 5: Tempo de treino dos quatro modelos"><img src="img/02-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/03.jpg" data-i="3" aria-label="Foto 4 de 5: As seis etapas do experimento"><img src="img/03-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/04.jpg" data-i="4" aria-label="Foto 5 de 5: Tabela com F1, AUC-ROC e tempo de treino"><img src="img/04-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li></ul>
+      </div>
+      <div class="proj-info">
+        <p class="selos-proj"><span class="estado estado-ok">Concluído</span></p>
+        <h1 id="titulo-projeto">Previsão de falhas de localização</h1>
+
+        <p class="lead">Código do artigo da especialização em IA Aplicada da UFPR (2026). Compara Random Forest, SVM, MLP e XGBoost para prever falhas de localização em robôs móveis, com dados de LiDAR e das partículas do AMCL. O Random Forest teve o melhor F1 (0,9604) e o XGBoost chegou perto (0,9516), treinando em 2,35 segundos.</p>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/ml-localization-failure-prediction">Ver no GitHub</a><a class="botao" href="https://cmaker.com.br/projetos/hub/?r=projeto/machine-learning-para-prever-quando-o-robo-vai-se-perder">Ver no Hub CMaker</a></p>
+      </div>
+    </section>
+
+    <div class="proj-corpo">
+      <div class="proj-principal">
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (5)</button></div>
+
+        <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
+          <h2 class="titulo-painel">Sobre o projeto</h2>
+          <div class="texto"><h3 class="sub">Detalhes técnicos</h3>
+<ul>
+<li>Python: pandas, scikit-learn, XGBoost, pyarrow, matplotlib e seaborn</li>
+<li>Dataset público Robot Localization Failure Prediction Dataset (Knitt et al., 2025): 417.185 amostras de 21 experimentos em 7 ambientes no NVIDIA Isaac Sim</li>
+<li>22 características estatísticas do LiDAR e das partículas do AMCL</li>
+<li>Validação cruzada estratificada em 5 partes e análise por tipo de ambiente e de obstáculo</li>
+<li>Roda local ou no Google Colab</li>
+</ul></div>
+
+        </section>
+
+        <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
+          <h2 class="titulo-painel">Materiais e equipamentos</h2>
+          <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th><th scope="col">Custo</th></tr></thead><tbody><tr><td>Robot Localization Failure Prediction Dataset (TUHH)</td><td>417.185 amostras</td><td>DOI 10.15480/882.15836, 21 experimentos no NVIDIA Isaac Sim</td><td>Gratuito</td></tr><tr><td>Python 3 com pandas, numpy, scikit-learn, xgboost, pyarrow, matplotlib e seaborn</td><td>1 ambiente</td><td>Bibliotecas abertas</td><td>Gratuito</td></tr></tbody></table></div>
+          <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Computador com Python 3 ou Google Colab</li></ul>
+        </section>
+        <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
+          <h2 class="titulo-painel">Galeria</h2>
+          <ul class="grade-fotos"><li><figure><a href="img/00.jpg" data-i="0"><img src="img/00-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Gráfico de barras com o F1-score de quatro modelos, com o Random Forest à frente<span class="tipo">Modelo 3D</span></figcaption></figure></li><li><figure><a href="img/01.jpg" data-i="1"><img src="img/01-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>F1-score dos quatro modelos<span class="tipo">Teste</span></figcaption></figure></li><li><figure><a href="img/02.jpg" data-i="2"><img src="img/02-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Tempo de treino dos quatro modelos<span class="tipo">Teste</span></figcaption></figure></li><li><figure><a href="img/03.jpg" data-i="3"><img src="img/03-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>As seis etapas do experimento<span class="tipo">Esquema</span></figcaption></figure></li><li><figure><a href="img/04.jpg" data-i="4"><img src="img/04-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Tabela com F1, AUC-ROC e tempo de treino<span class="tipo">Teste</span></figcaption></figure></li></ul>
+        </section>
+      </div>
+
+      <aside class="proj-lado" aria-label="Ficha técnica">
+        <section class="caixa-lado">
+          <h2>Ficha técnica</h2>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Concluído</dd></div><div><dt>Categoria</dt><dd>Pós-graduação</dd></div><div><dt>Instituição</dt><dd>UFPR (Especialização em Inteligência Artificial Aplicada)</dd></div><div><dt>Dificuldade</dt><dd>Avançado</dd></div></dl>
+          <h3 class="sub">Tecnologias</h3><ul class="chips"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>XGBoost</li><li>Google Colab</li></ul>
+        </section>
+        <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://github.com/Hobbies-Prof-Bento/ml-localization-failure-prediction">Código</a></li><li><a href="https://doi.org/10.15480/882.15836">Dataset</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/machine-learning-para-prever-quando-o-robo-vai-se-perder">Página no Hub CMaker</a></li></ul></section>
+        <section class="caixa-lado">
+          <h2>Equipe</h2>
+          <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+        </section>
+      </aside>
+    </div>
+
+    <nav class="proj-vizinhos" aria-label="Outros projetos"><a class="viz ant" href="../editor-de-mapas-ros/"><small>Projeto anterior</small>Editor de mapas para ROS</a><a class="viz prox" href="../mandacaia/"><small>Próximo projeto</small>Mandaçaia</a></nav>
+  </main>
+
+  <dialog class="caixa-foto" id="caixa-foto" aria-label="Foto ampliada">
+    <figure>
+      <img id="caixa-img" src="img/00.jpg" alt="">
+      <figcaption id="caixa-leg"></figcaption>
+    </figure>
+    <div class="caixa-botoes">
+      <button type="button" class="botao" id="caixa-ant">Anterior</button>
+      <button type="button" class="botao" id="caixa-prox">Próxima</button>
+      <button type="button" class="botao botao-principal" id="caixa-fechar">Fechar</button>
+    </div>
+  </dialog>
+
+  <footer class="rodape">
+    <p>Clístenes Grizafis Bento · São José dos Pinhais (PR) · <a href="../../#projetos">Todos os projetos</a></p>
+  </footer>
+  <script>window.FOTOS=[{"src": "img/00.jpg", "leg": "Gráfico de barras com o F1-score de quatro modelos, com o Random Forest à frente", "w": 1200, "h": 1059}, {"src": "img/01.jpg", "leg": "F1-score dos quatro modelos", "w": 1280, "h": 720}, {"src": "img/02.jpg", "leg": "Tempo de treino dos quatro modelos", "w": 1280, "h": 720}, {"src": "img/03.jpg", "leg": "As seis etapas do experimento", "w": 1280, "h": 720}, {"src": "img/04.jpg", "leg": "Tabela com F1, AUC-ROC e tempo de treino", "w": 1280, "h": 720}];</script>
+  <script src="../../js/projeto.js" defer></script>
+</body>
+</html>

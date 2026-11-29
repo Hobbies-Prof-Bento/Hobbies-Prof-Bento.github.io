@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MetaBee Lab e curso de ROS 2 · Clístenes Bento</title>
+  <meta name="description" content="Laboratório online de robótica com ROS 2 Humble que roda direto no navegador, sem instalar nada. Cada aluno tem login próprio e encontra quatro terminais,…">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="MetaBee Lab e curso de ROS 2 · Clístenes Bento">
+  <meta property="og:description" content="Laboratório online de robótica com ROS 2 Humble que roda direto no navegador, sem instalar nada. Cada aluno tem login próprio e encontra quatro terminais,…">
+  <meta property="og:image" content="https://hobbies-prof-bento.github.io/projetos/metabee-lab/img/00.jpg">
+  <meta property="og:url" content="https://hobbies-prof-bento.github.io/projetos/metabee-lab/">
+  <link rel="canonical" href="https://hobbies-prof-bento.github.io/projetos/metabee-lab/">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="marca" href="../../" aria-label="Clístenes Bento, página inicial">
+        <img src="../../img/favicon.svg" alt="" width="28" height="28"> Clístenes Bento
+      </a>
+      <nav aria-label="Seções do site"><ul class="menu"><li><a href="../../#sobre">Sobre</a></li><li><a href="../../#projetos">Projetos</a></li><li><a href="../../#jogos">Jogos</a></li><li><a href="../../#palestras">Palestras</a></li><li><a href="../../#cursos">Cursos e vídeos</a></li><li><a href="../../#contato" class="menu-destaque">Contato</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="projeto">
+    <p class="trilha"><a href="../../#projetos">← Todos os projetos</a></p>
+
+    <section class="proj-topo" aria-labelledby="titulo-projeto">
+      <div class="galeria">
+        <a class="galeria-principal" href="img/00.jpg" data-i="0" id="foto-link">
+          <img id="foto" src="img/00.jpg" alt="O MetaBee Lab, laboratório de ROS 2 que roda no navegador" width="1200" height="1059">
+          <span class="ampliar" aria-hidden="true">Ampliar</span>
+        </a>
+        <p class="galeria-legenda" id="foto-legenda">O MetaBee Lab, laboratório de ROS 2 que roda no navegador</p>
+        <ul class="miniaturas" aria-label="Fotos do projeto"><li><a class="mini" href="img/00.jpg" data-i="0" aria-label="Foto 1 de 5: O MetaBee Lab, laboratório de ROS 2 que roda no navegador" aria-current="true"><img src="img/00-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/01.jpg" data-i="1" aria-label="Foto 2 de 5: Laboratório aberto: simulador, visualizador do robô e quatro terminais com ROS 2 Humble"><img src="img/01-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/02.jpg" data-i="2" aria-label="Foto 3 de 5: Robô chegou ao alvo navegando com o Nav2"><img src="img/02-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/03.jpg" data-i="3" aria-label="Foto 4 de 5: Camadas no visualizador: mapa, LiDAR, odometria e partículas do AMCL"><img src="img/03-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/04.jpg" data-i="4" aria-label="Foto 5 de 5: Montador de robô com cinemática Ackermann (carro)"><img src="img/04-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li></ul>
+      </div>
+      <div class="proj-info">
+        <p class="selos-proj"><span class="estado estado-dev">Em uso</span></p>
+        <h1 id="titulo-projeto">MetaBee Lab e curso de ROS 2</h1>
+        <p class="subtitulo">Laboratório de ROS 2 no navegador, com curso de robótica móvel</p>
+        <p class="lead">Laboratório online de robótica com ROS 2 Humble que roda direto no navegador, sem instalar nada. Cada aluno tem login próprio e encontra quatro terminais, editor de código, um visualizador no estilo RViz e o simulador SimulaBee. Junto vem o curso de robótica móvel da MetaBee, com 16 módulos: 4 de nivelamento (Linux, Python e C++) e 12 de robótica, até a navegação autônoma com SLAM, AMCL e Nav2.</p>
+        <p class="acoes"><a class="botao botao-principal" href="https://lab.plataforma-metabee.com.br">Abrir o laboratório</a><a class="botao" href="https://www.youtube.com/watch?v=2xNlvILXcco">Assistir ao vídeo</a></p>
+      </div>
+    </section>
+
+    <div class="proj-corpo">
+      <div class="proj-principal">
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (5)</button></div>
+
+        <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
+          <h2 class="titulo-painel">Sobre o projeto</h2>
+          <div class="texto"><h3 class="sub">O que tem no laboratório</h3>
+<ul>
+<li>Mundo real (simulador SimulaBee): o robô, as paredes e o alvo, com tempo, colisões e bateria</li>
+<li>Percepção do robô (estilo RViz): o mapa e as camadas que o robô enxerga, como LiDAR, odometria, partículas do AMCL e o plano do Nav2</li>
+<li>Quatro terminais independentes com ROS 2 Humble, já com um workspace pronto</li>
+<li>Editor de código para escrever os nós</li>
+<li>Montador de robô: escolha a cinemática (diferencial, Ackermann, mecanum ou omnidirecional) e as medidas</li>
+<li>Login individual para cada aluno</li>
+</ul>
+<h3 class="sub">Como funciona</h3>
+<ol>
+<li>O aluno recebe o login e abre o laboratório no navegador</li>
+<li>Escreve os nós no editor e roda no terminal (colcon build, ros2 topic list...)</li>
+<li>Vê o robô se mexer no simulador e os dados chegarem no visualizador</li>
+<li>Mapeia o ambiente com SLAM, se localiza com AMCL e manda o robô até o alvo com o Nav2</li>
+</ol>
+<h3 class="sub">O curso de robótica</h3>
+<ul>
+<li>16 módulos: 4 de nivelamento (Linux, Python e C++) e 12 de robótica, do básico até a navegação autônoma</li>
+<li>Aulas em texto e imagem, sem videoaulas, praticadas no próprio laboratório</li>
+</ul></div>
+          <a class="video" href="https://www.youtube.com/watch?v=2xNlvILXcco"><img src="img/00-p.jpg" alt="" width="240" height="180"><span class="play" aria-hidden="true"></span><span class="video-txt"><b>Assistir ao vídeo</b><small>Abre no YouTube</small></span></a>
+        </section>
+
+        <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
+          <h2 class="titulo-painel">Materiais e equipamentos</h2>
+          <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th><th scope="col">Custo</th></tr></thead><tbody><tr><td>Computador com navegador</td><td>1</td><td>Não precisa instalar o ROS 2</td><td>—</td></tr><tr><td>Conexão com a internet</td><td>1</td><td>—</td><td>—</td></tr><tr><td>Acesso ao curso e ao laboratório</td><td>1</td><td>Login individual</td><td>Consultar a MetaBee</td></tr></tbody></table></div>
+          <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Computador com navegador e acesso à internet</li></ul>
+        </section>
+        <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
+          <h2 class="titulo-painel">Galeria</h2>
+          <ul class="grade-fotos"><li><figure><a href="img/00.jpg" data-i="0"><img src="img/00-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>O MetaBee Lab, laboratório de ROS 2 que roda no navegador<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/01.jpg" data-i="1"><img src="img/01-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Laboratório aberto: simulador, visualizador do robô e quatro terminais com ROS 2 Humble<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/02.jpg" data-i="2"><img src="img/02-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Robô chegou ao alvo navegando com o Nav2<span class="tipo">Teste</span></figcaption></figure></li><li><figure><a href="img/03.jpg" data-i="3"><img src="img/03-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Camadas no visualizador: mapa, LiDAR, odometria e partículas do AMCL<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/04.jpg" data-i="4"><img src="img/04-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Montador de robô com cinemática Ackermann (carro)<span class="tipo">Print de tela</span></figcaption></figure></li></ul>
+        </section>
+      </div>
+
+      <aside class="proj-lado" aria-label="Ficha técnica">
+        <section class="caixa-lado">
+          <h2>Ficha técnica</h2>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Concluído</dd></div><div><dt>Categoria</dt><dd>Empresa / Negócio</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Iniciante</dd></div></dl>
+          <h3 class="sub">Tecnologias</h3><ul class="chips"><li>ROS 2 Humble</li><li>Nav2</li><li>SLAM</li><li>AMCL</li><li>simulador SimulaBee</li><li>navegador web</li></ul>
+        </section>
+        <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://lab.plataforma-metabee.com.br">Laboratório</a></li><li><a href="https://www.youtube.com/watch?v=2xNlvILXcco">Vídeo do laboratório</a></li><li><a href="https://www.youtube.com/watch?v=SSdob6uewDM">Vídeo do curso</a></li></ul></section>
+        <section class="caixa-lado">
+          <h2>Equipe</h2>
+          <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+        </section>
+      </aside>
+    </div>
+
+    <nav class="proj-vizinhos" aria-label="Outros projetos"><a class="viz ant" href="../metabee-wifi-gateway/"><small>Projeto anterior</small>MetaBee WiFi Gateway</a><a class="viz prox" href="../jatai/"><small>Próximo projeto</small>Jataí</a></nav>
+  </main>
+
+  <dialog class="caixa-foto" id="caixa-foto" aria-label="Foto ampliada">
+    <figure>
+      <img id="caixa-img" src="img/00.jpg" alt="">
+      <figcaption id="caixa-leg"></figcaption>
+    </figure>
+    <div class="caixa-botoes">
+      <button type="button" class="botao" id="caixa-ant">Anterior</button>
+      <button type="button" class="botao" id="caixa-prox">Próxima</button>
+      <button type="button" class="botao botao-principal" id="caixa-fechar">Fechar</button>
+    </div>
+  </dialog>
+
+  <footer class="rodape">
+    <p>Clístenes Grizafis Bento · São José dos Pinhais (PR) · <a href="../../#projetos">Todos os projetos</a></p>
+  </footer>
+  <script>window.FOTOS=[{"src": "img/00.jpg", "leg": "O MetaBee Lab, laboratório de ROS 2 que roda no navegador", "w": 1200, "h": 1059}, {"src": "img/01.jpg", "leg": "Laboratório aberto: simulador, visualizador do robô e quatro terminais com ROS 2 Humble", "w": 1280, "h": 719}, {"src": "img/02.jpg", "leg": "Robô chegou ao alvo navegando com o Nav2", "w": 1280, "h": 719}, {"src": "img/03.jpg", "leg": "Camadas no visualizador: mapa, LiDAR, odometria e partículas do AMCL", "w": 1280, "h": 719}, {"src": "img/04.jpg", "leg": "Montador de robô com cinemática Ackermann (carro)", "w": 1280, "h": 719}];</script>
+  <script src="../../js/projeto.js" defer></script>
+</body>
+</html>

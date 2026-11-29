@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zen Button · Clístenes Bento</title>
+  <meta name="description" content="App Android que corta a internet só do WhatsApp com um toque no painel rápido. Nenhuma mensagem chega e nenhuma notificação aparece, enquanto o resto do…">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Zen Button · Clístenes Bento">
+  <meta property="og:description" content="App Android que corta a internet só do WhatsApp com um toque no painel rápido. Nenhuma mensagem chega e nenhuma notificação aparece, enquanto o resto do…">
+  <meta property="og:image" content="https://hobbies-prof-bento.github.io/projetos/zen-button/img/00.jpg">
+  <meta property="og:url" content="https://hobbies-prof-bento.github.io/projetos/zen-button/">
+  <link rel="canonical" href="https://hobbies-prof-bento.github.io/projetos/zen-button/">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="marca" href="../../" aria-label="Clístenes Bento, página inicial">
+        <img src="../../img/favicon.svg" alt="" width="28" height="28"> Clístenes Bento
+      </a>
+      <nav aria-label="Seções do site"><ul class="menu"><li><a href="../../#sobre">Sobre</a></li><li><a href="../../#projetos">Projetos</a></li><li><a href="../../#jogos">Jogos</a></li><li><a href="../../#palestras">Palestras</a></li><li><a href="../../#cursos">Cursos e vídeos</a></li><li><a href="../../#contato" class="menu-destaque">Contato</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="projeto">
+    <p class="trilha"><a href="../../#projetos">← Todos os projetos</a></p>
+
+    <section class="proj-topo" aria-labelledby="titulo-projeto">
+      <div class="galeria">
+        <a class="galeria-principal" href="img/00.jpg" data-i="0" id="foto-link">
+          <img id="foto" src="img/00.jpg" alt="Capa: a tela do app" width="1200" height="1059">
+          <span class="ampliar" aria-hidden="true">Ampliar</span>
+        </a>
+        <p class="galeria-legenda" id="foto-legenda">Capa: a tela do app</p>
+        <ul class="miniaturas" aria-label="Fotos do projeto"><li><a class="mini" href="img/00.jpg" data-i="0" aria-label="Foto 1 de 4: Capa: a tela do app" aria-current="true"><img src="img/00-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/01.jpg" data-i="1" aria-label="Foto 2 de 4: Tela principal do app"><img src="img/01-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/02.jpg" data-i="2" aria-label="Foto 3 de 4: Os atalhos no painel rápido do Android"><img src="img/02-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/03.jpg" data-i="3" aria-label="Foto 4 de 4: Página do app na Google Play, em acesso antecipado"><img src="img/03-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li></ul>
+      </div>
+      <div class="proj-info">
+        <p class="selos-proj"><span class="estado estado-venda">Acesso antecipado</span><span class="selo-proj">versão 1.0.0</span></p>
+        <h1 id="titulo-projeto">Zen Button</h1>
+        <p class="subtitulo">Um toque para silenciar o WhatsApp</p>
+        <p class="lead">App Android que corta a internet só do WhatsApp com um toque no painel rápido. Nenhuma mensagem chega e nenhuma notificação aparece, enquanto o resto do celular continua funcionando. Controla o WhatsApp e o WhatsApp Business separadamente e, ao liberar, as mensagens que ficaram paradas chegam. Funciona com uma VPN local no próprio aparelho, sem coletar dados nem usar servidores externos. Está em acesso antecipado na Google Play.</p>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/zen-button">Ver no GitHub</a><a class="botao" href="https://www.youtube.com/watch?v=0VyOzYt2l0I">Assistir ao vídeo</a></p>
+      </div>
+    </section>
+
+    <div class="proj-corpo">
+      <div class="proj-principal">
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (4)</button></div>
+
+        <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
+          <h2 class="titulo-painel">Sobre o projeto</h2>
+          <div class="texto"><h3 class="sub">Detalhes técnicos</h3>
+<ul>
+<li>App Android</li>
+<li>VPN local no próprio aparelho, sem servidor externo</li>
+<li>Atalhos no painel rápido: "Zen WhatsApp" e "Zen WA Business"</li>
+<li>Não coleta, não transmite e não guarda dados</li>
+<li>0,90 MB, classificação Livre na Google Play</li>
+</ul>
+<h3 class="sub">Arquivos</h3>
+<ul>
+<li>Código-fonte da versão 1.0.3 (projeto Android em Kotlin, compila com Gradle)</li>
+<li>Diagrama de como o bloqueio funciona</li>
+</ul>
+<h3 class="sub">Licença</h3>
+<p>Código sob licença MIT.</p></div>
+          <a class="video" href="https://www.youtube.com/watch?v=0VyOzYt2l0I"><img src="img/00-p.jpg" alt="" width="240" height="180"><span class="play" aria-hidden="true"></span><span class="video-txt"><b>Assistir ao vídeo</b><small>Abre no YouTube</small></span></a>
+        </section>
+
+        <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
+          <h2 class="titulo-painel">Materiais e equipamentos</h2>
+          <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th></tr></thead><tbody><tr><td>Celular Android</td><td>1 un</td><td>Android 7.0 ou superior (API 24), com WhatsApp ou WhatsApp Business</td></tr><tr><td>Computador</td><td>1 un</td><td>Windows, macOS ou Linux com JDK 17 e Android SDK, para compilar o app</td></tr></tbody></table></div>
+          <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Computador com JDK 17 e Android SDK (Android Studio opcional)</li><li>Celular Android para testes</li></ul>
+        </section>
+        <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
+          <h2 class="titulo-painel">Galeria</h2>
+          <ul class="grade-fotos"><li><figure><a href="img/00.jpg" data-i="0"><img src="img/00-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Capa: a tela do app<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/01.jpg" data-i="1"><img src="img/01-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Tela principal do app<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/02.jpg" data-i="2"><img src="img/02-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Os atalhos no painel rápido do Android<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/03.jpg" data-i="3"><img src="img/03-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Página do app na Google Play, em acesso antecipado<span class="tipo">Print de tela</span></figcaption></figure></li></ul>
+        </section>
+      </div>
+
+      <aside class="proj-lado" aria-label="Ficha técnica">
+        <section class="caixa-lado">
+          <h2>Ficha técnica</h2>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Em andamento</dd></div><div><dt>Versão</dt><dd>1.0.0</dd></div><div><dt>Categoria</dt><dd>Geral</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Intermediário</dd></div><div><dt>Licença</dt><dd>MIT</dd></div></dl>
+          <h3 class="sub">Tecnologias</h3><ul class="chips"><li>Android</li><li>VPN local (VpnService)</li></ul>
+        </section>
+        <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://www.youtube.com/watch?v=0VyOzYt2l0I">Vídeo</a></li><li><a href="https://www.youtube.com/shorts/GQmMgyOS0qg">Short</a></li><li><a href="https://hobbies-prof-bento.github.io/zen-button-privacy/">Política de privacidade</a></li><li><a href="https://forms.gle/GY1W6SYfpToyHQvFA">Acesso antecipado</a></li><li><a href="https://github.com/Hobbies-Prof-Bento/zen-button">Código-fonte</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/zen-button-um-toque-para-silenciar-o-whatsapp">Página no Hub CMaker</a></li></ul></section>
+        <section class="caixa-lado">
+          <h2>Equipe</h2>
+          <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+        </section>
+      </aside>
+    </div>
+
+    <nav class="proj-vizinhos" aria-label="Outros projetos"><a class="viz ant" href="../keyguard-caa/"><small>Projeto anterior</small>Keyguard para comunicação alternativa</a><a class="viz prox" href="../kidlock/"><small>Próximo projeto</small>KidLock</a></nav>
+  </main>
+
+  <dialog class="caixa-foto" id="caixa-foto" aria-label="Foto ampliada">
+    <figure>
+      <img id="caixa-img" src="img/00.jpg" alt="">
+      <figcaption id="caixa-leg"></figcaption>
+    </figure>
+    <div class="caixa-botoes">
+      <button type="button" class="botao" id="caixa-ant">Anterior</button>
+      <button type="button" class="botao" id="caixa-prox">Próxima</button>
+      <button type="button" class="botao botao-principal" id="caixa-fechar">Fechar</button>
+    </div>
+  </dialog>
+
+  <footer class="rodape">
+    <p>Clístenes Grizafis Bento · São José dos Pinhais (PR) · <a href="../../#projetos">Todos os projetos</a></p>
+  </footer>
+  <script>window.FOTOS=[{"src": "img/00.jpg", "leg": "Capa: a tela do app", "w": 1200, "h": 1059}, {"src": "img/01.jpg", "leg": "Tela principal do app", "w": 1280, "h": 720}, {"src": "img/02.jpg", "leg": "Os atalhos no painel rápido do Android", "w": 1280, "h": 720}, {"src": "img/03.jpg", "leg": "Página do app na Google Play, em acesso antecipado", "w": 1280, "h": 720}];</script>
+  <script src="../../js/projeto.js" defer></script>
+</body>
+</html>

@@ -1,62 +1,392 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tela incial</title>
-        <link href="css/style.css" rel="stylesheet">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Open+Sans:wght@300;400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
-        <script src="js/createjs.js"></script>
-        <script src="data/colisao_arvore.js"></script>
-        <script src="data/colisao_bordas.js"></script>
-        <script src="data/escadas.js"></script>
-        <script src="data/ilha_principal.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clístenes Bento · robótica móvel, produtos maker e educação</title>
+  <meta name="description" content="Clístenes Grizafis Bento, fundador da MetaBee: robôs móveis autônomos com ROS, produtos e kits maker de código aberto, jogos de game jam e cursos de robótica.">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Clístenes Bento · robótica móvel, produtos maker e educação">
+  <meta property="og:description" content="Robôs móveis autônomos, produtos e kits maker de código aberto, jogos e cursos de robótica.">
+  <meta property="og:image" content="https://hobbies-prof-bento.github.io/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Clístenes Bento: robótica móvel, produtos maker e educação">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:url" content="https://hobbies-prof-bento.github.io/">
+  <link rel="canonical" href="https://hobbies-prof-bento.github.io/">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilo.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Clístenes Grizafis Bento","alternateName":"Clístenes Bento",
+   "url":"https://hobbies-prof-bento.github.io/","image":"https://hobbies-prof-bento.github.io/img/clistenes.jpg",
+   "jobTitle":"Fundador da MetaBee","worksFor":{"@type":"Organization","name":"MetaBee Inovação e Robótica","url":"https://metabee.tec.br"},
+   "address":{"@type":"PostalAddress","addressLocality":"São José dos Pinhais","addressRegion":"PR","addressCountry":"BR"},
+   "sameAs":["https://www.linkedin.com/in/clistenes-bento-28430911b/","https://github.com/Hobbies-Prof-Bento","https://www.youtube.com/@ClistenesBento","https://www.instagram.com/hobbies_prof_bento/","http://lattes.cnpq.br/3035304401824164"]}
+  </script>
 </head>
 <body>
-    <div id="container-menu-iniciar">
-        <div class="rei">
-            <img id="fundo-logo" src="img/capivaraemapa.png">
-            <p class="titulo">Deus Salve a<br><span class="gold">CAPIVARA</span></p>
-        </div>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-        <footer>
-            <p> <a class="inicio" onclick="init();">Iniciar o jogo</a> </p>
-            <p> <a class="config" href="tutorial.html">Tutorial</a> </p> 
-            <p> <a class="exit"  href="#">Sair</a> </p>
-        </footer>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="marca" href="#inicio" aria-label="Clístenes Bento, início da página">
+        <img src="img/favicon.svg" alt="" width="28" height="28"> Clístenes Bento
+      </a>
+      <nav aria-label="Seções da página">
+        <ul class="menu">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#jogos">Jogos</a></li>
+          <li><a href="#palestras">Palestras</a></li>
+          <li><a href="#cursos">Cursos e vídeos</a></li>
+          <li><a href="#contato" class="menu-destaque">Contato</a></li>
+        </ul>
+      </nav>
     </div>
-    <div id="container-jogo" style="display: none">
-        <canvas id="main-canvas" width="600px" height="600px"></canvas>
-        <div id="container-interface">
-            <div id="top-row">
-                <div id="container-player1">
-                    <p id="player1-name">Jogador 1</p>
-                    <p id="player1-points">Pontos: 0</p>
-                    <div class="container-tecla">
-                        <img id="player1-ataque" class="tecla" src="img/f.png" alt="">
-                        <p id="player1-ataque-cooldown"></p>
-                    </div>
-                </div>
-                <div><p id="timer">5:00</p></div>
-                <div id="container-player2">
-                    <p id="player2-name">Jogador 2</p>
-                    <p id="player2-points">Pontos: 0</p>
-                    <div class="container-tecla row-reverse">
-                        <img id="player2-ataque" class="tecla" src="img/barra.png" alt="">
-                        <p id="player2-ataque-cooldown"></p>
-                    </div>
-                </div>
-            </div>
-            <p id="pFim" style="display: none"><span class="fim">FIM DE JOGO!</span><br><br>
-                <span class="fimsub">O Jogador 1 venceu!</span></p>
-            </div>
-    </div>
-    <audio id="game-sound" src="./midia/music/home.mp3" autoplay loop></audio>
-        
-    <script src="js/main.js"></script>
-    
+  </header>
+
+  <main id="conteudo">
+    <!-- INÍCIO -->
+    <section id="inicio" class="heroi" aria-labelledby="titulo-heroi">
+      <div class="heroi-texto">
+        <p class="sobretitulo">Robótica móvel · produtos maker · educação</p>
+        <h1 id="titulo-heroi">Clístenes Grizafis Bento</h1>
+        <p class="lead">Desenvolvo robôs móveis autônomos, crio produtos e kits maker de código aberto e ensino robótica. Sou fundador da <a href="https://metabee.tec.br">MetaBee</a>, em São José dos Pinhais (PR).</p>
+        <div class="acoes">
+          <a class="botao botao-principal" href="#projetos">Ver projetos</a>
+          <a class="botao" href="https://www.linkedin.com/in/clistenes-bento-28430911b/">Falar comigo no LinkedIn</a>
+        </div>
+        <ul class="fatos" aria-label="Em números">
+          <li><strong>5+ anos</strong> com robôs móveis autônomos</li>
+          <li><strong>100+ vídeos</strong> no YouTube</li>
+          <li><strong>4 game jams</strong> com jogo entregue</li>
+        </ul>
+      </div>
+      <figure class="heroi-foto">
+        <img src="img/clistenes.jpg" alt="Clístenes Bento, de camiseta azul da MetaBee" width="400" height="400">
+      </figure>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="secao" aria-labelledby="titulo-sobre">
+      <h2 id="titulo-sobre">Sobre</h2>
+      <div class="colunas">
+        <div>
+          <p>Trabalho com robôs móveis autônomos (AMRs) há mais de cinco anos: ROS, SLAM, localização com fusão de sensores, protocolos industriais e inteligência artificial aplicada à navegação.</p>
+          <p>Na <strong>MetaBee</strong> criamos produtos de hardware e software projetados e fabricados no Paraná, como o <strong>MetaBee WiFi Gateway</strong>, e ensinamos robótica com o <strong>MetaBee Lab</strong>, um laboratório de ROS 2 que roda no navegador.</p>
+          <p>Gosto de projetos que outras pessoas consigam fabricar: quase tudo o que faço tem código, peças para impressão 3D, chapas para corte a laser e manual abertos.</p>
+        </div>
+        <div>
+          <h3>Formação</h3>
+          <ul class="lista-limpa formacao">
+            <li><strong>Especialização em Robótica</strong> · UFV <span class="selo">em andamento</span></li>
+            <li><strong>Especialização em Inteligência Artificial Aplicada</strong> · UFPR</li>
+            <li><strong>Formação em Engenharia de Software</strong> · Faculdades da Indústria</li>
+            <li><strong>Licenciatura em Matemática</strong> · PUCPR</li>
+          </ul>
+          <h3>Ferramentas do dia a dia</h3>
+          <p class="etiquetas">ROS e ROS 2 · Python · C++ · JavaScript · ESP32 · OpenSCAD · KiCad · impressão 3D · corte a laser · Unity</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="secao" aria-labelledby="titulo-projetos">
+      <div class="secao-cab">
+        <h2 id="titulo-projetos">Projetos</h2>
+        <p>Robôs, produtos, kits e ferramentas. Clique num projeto para ver fotos, materiais e ficha técnica.</p>
+      </div>
+
+      <div class="filtros" role="group" aria-label="Filtrar projetos por área">
+        <button type="button" class="filtro" data-filtro="todos" aria-pressed="true">Todos</button>
+        <button type="button" class="filtro" data-filtro="robotica" aria-pressed="false">Robótica</button>
+        <button type="button" class="filtro" data-filtro="kits" aria-pressed="false">Hardware e kits</button>
+        <button type="button" class="filtro" data-filtro="software" aria-pressed="false">Software e apps</button>
+        <button type="button" class="filtro" data-filtro="educacao" aria-pressed="false">Educação</button>
+      </div>
+      <p class="contagem" id="contagem" aria-live="polite">Mostrando 19 projetos</p>
+
+      <ul class="grade" id="lista-projetos">
+        <li class="cartao" data-cat="kits">
+          <img src="img/projetos/gateway.jpg" alt="Duas unidades do MetaBee WiFi Gateway, uma de madeira e uma preta, com QR Code na tela" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-venda">À venda</p>
+            <h3><a class="cartao-link" href="projetos/metabee-wifi-gateway/">MetaBee WiFi Gateway</a></h3>
+            <p>Aperte um botão e nasce uma rede WiFi isolada para os clientes do comércio, com QR Code na tela. Sem mensalidade.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://metabee.tec.br">Site<span class="sr"> do MetaBee WiFi Gateway</span></a><a href="https://www.youtube.com/watch?v=uzsQldHBXEw">Vídeo<span class="sr"> de demonstração do Gateway</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="educacao robotica">
+          <img src="img/projetos/metabee-lab.jpg" alt="Tela do MetaBee Lab com terminal, editor e simulador abertos no navegador" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-dev">Em uso</p>
+            <h3><a class="cartao-link" href="projetos/metabee-lab/">MetaBee Lab e curso de ROS 2</a></h3>
+            <p>Terminal com ROS 2, editor de código, visualizador estilo RViz e simulador, tudo no navegador, sem instalar nada.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://lab.plataforma-metabee.com.br">Site<span class="sr"> do MetaBee Lab</span></a><a href="https://www.youtube.com/watch?v=2xNlvILXcco">Vídeo<span class="sr"> sobre o MetaBee Lab</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="robotica">
+          <img src="img/projetos/jatai.jpg" alt="Modelo 3D do robô Jataí, de formato hexagonal, com rodas e suspensão" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-dev">Em desenvolvimento</p>
+            <h3><a class="cartao-link" href="projetos/jatai/">Jataí</a></h3>
+            <p>Robô móvel autônomo com suspensão de balancim, feito com chapas cortadas a laser e peças impressas. O CAD é aberto.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://github.com/GrupoMetaBee/jatai">GitHub<span class="sr">: repositório do Jataí</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="kits">
+          <img src="img/projetos/girassom.jpg" alt="Render do Girassom: caixa rosa com quatro botões coloridos e um botão giratório dourado no centro" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-dev">Em desenvolvimento</p>
+            <h3><a class="cartao-link" href="projetos/girassom/">Girassom</a></h3>
+            <p>Brinquedo de luz e som que cresce com a criança: quatro botões que acendem, um botão giratório e oito jogos, dos 10 meses aos 5 anos.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://github.com/Hobbies-Prof-Bento/girassom">GitHub<span class="sr">: repositório do Girassom</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="kits robotica">
+          <img src="img/projetos/rally-rc.jpg" alt="Render do carrinho RALLY-RC 16 com a carroceria" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-dev">Em desenvolvimento</p>
+            <h3><a class="cartao-link" href="projetos/rally-rc/">RALLY-RC 16</a></h3>
+            <p>Carrinho de rally imprimível pilotado pelo celular. Até cinco carros correm juntos, cada um no seu canal de rádio.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://github.com/Hobbies-Prof-Bento/rally-rc">GitHub<span class="sr">: repositório do RALLY-RC 16</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="kits robotica">
+          <img src="img/projetos/monstrinho.jpg" alt="Render do Monstrinho: cabeça verde de Frankenstein com olhos de tela sobre um corpo de madeira" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-dev">Em desenvolvimento</p>
+            <h3><a class="cartao-link" href="projetos/monstrinho/">Monstrinho</a></h3>
+            <p>Bichinho virtual de mesa com olhos OLED, som, cabeça que gira e bracinhos que dançam. Kit para imprimir, cortar e montar.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://github.com/Hobbies-Prof-Bento/animatronic-tamagotchi">GitHub<span class="sr">: repositório do Monstrinho</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="kits">
+          <img src="img/projetos/keyguard.jpg" alt="Desenho de uma placa com furos sobre os botões de um aplicativo de comunicação no tablet" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-dev">Protótipo</p>
+            <h3><a class="cartao-link" href="projetos/keyguard-caa/">Keyguard para comunicação alternativa</a></h3>
+            <p>Placa com um furo em cima de cada botão do app de comunicação, para quem tem dificuldade de acertar o toque no tablet.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://github.com/Hobbies-Prof-Bento/keyguard-caa">Guia no GitHub<span class="sr">: arquivos do Keyguard</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="software">
+          <img src="img/projetos/zen-button.jpg" alt="Celular com a tela do Zen Button e o texto Um toque e o WhatsApp para de tocar" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-venda">Acesso antecipado</p>
+            <h3><a class="cartao-link" href="projetos/zen-button/">Zen Button</a></h3>
+            <p>App Android que corta a internet só do WhatsApp com um toque no painel rápido. O resto do celular continua funcionando.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://github.com/Hobbies-Prof-Bento/zen-button">GitHub<span class="sr">: repositório do Zen Button</span></a><a href="https://www.youtube.com/watch?v=0VyOzYt2l0I">Vídeo<span class="sr"> do Zen Button</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="software">
+          <img src="img/projetos/kidlock.jpg" alt="As teclas Ctrl, Alt, Shift e L e os cadeados verde e vermelho do KidLock" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-ok">Disponível</p>
+            <h3><a class="cartao-link" href="projetos/kidlock/">KidLock</a></h3>
+            <p>Um atalho trava o teclado e o touchpad do Windows para a criança não mexer no computador ligado.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://github.com/Hobbies-Prof-Bento/KidLock">GitHub<span class="sr">: repositório do KidLock</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="software robotica">
+          <img src="img/projetos/ros-map-editor.jpg" alt="Mapa de robô com áreas proibidas em vermelho e pontos marcados" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-ok">Disponível</p>
+            <h3><a class="cartao-link" href="projetos/editor-de-mapas-ros/">Editor de mapas para ROS</a></h3>
+            <p>Edita mapas de robôs no navegador: áreas proibidas, pontos e estação de carga, com importação e exportação.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://github.com/Hobbies-Prof-Bento/ros-map-editor">GitHub<span class="sr">: repositório do editor de mapas</span></a><a href="https://www.youtube.com/watch?v=cCq1yT_o2wM">Vídeo<span class="sr"> do editor de mapas</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="robotica software">
+          <img src="img/projetos/ml-localizacao.jpg" alt="Gráfico de barras com o F1-score de quatro modelos, com o Random Forest à frente" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-ok">Concluído</p>
+            <h3><a class="cartao-link" href="projetos/falhas-de-localizacao/">Previsão de falhas de localização</a></h3>
+            <p>Aprendizado de máquina para prever quando o robô vai se perder. Trabalho da especialização em IA Aplicada da UFPR.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://github.com/Hobbies-Prof-Bento/ml-localization-failure-prediction">GitHub<span class="sr">: repositório do estudo de falhas de localização</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="robotica educacao">
+          <img src="img/projetos/mandacaia.jpg" alt="Robô Mandaçaia com rodas mecanum e LiDAR numa bancada" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-ok">Concluído</p>
+            <h3><a class="cartao-link" href="projetos/mandacaia/">Mandaçaia</a></h3>
+            <p>Robô omnidirecional com rodas mecanum, feito para aprender ROS. As peças foram impressas no Espaço CMaker.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://github.com/GrupoMetaBee/mandacaia">GitHub<span class="sr">: repositório do Mandaçaia</span></a><a href="https://www.youtube.com/watch?v=bpjs-sAEg5Y">Vídeo<span class="sr"> do Mandaçaia</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="robotica">
+          <img src="img/projetos/random-walk.jpg" alt="Mapa de um ambiente com o rastro vermelho do robô depois de uma hora andando" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-ok">Concluído</p>
+            <h3><a class="cartao-link" href="projetos/robo-random-walk/">Robô que desinfeta sozinho</a></h3>
+            <p>Navegação random walk com ROS para um robô de desinfecção, testada no simulador Gazebo.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://github.com/Hobbies-Prof-Bento/random_walk_navigation">GitHub<span class="sr">: repositório do robô random walk</span></a><a href="https://www.youtube.com/watch?v=mcDsk7cWfzk">Vídeo<span class="sr"> do robô random walk</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="software">
+          <img src="img/projetos/fechadura-mqtt.jpg" alt="Mão abrindo uma fechadura em uma porta de teste, com o celular ao lado" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-ok">Concluído</p>
+            <h3><a class="cartao-link" href="projetos/fechadura-conectada/">Fechadura conectada</a></h3>
+            <p>Fechadura com ESP-01 e MQTT: confere e destranca a porta pelo celular.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://github.com/Hobbies-Prof-Bento/AutomacaoResidencialFechaduraMQTT">GitHub<span class="sr">: repositório da fechadura conectada</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="software">
+          <img src="img/projetos/ender3-skr.jpg" alt="Painel do Auto Build Marlin no VS Code" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-ok">Disponível</p>
+            <h3><a class="cartao-link" href="projetos/ender-3-skr/">Ender 3 com placa SKR 1.4 Turbo</a></h3>
+            <p>Firmware Marlin pronto para a troca de placa e o passo a passo para ajustar o seu.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://github.com/Hobbies-Prof-Bento/BigTreeTech_SKR1.4_Turbo_TCM2208_ender3">GitHub<span class="sr">: repositório do firmware da Ender 3</span></a><a href="https://www.youtube.com/watch?v=OS1kGkM-TtE">Vídeo<span class="sr"> da troca de placa da Ender 3</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="educacao">
+          <img src="img/projetos/neco.jpg" alt="Neco, um boneco articulado amarelo do tamanho de uma pessoa, segurando um violão" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-ok">Concluído</p>
+            <h3><a class="cartao-link" href="projetos/neco/">Neco o Boneco</a></h3>
+            <p>O Dummy 13 impresso em 1300%, do tamanho de uma pessoa. Virou personagem e visita escolas e eventos.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://www.youtube.com/watch?v=mcWA3-hkB0w">Vídeos<span class="sr"> da impressão do Neco</span></a><a href="https://www.instagram.com/neco_o_boneco/">Instagram<span class="sr"> do Neco</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="educacao software">
+          <img src="img/projetos/motolab.jpg" alt="Tela do MotoLab com uma moto e a ordem de serviço" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-dev">Em desenvolvimento</p>
+            <h3><a class="cartao-link" href="projetos/motolab/">MotoLab</a></h3>
+            <p>Simulador para aprender a diagnosticar a parte elétrica de motos de 12 V: multímetro virtual e 40 desafios, como numa oficina.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://motolab.plataforma-metabee.com.br">Site<span class="sr"> do MotoLab</span></a></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="kits">
+          <img src="img/projetos/pedal.jpg" alt="Pedal de madeira com três botões para virar páginas" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-dev">Protótipo testado</p>
+            <h3><a class="cartao-link" href="projetos/pedal-bluetooth/">Pedal Bluetooth para partituras</a></h3>
+            <p>Pedal que passa páginas de partituras, cifras e slides sem o músico tirar a mão do instrumento. Já passou pelo primeiro teste com um músico.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span></p>
+          </div>
+        </li>
+        <li class="cartao" data-cat="kits">
+          <img src="img/projetos/vacuum-form.jpg" alt="Termoformadora a vácuo de MDF pronta, com o aspirador ligado à mesa de vácuo" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado estado-ok">Concluído</p>
+            <h3><a class="cartao-link" href="projetos/vacuum-form/">Vacuum form caseira</a></h3>
+            <p>Termoformadora a vácuo de MDF feita em três versões, com resistências tubulares e um aspirador de pó. Já fez formas de chocolate.</p>
+            <p class="links"><span class="ver-mais" aria-hidden="true">Ver projeto →</span><a href="https://www.youtube.com/watch?v=bahKBK6mcZk">Vídeo<span class="sr"> da construção da vacuum form</span></a></p>
+          </div>
+        </li>
+      </ul>
+      <button type="button" class="botao mais" id="mais-projetos" aria-controls="lista-projetos" aria-expanded="false" hidden>Mostrar todos os projetos</button>
+    </section>
+
+    <!-- JOGOS -->
+    <section id="jogos" class="secao" aria-labelledby="titulo-jogos">
+      <div class="secao-cab">
+        <h2 id="titulo-jogos">Jogos</h2>
+        <p>Feitos em game jams, quase sempre em 48 horas e em equipe.</p>
+        <button type="button" class="botao botao-pequeno" id="animacoes" aria-pressed="true">Pausar animações</button>
+      </div>
+      <ul class="grade grade-jogos">
+        <li class="cartao">
+          <img src="img/jogos/deus-salve-a-capivara.jpg" alt="Tela inicial do jogo Deus Salve a Capivara, com o rei capivara e o mapa do parque" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado"><img class="sprite" src="img/jogos/capivara.gif" data-parado="img/jogos/capivara-parada.png" data-animado="img/jogos/capivara.gif" alt="" width="48" height="40"> 1ª Maker Game Jam · 2022</p>
+            <h3>Deus Salve a Capivara</h3>
+            <p>Duas capivaras disputam maçãs para o rei no Parque Barigui. Dois jogadores no mesmo teclado, direto no navegador.</p>
+            <p class="links"><a class="botao botao-principal botao-pequeno" href="https://hobbies-prof-bento.github.io/GameDeusSalveACapivara/">Jogar agora</a><a href="https://github.com/Hobbies-Prof-Bento/GameDeusSalveACapivara">GitHub<span class="sr">: repositório do Deus Salve a Capivara</span></a></p>
+          </div>
+        </li>
+        <li class="cartao">
+          <div class="cartao-pixel cor-terra"><img class="sprite sprite-grande" src="img/jogos/native-roots.gif" data-parado="img/jogos/native-roots-parado.png" data-animado="img/jogos/native-roots.gif" alt="Personagem indígena em pixel art pulando" width="144" height="144"></div>
+          <div class="cartao-corpo">
+            <p class="estado">Global Game Jam · 2023</p>
+            <h3>Native Roots</h3>
+            <p>Jogo em Unity feito na Global Game Jam Curitiba, na PUCPR, com o tema raízes.</p>
+            <p class="links"><a href="https://globalgamejam.org/2023/games/native-roots-9">Página na Global Game Jam</a><a href="https://github.com/Hobbies-Prof-Bento/NativeRootsGame">GitHub<span class="sr">: repositório do Native Roots</span></a><a href="https://www.youtube.com/watch?v=5tgoeZjDaIQ">Vídeo<span class="sr"> do Native Roots</span></a></p>
+          </div>
+        </li>
+        <li class="cartao">
+          <div class="cartao-pixel cor-roxa"><span class="pixel-titulo" aria-hidden="true">AMUSE ME</span></div>
+          <div class="cartao-corpo">
+            <p class="estado">Global Game Jam · 2024</p>
+            <h3>Amuse Me</h3>
+            <p>Jogo criado na Global Game Jam Curitiba 2024.</p>
+            <p class="links"><a href="https://github.com/Hobbies-Prof-Bento/GGJ2024_AmuseMe">GitHub<span class="sr">: repositório do Amuse Me</span></a></p>
+          </div>
+        </li>
+        <li class="cartao">
+          <img src="img/jogos/pit-stop-magnetron.jpg" alt="Oficina em 3D do jogo Pit Stop Magnetron, com uma moto e a lista de tarefas" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado">Faculdades da Indústria · 2022</p>
+            <h3>Pit Stop Magnetron</h3>
+            <p>Prova de conceito de jogo para ensinar manutenção elétrica de motocicletas, feita para a Magnetron.</p>
+            <p class="links"><a href="https://github.com/Hobbies-Prof-Bento/PIOmegaOficinaMotoGame">GitHub<span class="sr">: repositório do Pit Stop Magnetron</span></a><a href="https://www.youtube.com/watch?v=oW6s_0NHLr0">Vídeo<span class="sr"> do Pit Stop Magnetron</span></a></p>
+          </div>
+        </li>
+        <li class="cartao">
+          <img src="img/jogos/2-vs-repair-contest.jpg" alt="Tela do jogo 2 Vs. Repair Contest, visto de cima" width="640" height="565" loading="lazy">
+          <div class="cartao-corpo">
+            <p class="estado">Global Game Jam · 2020</p>
+            <h3>2 Vs. Repair Contest</h3>
+            <p>Jogo feito na Global Game Jam 2020, que teve o tema reparo.</p>
+            <p class="links"><a href="https://www.youtube.com/watch?v=xYS0ehvJP9c">Vídeo<span class="sr"> do 2 Vs. Repair Contest</span></a></p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- PALESTRAS -->
+    <section id="palestras" class="secao" aria-labelledby="titulo-palestras">
+      <div class="secao-cab">
+        <h2 id="titulo-palestras">Palestras, eventos e comunidade</h2>
+      </div>
+      <ul class="linha-tempo">
+        <li><span class="quando">jul. 2026</span> <span class="oque"><a href="https://www.curitiba.pr.gov.br/noticias/curitiba-promove-encontro-sobre-robotica-movel-industrial-e-as-novas-oportunidades-da-tecnologia-para-a-industria/84182">Encontro Maker: Robótica Móvel Industrial</a>, convidado do programa Curitiba Maker no Fab Lab do Cajuru.</span></li>
+        <li><span class="quando">2026</span> <span class="oque"><a href="https://bombabomba.com.br/conectapr-aproxima-inovacao-dos-setores-produtivos/">ConectaPR</a>: expositor e rodadas de negócios com a MetaBee.</span></li>
+        <li><span class="quando">atual</span> <span class="oque">Governança do Hangar SJP, o ecossistema de inovação de São José dos Pinhais, representando a MetaBee.</span></li>
+        <li><span class="quando">2021–2022</span> <span class="oque">Artigos na revista científica Inova Mais, entre eles o <a href="https://app.fiepr.org.br/revistacientifica/index.php/inovamais/article/view/680">estudo de AMR para esterilização de ambientes</a>.</span></li>
+        <li><span class="quando">2020–2024</span> <span class="oque">Global Game Jam (2020, 2023 e 2024) e 1ª Maker Game Jam do Espaço CMaker (2022).</span></li>
+      </ul>
+      <p class="nota-secao">Também já falei no Fórum Inovação Fazenda Rio Grande, sobre robótica industrial, e na Semana Acadêmica da FESP, sobre Tecnologia Operacional e Indústria 4.0. O Neco já visitou a UniSenai.</p>
+    </section>
+
+    <!-- CURSOS E VÍDEOS -->
+    <section id="cursos" class="secao" aria-labelledby="titulo-cursos">
+      <div class="secao-cab">
+        <h2 id="titulo-cursos">Cursos e vídeos</h2>
+        <p>Tudo no canal <a href="https://www.youtube.com/@ClistenesBento">Clístenes Bento</a> no YouTube.</p>
+      </div>
+      <ul class="grade grade-texto">
+        <li class="cartao cartao-texto"><h3>Curso de Robótica com ROS 2</h3><p>Aulas da MetaBee no MetaBee Lab, do terminal Linux ao ROS 2, sem instalar nada.</p><p class="links"><a href="https://www.youtube.com/watch?v=SSdob6uewDM">Como funciona o curso</a></p></li>
+        <li class="cartao cartao-texto"><h3>Estudo sobre ROS</h3><p>Série com instalação, nós, tópicos, publicação e assinatura em Python e C++, e a modelagem de um robô omnidirecional.</p><p class="links"><a href="https://www.youtube.com/@ClistenesBento/videos">Ver no canal</a></p></li>
+        <li class="cartao cartao-texto"><h3>Impressão 3D e corte a laser</h3><p>Nivelamento, Z-offset, bico entupido, fatiadores e a troca de placa da Ender 3, e como nivelar a mesa do laser.</p><p class="links"><a href="https://www.youtube.com/@ClistenesBento/videos">Ver no canal</a></p></li>
+        <li class="cartao cartao-texto"><h3>Oficina de HTML5 e CSS3</h3><p>Oficina em quatro partes para quem está começando na web.</p><p class="links"><a href="https://github.com/Hobbies-Prof-Bento/OficinaHtmlCssIel">Material</a></p></li>
+      </ul>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="secao contato" aria-labelledby="titulo-contato">
+      <h2 id="titulo-contato">Contato</h2>
+      <p>Para projetos, palestras, cursos ou parcerias, o caminho mais rápido é o LinkedIn.</p>
+      <ul class="redes">
+        <li><a class="botao botao-principal" href="https://www.linkedin.com/in/clistenes-bento-28430911b/">LinkedIn</a></li>
+        <li><a class="botao" href="https://github.com/Hobbies-Prof-Bento">GitHub</a></li>
+        <li><a class="botao" href="https://www.youtube.com/@ClistenesBento">YouTube</a></li>
+        <li><a class="botao" href="https://www.instagram.com/hobbies_prof_bento/">Instagram</a></li>
+        <li><a class="botao" href="https://metabee.tec.br">MetaBee</a></li>
+        <li><a class="botao" href="http://lattes.cnpq.br/3035304401824164">Currículo Lattes</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Clístenes Grizafis Bento · São José dos Pinhais (PR) · <a href="#inicio">Voltar ao topo</a></p>
+  </footer>
+  <script src="js/site.js" defer></script>
 </body>
 </html>

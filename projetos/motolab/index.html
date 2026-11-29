@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MotoLab · Clístenes Bento</title>
+  <meta name="description" content="Simulador para aprender a diagnosticar a parte elétrica de motos de 12 V como numa oficina de verdade. Cada desafio traz a reclamação do cliente: o aluno…">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="MotoLab · Clístenes Bento">
+  <meta property="og:description" content="Simulador para aprender a diagnosticar a parte elétrica de motos de 12 V como numa oficina de verdade. Cada desafio traz a reclamação do cliente: o aluno…">
+  <meta property="og:image" content="https://hobbies-prof-bento.github.io/projetos/motolab/img/00.jpg">
+  <meta property="og:url" content="https://hobbies-prof-bento.github.io/projetos/motolab/">
+  <link rel="canonical" href="https://hobbies-prof-bento.github.io/projetos/motolab/">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="marca" href="../../" aria-label="Clístenes Bento, página inicial">
+        <img src="../../img/favicon.svg" alt="" width="28" height="28"> Clístenes Bento
+      </a>
+      <nav aria-label="Seções do site"><ul class="menu"><li><a href="../../#sobre">Sobre</a></li><li><a href="../../#projetos">Projetos</a></li><li><a href="../../#jogos">Jogos</a></li><li><a href="../../#palestras">Palestras</a></li><li><a href="../../#cursos">Cursos e vídeos</a></li><li><a href="../../#contato" class="menu-destaque">Contato</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="projeto">
+    <p class="trilha"><a href="../../#projetos">← Todos os projetos</a></p>
+
+    <section class="proj-topo" aria-labelledby="titulo-projeto">
+      <div class="galeria">
+        <a class="galeria-principal" href="img/00.jpg" data-i="0" id="foto-link">
+          <img id="foto" src="img/00.jpg" alt="Moto de referência e ordem de serviço" width="1280" height="673">
+          <span class="ampliar" aria-hidden="true">Ampliar</span>
+        </a>
+        <p class="galeria-legenda" id="foto-legenda">Moto de referência e ordem de serviço</p>
+        <ul class="miniaturas" aria-label="Fotos do projeto"><li><a class="mini" href="img/00.jpg" data-i="0" aria-label="Foto 1 de 5: Moto de referência e ordem de serviço" aria-current="true"><img src="img/00-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/01.jpg" data-i="1" aria-label="Foto 2 de 5: Multímetro virtual aberto"><img src="img/01-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/02.jpg" data-i="2" aria-label="Foto 3 de 5: Bancada de testes com peças retiradas"><img src="img/02-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/03.jpg" data-i="3" aria-label="Foto 4 de 5: Lista de desafios"><img src="img/03-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/04.jpg" data-i="4" aria-label="Foto 5 de 5: Do defeito à entrega, em cinco passos"><img src="img/04-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li></ul>
+      </div>
+      <div class="proj-info">
+        <p class="selos-proj"><span class="estado estado-dev">Em desenvolvimento</span></p>
+        <h1 id="titulo-projeto">MotoLab</h1>
+        <p class="subtitulo">Simulador elétrico de motocicletas no navegador</p>
+        <p class="lead">Simulador para aprender a diagnosticar a parte elétrica de motos de 12 V como numa oficina de verdade. Cada desafio traz a reclamação do cliente: o aluno mede com um multímetro virtual, encontra a falha, troca só a peça certa e devolve a moto. Já são 40 desafios de partida, carga, luzes e sinalização, em três níveis. Está em desenvolvimento e já dá para testar no navegador.</p>
+        <p class="acoes"><a class="botao botao-principal" href="https://motolab.plataforma-metabee.com.br">Abrir o MotoLab</a><a class="botao" href="https://cmaker.com.br/projetos/hub/?r=projeto/motolab-simulador-eletrico-de-motocicletas-no-navegador">Ver no Hub CMaker</a></p>
+      </div>
+    </section>
+
+    <div class="proj-corpo">
+      <div class="proj-principal">
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (5)</button></div>
+
+        <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
+          <h2 class="titulo-painel">Sobre o projeto</h2>
+          <div class="texto"><h3 class="sub">Como funciona</h3>
+<ul>
+<li>A ordem de serviço mostra a reclamação do cliente e o que precisa ser conferido antes de devolver</li>
+<li>O multímetro virtual tem pontas que o aluno arrasta até os pontos do circuito</li>
+<li>As peças retiradas vão para uma bancada de testes e entram na fatura</li>
+<li>Os desafios estão divididos em partida, carga, luzes e sinalização, nos níveis Aprendiz, Mecânico e Mestre</li>
+<li>Modelo de negócio planejado: assinatura individual e para escolas, com o professor corrigindo e criando desafios</li>
+</ul>
+<h3 class="sub">O que não está aberto</h3>
+<p>Código, lógica dos circuitos, respostas dos desafios e dados de acesso da VPS.</p></div>
+
+        </section>
+
+        <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
+          <h2 class="titulo-painel">Galeria</h2>
+          <ul class="grade-fotos"><li><figure><a href="img/00.jpg" data-i="0"><img src="img/00-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Moto de referência e ordem de serviço<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/01.jpg" data-i="1"><img src="img/01-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Multímetro virtual aberto<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/02.jpg" data-i="2"><img src="img/02-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Bancada de testes com peças retiradas<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/03.jpg" data-i="3"><img src="img/03-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Lista de desafios<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/04.jpg" data-i="4"><img src="img/04-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Do defeito à entrega, em cinco passos<span class="tipo">Esquema</span></figcaption></figure></li></ul>
+        </section>
+      </div>
+
+      <aside class="proj-lado" aria-label="Ficha técnica">
+        <section class="caixa-lado">
+          <h2>Ficha técnica</h2>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Em andamento</dd></div><div><dt>Categoria</dt><dd>Empresa / Negócio</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Avançado</dd></div><div><dt>Licença</dt><dd>Proprietário</dd></div></dl>
+          <h3 class="sub">Tecnologias</h3><ul class="chips"><li>Aplicação web (roda no navegador)</li></ul>
+        </section>
+        <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://motolab.plataforma-metabee.com.br">Acesse</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/motolab-simulador-eletrico-de-motocicletas-no-navegador">Página no Hub CMaker</a></li></ul></section>
+        <section class="caixa-lado">
+          <h2>Equipe</h2>
+          <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+        </section>
+      </aside>
+    </div>
+
+    <nav class="proj-vizinhos" aria-label="Outros projetos"><a class="viz ant" href="../neco/"><small>Projeto anterior</small>Neco o Boneco</a><a class="viz prox" href="../pedal-bluetooth/"><small>Próximo projeto</small>Pedal Bluetooth para partituras</a></nav>
+  </main>
+
+  <dialog class="caixa-foto" id="caixa-foto" aria-label="Foto ampliada">
+    <figure>
+      <img id="caixa-img" src="img/00.jpg" alt="">
+      <figcaption id="caixa-leg"></figcaption>
+    </figure>
+    <div class="caixa-botoes">
+      <button type="button" class="botao" id="caixa-ant">Anterior</button>
+      <button type="button" class="botao" id="caixa-prox">Próxima</button>
+      <button type="button" class="botao botao-principal" id="caixa-fechar">Fechar</button>
+    </div>
+  </dialog>
+
+  <footer class="rodape">
+    <p>Clístenes Grizafis Bento · São José dos Pinhais (PR) · <a href="../../#projetos">Todos os projetos</a></p>
+  </footer>
+  <script>window.FOTOS=[{"src": "img/00.jpg", "leg": "Moto de referência e ordem de serviço", "w": 1280, "h": 673}, {"src": "img/01.jpg", "leg": "Multímetro virtual aberto", "w": 1280, "h": 673}, {"src": "img/02.jpg", "leg": "Bancada de testes com peças retiradas", "w": 1280, "h": 631}, {"src": "img/03.jpg", "leg": "Lista de desafios", "w": 820, "h": 795}, {"src": "img/04.jpg", "leg": "Do defeito à entrega, em cinco passos", "w": 1280, "h": 720}];</script>
+  <script src="../../js/projeto.js" defer></script>
+</body>
+</html>

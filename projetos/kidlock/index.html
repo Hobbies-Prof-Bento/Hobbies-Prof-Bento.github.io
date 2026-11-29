@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KidLock · Clístenes Bento</title>
+  <meta name="description" content="Um atalho trava o teclado e o touchpad do Windows. O que estiver na tela continua aberto e nada do que a criança apertar tem efeito. O mesmo atalho destrava.">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="KidLock · Clístenes Bento">
+  <meta property="og:description" content="Um atalho trava o teclado e o touchpad do Windows. O que estiver na tela continua aberto e nada do que a criança apertar tem efeito. O mesmo atalho destrava.">
+  <meta property="og:image" content="https://hobbies-prof-bento.github.io/projetos/kidlock/img/00.jpg">
+  <meta property="og:url" content="https://hobbies-prof-bento.github.io/projetos/kidlock/">
+  <link rel="canonical" href="https://hobbies-prof-bento.github.io/projetos/kidlock/">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="marca" href="../../" aria-label="Clístenes Bento, página inicial">
+        <img src="../../img/favicon.svg" alt="" width="28" height="28"> Clístenes Bento
+      </a>
+      <nav aria-label="Seções do site"><ul class="menu"><li><a href="../../#sobre">Sobre</a></li><li><a href="../../#projetos">Projetos</a></li><li><a href="../../#jogos">Jogos</a></li><li><a href="../../#palestras">Palestras</a></li><li><a href="../../#cursos">Cursos e vídeos</a></li><li><a href="../../#contato" class="menu-destaque">Contato</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="projeto">
+    <p class="trilha"><a href="../../#projetos">← Todos os projetos</a></p>
+
+    <section class="proj-topo" aria-labelledby="titulo-projeto">
+      <div class="galeria">
+        <a class="galeria-principal" href="img/00.jpg" data-i="0" id="foto-link">
+          <img id="foto" src="img/00.jpg" alt="Capa: o atalho Ctrl + Alt + Shift + L e os dois estados do cadeado" width="1200" height="1059">
+          <span class="ampliar" aria-hidden="true">Ampliar</span>
+        </a>
+        <p class="galeria-legenda" id="foto-legenda">Capa: o atalho Ctrl + Alt + Shift + L e os dois estados do cadeado</p>
+        <ul class="miniaturas" aria-label="Fotos do projeto"><li><a class="mini" href="img/00.jpg" data-i="0" aria-label="Foto 1 de 4: Capa: o atalho Ctrl + Alt + Shift + L e os dois estados do cadeado" aria-current="true"><img src="img/00-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/01.jpg" data-i="1" aria-label="Foto 2 de 4: O atalho e os dois estados do cadeado"><img src="img/01-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/02.jpg" data-i="2" aria-label="Foto 3 de 4: O aviso de bloqueio"><img src="img/02-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/03.jpg" data-i="3" aria-label="Foto 4 de 4: A janela de atalhos, com os principais recursos"><img src="img/03-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li></ul>
+      </div>
+      <div class="proj-info">
+        <p class="selos-proj"><span class="estado estado-ok">Disponível</span><span class="selo-proj">versão 1.0.0</span></p>
+        <h1 id="titulo-projeto">KidLock</h1>
+        <p class="subtitulo">Trava teclado e touchpad do Windows para a criança não mexer no computador ligado</p>
+        <p class="lead">Um atalho trava o teclado e o touchpad do Windows. O que estiver na tela continua aberto e nada do que a criança apertar tem efeito. O mesmo atalho destrava.</p>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/KidLock">Baixar no GitHub</a><a class="botao" href="https://cmaker.com.br/projetos/hub/?r=projeto/kidlock-trava-teclado-e-touchpad-do-windows">Ver no Hub CMaker</a></p>
+      </div>
+    </section>
+
+    <div class="proj-corpo">
+      <div class="proj-principal">
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (4)</button></div>
+
+        <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
+          <h2 class="titulo-painel">Sobre o projeto</h2>
+          <div class="texto"><h3 class="sub">O problema</h3>
+<p>Computador ligado com criança por perto: ela aperta tudo, fecha programas, apaga arquivos e manda mensagem sem querer.</p>
+<h3 class="sub">A solução</h3>
+<p>O KidLock trava o teclado e o touchpad com um atalho (Ctrl+Alt+Shift+L). O que estiver na tela continua aberto e nada do que a criança apertar tem efeito. O mesmo atalho destrava.</p>
+<h3 class="sub">Detalhes técnicos</h3>
+<ul>
+<li>App de bandeja para Windows 10 e 11 (32 bits, 64 bits e ARM), feito em .NET</li>
+<li>Atalho configurável, com opção de um atalho para travar e outro para destravar</li>
+<li>Saída de emergência pelo Ctrl+Alt+Del, que o Windows nunca deixa bloquear</li>
+<li>Instalador de um arquivo só, que funciona sem internet, não pede senha de administrador e pode iniciar junto com o Windows</li>
+</ul>
+<h3 class="sub">Onde baixar</h3>
+<p>Código e instalador no GitHub: <a href="https://github.com/Hobbies-Prof-Bento/KidLock">github.com/Hobbies-Prof-Bento/KidLock</a> (o instalador fica na página Releases). Licença MIT.</p></div>
+
+        </section>
+
+        <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
+          <h2 class="titulo-painel">Materiais e equipamentos</h2>
+          <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th></tr></thead><tbody><tr><td>Computador com Windows 10 ou 11</td><td>1 un</td><td>32 bits, 64 bits ou ARM; o instalador já leva o runtime do .NET</td></tr><tr><td>Teclado e touchpad do próprio computador</td><td>1 conjunto</td><td>São eles que o KidLock trava</td></tr></tbody></table></div>
+          <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Computador com Windows</li><li>.NET SDK 8</li><li>Inno Setup 6 (gera o instalador)</li></ul>
+        </section>
+        <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
+          <h2 class="titulo-painel">Galeria</h2>
+          <ul class="grade-fotos"><li><figure><a href="img/00.jpg" data-i="0"><img src="img/00-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Capa: o atalho Ctrl + Alt + Shift + L e os dois estados do cadeado<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/01.jpg" data-i="1"><img src="img/01-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>O atalho e os dois estados do cadeado<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/02.jpg" data-i="2"><img src="img/02-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>O aviso de bloqueio<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/03.jpg" data-i="3"><img src="img/03-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>A janela de atalhos, com os principais recursos<span class="tipo">Print de tela</span></figcaption></figure></li></ul>
+        </section>
+      </div>
+
+      <aside class="proj-lado" aria-label="Ficha técnica">
+        <section class="caixa-lado">
+          <h2>Ficha técnica</h2>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Concluído</dd></div><div><dt>Versão</dt><dd>1.0.0</dd></div><div><dt>Categoria</dt><dd>Hobista</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Intermediário</dd></div><div><dt>Licença</dt><dd>MIT</dd></div></dl>
+          <h3 class="sub">Tecnologias</h3><ul class="chips"><li>C#</li><li>.NET</li><li>Windows Forms</li></ul>
+        </section>
+        <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://github.com/Hobbies-Prof-Bento/KidLock">Baixar no GitHub</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/kidlock-trava-teclado-e-touchpad-do-windows">Página no Hub CMaker</a></li></ul></section>
+        <section class="caixa-lado">
+          <h2>Equipe</h2>
+          <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+        </section>
+      </aside>
+    </div>
+
+    <nav class="proj-vizinhos" aria-label="Outros projetos"><a class="viz ant" href="../zen-button/"><small>Projeto anterior</small>Zen Button</a><a class="viz prox" href="../editor-de-mapas-ros/"><small>Próximo projeto</small>Editor de mapas para ROS</a></nav>
+  </main>
+
+  <dialog class="caixa-foto" id="caixa-foto" aria-label="Foto ampliada">
+    <figure>
+      <img id="caixa-img" src="img/00.jpg" alt="">
+      <figcaption id="caixa-leg"></figcaption>
+    </figure>
+    <div class="caixa-botoes">
+      <button type="button" class="botao" id="caixa-ant">Anterior</button>
+      <button type="button" class="botao" id="caixa-prox">Próxima</button>
+      <button type="button" class="botao botao-principal" id="caixa-fechar">Fechar</button>
+    </div>
+  </dialog>
+
+  <footer class="rodape">
+    <p>Clístenes Grizafis Bento · São José dos Pinhais (PR) · <a href="../../#projetos">Todos os projetos</a></p>
+  </footer>
+  <script>window.FOTOS=[{"src": "img/00.jpg", "leg": "Capa: o atalho Ctrl + Alt + Shift + L e os dois estados do cadeado", "w": 1200, "h": 1059}, {"src": "img/01.jpg", "leg": "O atalho e os dois estados do cadeado", "w": 1280, "h": 720}, {"src": "img/02.jpg", "leg": "O aviso de bloqueio", "w": 1280, "h": 720}, {"src": "img/03.jpg", "leg": "A janela de atalhos, com os principais recursos", "w": 1280, "h": 720}];</script>
+  <script src="../../js/projeto.js" defer></script>
+</body>
+</html>

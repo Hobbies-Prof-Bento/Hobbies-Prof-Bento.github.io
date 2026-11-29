@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monstrinho · Clístenes Bento</title>
+  <meta name="description" content="Bichinho virtual de mesa com cara de Frankenstein: ESP32, dois olhos OLED, som, cabeça que gira, boca que acompanha os sons e bracinhos que dançam. Tem as…">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Monstrinho · Clístenes Bento">
+  <meta property="og:description" content="Bichinho virtual de mesa com cara de Frankenstein: ESP32, dois olhos OLED, som, cabeça que gira, boca que acompanha os sons e bracinhos que dançam. Tem as…">
+  <meta property="og:image" content="https://hobbies-prof-bento.github.io/projetos/monstrinho/img/00.jpg">
+  <meta property="og:url" content="https://hobbies-prof-bento.github.io/projetos/monstrinho/">
+  <link rel="canonical" href="https://hobbies-prof-bento.github.io/projetos/monstrinho/">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="marca" href="../../" aria-label="Clístenes Bento, página inicial">
+        <img src="../../img/favicon.svg" alt="" width="28" height="28"> Clístenes Bento
+      </a>
+      <nav aria-label="Seções do site"><ul class="menu"><li><a href="../../#sobre">Sobre</a></li><li><a href="../../#projetos">Projetos</a></li><li><a href="../../#jogos">Jogos</a></li><li><a href="../../#palestras">Palestras</a></li><li><a href="../../#cursos">Cursos e vídeos</a></li><li><a href="../../#contato" class="menu-destaque">Contato</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="projeto">
+    <p class="trilha"><a href="../../#projetos">← Todos os projetos</a></p>
+
+    <section class="proj-topo" aria-labelledby="titulo-projeto">
+      <div class="galeria">
+        <a class="galeria-principal" href="img/00.jpg" data-i="0" id="foto-link">
+          <img id="foto" src="img/00.jpg" alt="Render do Monstrinho montado, com a cabeça de Frankenstein e os bracinhos" width="1200" height="1059">
+          <span class="ampliar" aria-hidden="true">Ampliar</span>
+        </a>
+        <p class="galeria-legenda" id="foto-legenda">Render do Monstrinho montado, com a cabeça de Frankenstein e os bracinhos</p>
+        <ul class="miniaturas" aria-label="Fotos do projeto"><li><a class="mini" href="img/00.jpg" data-i="0" aria-label="Foto 1 de 5: Render do Monstrinho montado, com a cabeça de Frankenstein e os bracinhos" aria-current="true"><img src="img/00-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/01.jpg" data-i="1" aria-label="Foto 2 de 5: Placa de circuito de 85 x 56 mm, 2 camadas, só furo passante (KiCad 7)"><img src="img/01-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/02.jpg" data-i="2" aria-label="Foto 3 de 5: Ligações da versão sem placa de circuito, com fios e placa perfurada"><img src="img/02-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/03.jpg" data-i="3" aria-label="Foto 4 de 5: Último passo do manual de montagem: encaixar os braços"><img src="img/03-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/04.jpg" data-i="4" aria-label="Foto 5 de 5: Chapa de MDF 3 mm do corpo, com encaixe finger joint, pronta para o laser"><img src="img/04-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li></ul>
+      </div>
+      <div class="proj-info">
+        <p class="selos-proj"><span class="estado estado-dev">Em desenvolvimento</span><span class="selo-proj">versão 0.1.0</span></p>
+        <h1 id="titulo-projeto">Monstrinho</h1>
+        <p class="subtitulo">Animatronic tamagotchi com ESP32, olhos OLED e bracinhos que dançam</p>
+        <p class="lead">Bichinho virtual de mesa com cara de Frankenstein: ESP32, dois olhos OLED, som, cabeça que gira, boca que acompanha os sons e bracinhos que dançam. Tem as necessidades de um tamagotchi (fome, humor, energia, higiene e saúde) e cresce de ovo a adulto. É um kit para imprimir, cortar a laser, soldar e montar com um manual ilustrado, com ou sem placa de circuito. Versão 0.1.0, ainda não montada fisicamente.</p>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/animatronic-tamagotchi">Ver no GitHub</a><a class="botao" href="https://cmaker.com.br/projetos/hub/?r=projeto/monstrinho-animatronic-tamagotchi-com-esp32-olhos-oled-e-bracinhos-que-dancam">Ver no Hub CMaker</a></p>
+      </div>
+    </section>
+
+    <div class="proj-corpo">
+      <div class="proj-principal">
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (5)</button></div>
+
+        <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
+          <h2 class="titulo-painel">Sobre o projeto</h2>
+          <div class="texto"><h3 class="sub">Detalhes técnicos</h3>
+<ul>
+<li>Movimento: 4 servos SG90 ligados direto no ESP32: cabeça gira ±60°, boca abre até 30° e os dois braços vão de −30° a 120°</li>
+<li>Eletrônica: ESP32 DevKit V1, 2 displays OLED SSD1306 de 0,96" (um por olho, cada um no seu barramento I2C), amplificador I2S MAX98357A com alto-falante de 40 mm, toque capacitivo com fita de cobre na cabeça e na barriga e 3 botões</li>
+<li>Energia: bateria 18650, carregador TP4056 USB-C, chave e conversor MT3608 ajustado em 5,1 V</li>
+<li>Corpo: caixa de MDF 3 mm com encaixe finger joint (100 × 76 × 80 mm) cortada a laser e lentes dos olhos em acrílico fumê; cabeça, boca, pescoço e braços impressos sem suporte. Altura total de cerca de 175 mm</li>
+<li>Duas versões elétricas: com placa de circuito (85 × 56 mm, 2 camadas, só furo passante) ou sem placa, com fios e placa perfurada</li>
+<li>Firmware em PlatformIO: ovo, bebê, criança e adulto; menu nos olhos (Comer, Brincar, Dançar, Limpar, Dormir, Status); dancinha com música; estado salvo na memória; modo de teste e calibração</li>
+<li>Custo: cerca de R$ 210 por kit em componentes comprados no varejo (1 unidade)</li>
+</ul>
+<h3 class="sub">O que já foi verificado</h3>
+<ul>
+<li>Modelo 3D paramétrico em OpenSCAD, com 38 verificações automáticas de colisão (boca aberta e fechada, cabeça girando e braços em toda a faixa)</li>
+<li>Placa de circuito com verificação de regras (DRC) sem erros elétricos e nenhuma conexão faltando</li>
+<li>Esquema, placa e tabela de fios gerados da mesma lista de ligações</li>
+<li>Falta: imprimir, cortar e montar o primeiro protótipo e compilar o firmware</li>
+</ul>
+<h3 class="sub">Arquivos</h3>
+<ul>
+<li>Pacote de fabricação v0.1.0: STL, chapas para o laser (SVG e DXF) e firmware</li>
+<li>Manual de montagem ilustrado em PDF</li>
+<li>Esquema elétrico em PDF</li>
+<li>Os Gerbers e o projeto KiCad da placa estão no repositório</li>
+</ul>
+<h3 class="sub">Licença</h3>
+<p>Firmware, scripts e arquivos OpenSCAD: MIT. Peças, chapas, placa, esquema, manual e imagens: Creative Commons Atribuição 4.0 (CC BY 4.0).</p></div>
+
+        </section>
+
+        <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
+          <h2 class="titulo-painel">Materiais e equipamentos</h2>
+          <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th><th scope="col">Custo</th></tr></thead><tbody><tr><td>ESP32 DevKit V1</td><td>1 un</td><td>WROOM-32 30 pinos (fileiras a 25.4 mm)</td><td>R$ 30 (est.)</td></tr><tr><td>Display OLED</td><td>2 un</td><td>SSD1306 0.96in 128x64 I2C 4 pinos (GND VCC SCL SDA)</td><td>R$ 15 cada (est.)</td></tr><tr><td>Amplificador I2S</td><td>1 un</td><td>MAX98357A</td><td>R$ 15 (est.)</td></tr><tr><td>Alto-falante</td><td>1 un</td><td>40 mm 4-8 ohm 2-3 W</td><td>R$ 6 (est.)</td></tr><tr><td>Servo</td><td>4 un</td><td>SG90 com braços (simples e duplo) e parafusos</td><td>R$ 9 cada (est.)</td></tr><tr><td>Bateria</td><td>1 un</td><td>18650 Li-ion 2600-3000 mAh com proteção</td><td>R$ 20 (est.)</td></tr><tr><td>Suporte bateria</td><td>1 un</td><td>1x18650 com fios</td><td>R$ 3 (est.)</td></tr><tr><td>Carregador</td><td>1 un</td><td>TP4056 USB-C com proteção (28x17 mm)</td><td>R$ 4 (est.)</td></tr><tr><td>Boost 5V</td><td>1 un</td><td>MT3608 2A (ajustar 5.1 V)</td><td>R$ 4 (est.)</td></tr><tr><td>Chave liga/desliga</td><td>1 un</td><td>Gangorra KCD11 (recorte 13x19 mm)</td><td>R$ 1,5 (est.)</td></tr><tr><td>Botão</td><td>3 un</td><td>Tátil 12x12x7.3 mm com capa redonda</td><td>R$ 0,8 cada (est.)</td></tr><tr><td>Capacitor</td><td>1 un</td><td>Eletrolítico 1000 uF 10 V (D10 mm)</td><td>R$ 1 (est.)</td></tr><tr><td>Resistor</td><td>2 un</td><td>100k 1/4 W</td><td>R$ 0,1 cada (est.)</td></tr><tr><td>Capacitor</td><td>1 un</td><td>100 nF cerâmico</td><td>R$ 0,1 (est.)</td></tr><tr><td>Fita de cobre adesiva</td><td>1 un</td><td>6 mm x 20 cm</td><td>R$ 3 (est.)</td></tr><tr><td>Cabos</td><td>1 un</td><td>Jumper fêmea-fêmea 20 cm (40 vias)</td><td>R$ 8 (est.)</td></tr><tr><td>PCB placa-mãe</td><td>1 un</td><td>2 camadas 85x56 mm THT; só na versão com PCB</td><td>R$ 6 (est.)</td></tr><tr><td>Barra de pinos fêmea</td><td>1 un</td><td>2.54 mm 1x15 (2) + 1x7 (1); só na versão com PCB</td><td>R$ 3 (est.)</td></tr><tr><td>Barra de pinos macho</td><td>1 un</td><td>2.54 mm 40 vias; só na versão com PCB</td><td>R$ 1 (est.)</td></tr><tr><td>Placa perfurada</td><td>1 un</td><td>5x7 cm; só na versão sem PCB</td><td>R$ 3 (est.)</td></tr><tr><td>Fios</td><td>1 un</td><td>AWG26 silicone 6 cores; só na versão sem PCB</td><td>R$ 8 (est.)</td></tr><tr><td>Termorretrátil</td><td>1 un</td><td>Kit variado</td><td>R$ 3 (est.)</td></tr><tr><td>Parafuso</td><td>20 un</td><td>M2x8 autoatarraxante</td><td>R$ 0,15 cada (est.)</td></tr><tr><td>Parafuso</td><td>4 un</td><td>M2x10 autoatarraxante</td><td>R$ 0,15 cada (est.)</td></tr><tr><td>Parafuso + porca</td><td>6 un</td><td>M3x10</td><td>R$ 0,3 cada (est.)</td></tr><tr><td>Parafuso</td><td>4 un</td><td>M3x6</td><td>R$ 0,2 cada (est.)</td></tr><tr><td>Parafuso</td><td>1 un</td><td>M3x12</td><td>R$ 0,3 (est.)</td></tr><tr><td>Chapa MDF</td><td>0,5 chapa</td><td>3 mm 400x600 mm (uma chapa rende 2 corpos)</td><td>R$ 10 a chapa (est.)</td></tr><tr><td>Chapa acrílico</td><td>1 un</td><td>fumê 3 mm 75x30 mm</td><td>R$ 3 (est.)</td></tr><tr><td>Filamento</td><td>1 un</td><td>PLA verde ~110 g + preto ~25 g + cinza/branco ~40 g</td><td>R$ 18 (est.)</td></tr></tbody></table></div>
+          <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Impressora 3D FDM (Bambu Lab P1S)</li><li>Cortadora Laser CO2</li><li>Estação de Solda</li><li>Multímetro Digital</li></ul>
+        </section>
+        <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
+          <h2 class="titulo-painel">Galeria</h2>
+          <ul class="grade-fotos"><li><figure><a href="img/00.jpg" data-i="0"><img src="img/00-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Render do Monstrinho montado, com a cabeça de Frankenstein e os bracinhos<span class="tipo">Modelo 3D</span></figcaption></figure></li><li><figure><a href="img/01.jpg" data-i="1"><img src="img/01-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Placa de circuito de 85 x 56 mm, 2 camadas, só furo passante (KiCad 7)<span class="tipo">Esquema</span></figcaption></figure></li><li><figure><a href="img/02.jpg" data-i="2"><img src="img/02-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Ligações da versão sem placa de circuito, com fios e placa perfurada<span class="tipo">Esquema</span></figcaption></figure></li><li><figure><a href="img/03.jpg" data-i="3"><img src="img/03-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Último passo do manual de montagem: encaixar os braços<span class="tipo">Modelo 3D</span></figcaption></figure></li><li><figure><a href="img/04.jpg" data-i="4"><img src="img/04-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Chapa de MDF 3 mm do corpo, com encaixe finger joint, pronta para o laser<span class="tipo">Modelo 3D</span></figcaption></figure></li></ul>
+        </section>
+      </div>
+
+      <aside class="proj-lado" aria-label="Ficha técnica">
+        <section class="caixa-lado">
+          <h2>Ficha técnica</h2>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Em andamento</dd></div><div><dt>Versão</dt><dd>0.1.0</dd></div><div><dt>Categoria</dt><dd>Hobista</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Intermediário</dd></div><div><dt>Licença</dt><dd>MIT</dd></div></dl>
+          <h3 class="sub">Tecnologias</h3><ul class="chips"><li>ESP32</li><li>PlatformIO</li><li>OpenSCAD</li><li>KiCad 7</li><li>OLED SSD1306</li><li>I2S (MAX98357A)</li></ul>
+        </section>
+        <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://github.com/Hobbies-Prof-Bento/animatronic-tamagotchi">Repositório com o projeto completo</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/monstrinho-animatronic-tamagotchi-com-esp32-olhos-oled-e-bracinhos-que-dancam">Página no Hub CMaker</a></li></ul></section>
+        <section class="caixa-lado">
+          <h2>Equipe</h2>
+          <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+        </section>
+      </aside>
+    </div>
+
+    <nav class="proj-vizinhos" aria-label="Outros projetos"><a class="viz ant" href="../rally-rc/"><small>Projeto anterior</small>RALLY-RC 16</a><a class="viz prox" href="../keyguard-caa/"><small>Próximo projeto</small>Keyguard para comunicação alternativa</a></nav>
+  </main>
+
+  <dialog class="caixa-foto" id="caixa-foto" aria-label="Foto ampliada">
+    <figure>
+      <img id="caixa-img" src="img/00.jpg" alt="">
+      <figcaption id="caixa-leg"></figcaption>
+    </figure>
+    <div class="caixa-botoes">
+      <button type="button" class="botao" id="caixa-ant">Anterior</button>
+      <button type="button" class="botao" id="caixa-prox">Próxima</button>
+      <button type="button" class="botao botao-principal" id="caixa-fechar">Fechar</button>
+    </div>
+  </dialog>
+
+  <footer class="rodape">
+    <p>Clístenes Grizafis Bento · São José dos Pinhais (PR) · <a href="../../#projetos">Todos os projetos</a></p>
+  </footer>
+  <script>window.FOTOS=[{"src": "img/00.jpg", "leg": "Render do Monstrinho montado, com a cabeça de Frankenstein e os bracinhos", "w": 1200, "h": 1059}, {"src": "img/01.jpg", "leg": "Placa de circuito de 85 x 56 mm, 2 camadas, só furo passante (KiCad 7)", "w": 1280, "h": 869}, {"src": "img/02.jpg", "leg": "Ligações da versão sem placa de circuito, com fios e placa perfurada", "w": 1280, "h": 772}, {"src": "img/03.jpg", "leg": "Último passo do manual de montagem: encaixar os braços", "w": 1000, "h": 800}, {"src": "img/04.jpg", "leg": "Chapa de MDF 3 mm do corpo, com encaixe finger joint, pronta para o laser", "w": 540, "h": 647}];</script>
+  <script src="../../js/projeto.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fechadura conectada · Clístenes Bento</title>
+  <meta name="description" content="Projeto integrador do 2º período de Engenharia de Software da Faculdade da Indústria de São José dos Pinhais (2020). Uma fechadura com sensor de porta,…">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Fechadura conectada · Clístenes Bento">
+  <meta property="og:description" content="Projeto integrador do 2º período de Engenharia de Software da Faculdade da Indústria de São José dos Pinhais (2020). Uma fechadura com sensor de porta,…">
+  <meta property="og:image" content="https://hobbies-prof-bento.github.io/projetos/fechadura-conectada/img/00.jpg">
+  <meta property="og:url" content="https://hobbies-prof-bento.github.io/projetos/fechadura-conectada/">
+  <link rel="canonical" href="https://hobbies-prof-bento.github.io/projetos/fechadura-conectada/">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="marca" href="../../" aria-label="Clístenes Bento, página inicial">
+        <img src="../../img/favicon.svg" alt="" width="28" height="28"> Clístenes Bento
+      </a>
+      <nav aria-label="Seções do site"><ul class="menu"><li><a href="../../#sobre">Sobre</a></li><li><a href="../../#projetos">Projetos</a></li><li><a href="../../#jogos">Jogos</a></li><li><a href="../../#palestras">Palestras</a></li><li><a href="../../#cursos">Cursos e vídeos</a></li><li><a href="../../#contato" class="menu-destaque">Contato</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="projeto">
+    <p class="trilha"><a href="../../#projetos">← Todos os projetos</a></p>
+
+    <section class="proj-topo" aria-labelledby="titulo-projeto">
+      <div class="galeria">
+        <a class="galeria-principal" href="img/00.jpg" data-i="0" id="foto-link">
+          <img id="foto" src="img/00.jpg" alt="Mão abrindo uma fechadura em uma porta de teste, com o celular ao lado" width="1200" height="1059">
+          <span class="ampliar" aria-hidden="true">Ampliar</span>
+        </a>
+        <p class="galeria-legenda" id="foto-legenda">Mão abrindo uma fechadura em uma porta de teste, com o celular ao lado</p>
+        <ul class="miniaturas" aria-label="Fotos do projeto"><li><a class="mini" href="img/00.jpg" data-i="0" aria-label="Foto 1 de 6: Mão abrindo uma fechadura em uma porta de teste, com o celular ao lado" aria-current="true"><img src="img/00-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/01.jpg" data-i="1" aria-label="Foto 2 de 6: Demonstração: fechadura na porta e app no celular"><img src="img/01-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/02.jpg" data-i="2" aria-label="Foto 3 de 6: Protótipo montado na protoboard"><img src="img/02-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/03.jpg" data-i="3" aria-label="Foto 4 de 6: Circuito com ESP-01 e relé no Fritzing"><img src="img/03-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/04.jpg" data-i="4" aria-label="Foto 5 de 6: Telas do MQTT Dash configurado para a porta"><img src="img/04-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/05.jpg" data-i="5" aria-label="Foto 6 de 6: Desenho do conceito"><img src="img/05-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li></ul>
+      </div>
+      <div class="proj-info">
+        <p class="selos-proj"><span class="estado estado-ok">Concluído</span></p>
+        <h1 id="titulo-projeto">Fechadura conectada</h1>
+        <p class="subtitulo">Confira e destranque a porta pelo celular</p>
+        <p class="lead">Projeto integrador do 2º período de Engenharia de Software da Faculdade da Indústria de São José dos Pinhais (2020). Uma fechadura com sensor de porta, ligada a um ESP-01 que conversa por MQTT. Pelo app no celular dá para ver se a porta ficou trancada e destrancar quando precisar. O repositório traz o firmware, o app Android e o relatório completo.</p>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/AutomacaoResidencialFechaduraMQTT">Ver no GitHub</a><a class="botao" href="https://cmaker.com.br/projetos/hub/?r=projeto/fechadura-conectada-com-esp-01-e-mqtt-confira-e-destranque-a-porta-pelo-celular">Ver no Hub CMaker</a></p>
+      </div>
+    </section>
+
+    <div class="proj-corpo">
+      <div class="proj-principal">
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (6)</button></div>
+
+        <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
+          <h2 class="titulo-painel">Sobre o projeto</h2>
+          <div class="texto"><h3 class="sub">Detalhes técnicos</h3>
+<ul>
+<li>ESP-01 (ESP8266) programado pela IDE do Arduino</li>
+<li>Módulo relé e sensor de porta</li>
+<li>Protocolo MQTT, com broker na nuvem</li>
+<li>Testado com o app MQTT Dash e com um app próprio feito no Android Studio (repositório mqttMobile)</li>
+<li>Circuito montado em protoboard e desenhado no Fritzing</li>
+</ul></div>
+
+        </section>
+
+        <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
+          <h2 class="titulo-painel">Materiais e equipamentos</h2>
+          <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th></tr></thead><tbody><tr><td>ESP-01 (ESP8266)</td><td>1 un</td><td>Wi-Fi e MQTT, programado pela IDE do Arduino</td></tr><tr><td>Módulo relé 5 V</td><td>1 un</td><td>Ligado ao GPIO2, aciona a trava para destrancar</td></tr><tr><td>Botão (push button)</td><td>1 un</td><td>Faz o papel do sensor de porta, ligado ao pino TX (GPIO1)</td></tr><tr><td>Resistor</td><td>1 un</td><td>Junto ao botão, no circuito do relatório</td></tr><tr><td>Módulo fonte para protoboard</td><td>1 un</td><td>Saídas de 3,3 V para o ESP-01 e 5 V para o relé</td></tr><tr><td>Protoboard</td><td>1 un</td><td>Montagem do protótipo</td></tr><tr><td>Jumpers</td><td>1 kit</td><td>Ligações</td></tr><tr><td>Arduino Uno R3</td><td>1 un</td><td>Usado só para gravar o ESP-01</td></tr></tbody></table></div>
+          <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Arduino Uno R3 (gravador do ESP-01)</li><li>Protoboard</li><li>Computador com IDE do Arduino</li><li>Fritzing</li><li>Tinkercad</li></ul>
+        </section>
+        <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
+          <h2 class="titulo-painel">Galeria</h2>
+          <ul class="grade-fotos"><li><figure><a href="img/00.jpg" data-i="0"><img src="img/00-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Mão abrindo uma fechadura em uma porta de teste, com o celular ao lado<span class="tipo">Modelo 3D</span></figcaption></figure></li><li><figure><a href="img/01.jpg" data-i="1"><img src="img/01-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Demonstração: fechadura na porta e app no celular<span class="tipo">Protótipo</span></figcaption></figure></li><li><figure><a href="img/02.jpg" data-i="2"><img src="img/02-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Protótipo montado na protoboard<span class="tipo">Construção</span></figcaption></figure></li><li><figure><a href="img/03.jpg" data-i="3"><img src="img/03-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Circuito com ESP-01 e relé no Fritzing<span class="tipo">Esquema</span></figcaption></figure></li><li><figure><a href="img/04.jpg" data-i="4"><img src="img/04-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Telas do MQTT Dash configurado para a porta<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/05.jpg" data-i="5"><img src="img/05-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Desenho do conceito<span class="tipo">Modelo 3D</span></figcaption></figure></li></ul>
+        </section>
+      </div>
+
+      <aside class="proj-lado" aria-label="Ficha técnica">
+        <section class="caixa-lado">
+          <h2>Ficha técnica</h2>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Concluído</dd></div><div><dt>Categoria</dt><dd>Ensino Superior</dd></div><div><dt>Instituição</dt><dd>UniSenai PR (Faculdades da Indústria)</dd></div><div><dt>Dificuldade</dt><dd>Intermediário</dd></div></dl>
+          <h3 class="sub">Tecnologias</h3><ul class="chips"><li>ESP-01 (ESP8266)</li><li>Arduino</li><li>MQTT</li><li>Android Studio</li><li>Java</li></ul>
+        </section>
+        <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://github.com/Hobbies-Prof-Bento/AutomacaoResidencialFechaduraMQTT">Firmware e relatório</a></li><li><a href="https://github.com/Hobbies-Prof-Bento/mqttMobile">App Android</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/fechadura-conectada-com-esp-01-e-mqtt-confira-e-destranque-a-porta-pelo-celular">Página no Hub CMaker</a></li></ul></section>
+        <section class="caixa-lado">
+          <h2>Equipe</h2>
+          <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li><li><span class="inicial" aria-hidden="true">D</span><span><b>Diego Murilo Sousa da Luz</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">G</span><span><b>Gabriel Rodrigues Carvalho Junior</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">L</span><span><b>Leonardo Pestilo dos Santos</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">L</span><span><b>Luiz Henrique Pereira Isbaes</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">O</span><span><b>Ozeias Mateus Santos Thomaz</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">V</span><span><b>Vitor de Campos Podanoski</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">P</span><span><b>Prof. Me. Rafael Pires Machado</b><small>Orientação</small></span></li></ul>
+        </section>
+      </aside>
+    </div>
+
+    <nav class="proj-vizinhos" aria-label="Outros projetos"><a class="viz ant" href="../robo-random-walk/"><small>Projeto anterior</small>Robô que desinfeta sozinho</a><a class="viz prox" href="../ender-3-skr/"><small>Próximo projeto</small>Ender 3 com placa SKR 1.4 Turbo</a></nav>
+  </main>
+
+  <dialog class="caixa-foto" id="caixa-foto" aria-label="Foto ampliada">
+    <figure>
+      <img id="caixa-img" src="img/00.jpg" alt="">
+      <figcaption id="caixa-leg"></figcaption>
+    </figure>
+    <div class="caixa-botoes">
+      <button type="button" class="botao" id="caixa-ant">Anterior</button>
+      <button type="button" class="botao" id="caixa-prox">Próxima</button>
+      <button type="button" class="botao botao-principal" id="caixa-fechar">Fechar</button>
+    </div>
+  </dialog>
+
+  <footer class="rodape">
+    <p>Clístenes Grizafis Bento · São José dos Pinhais (PR) · <a href="../../#projetos">Todos os projetos</a></p>
+  </footer>
+  <script>window.FOTOS=[{"src": "img/00.jpg", "leg": "Mão abrindo uma fechadura em uma porta de teste, com o celular ao lado", "w": 1200, "h": 1059}, {"src": "img/01.jpg", "leg": "Demonstração: fechadura na porta e app no celular", "w": 1280, "h": 720}, {"src": "img/02.jpg", "leg": "Protótipo montado na protoboard", "w": 861, "h": 744}, {"src": "img/03.jpg", "leg": "Circuito com ESP-01 e relé no Fritzing", "w": 922, "h": 534}, {"src": "img/04.jpg", "leg": "Telas do MQTT Dash configurado para a porta", "w": 894, "h": 388}, {"src": "img/05.jpg", "leg": "Desenho do conceito", "w": 462, "h": 549}];</script>
+  <script src="../../js/projeto.js" defer></script>
+</body>
+</html>

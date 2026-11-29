@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mandaçaia · Clístenes Bento</title>
+  <meta name="description" content="Robô de estudo com rodas mecanum, que anda em qualquer direção sem precisar girar. Foi feito para aprender ROS e ROS 2 na prática: teleoperação, simulação…">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Mandaçaia · Clístenes Bento">
+  <meta property="og:description" content="Robô de estudo com rodas mecanum, que anda em qualquer direção sem precisar girar. Foi feito para aprender ROS e ROS 2 na prática: teleoperação, simulação…">
+  <meta property="og:image" content="https://hobbies-prof-bento.github.io/projetos/mandacaia/img/00.jpg">
+  <meta property="og:url" content="https://hobbies-prof-bento.github.io/projetos/mandacaia/">
+  <link rel="canonical" href="https://hobbies-prof-bento.github.io/projetos/mandacaia/">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="marca" href="../../" aria-label="Clístenes Bento, página inicial">
+        <img src="../../img/favicon.svg" alt="" width="28" height="28"> Clístenes Bento
+      </a>
+      <nav aria-label="Seções do site"><ul class="menu"><li><a href="../../#sobre">Sobre</a></li><li><a href="../../#projetos">Projetos</a></li><li><a href="../../#jogos">Jogos</a></li><li><a href="../../#palestras">Palestras</a></li><li><a href="../../#cursos">Cursos e vídeos</a></li><li><a href="../../#contato" class="menu-destaque">Contato</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="projeto">
+    <p class="trilha"><a href="../../#projetos">← Todos os projetos</a></p>
+
+    <section class="proj-topo" aria-labelledby="titulo-projeto">
+      <div class="galeria">
+        <a class="galeria-principal" href="img/00.jpg" data-i="0" id="foto-link">
+          <img id="foto" src="img/00.jpg" alt="Robô Mandaçaia com rodas mecanum e LiDAR numa bancada" width="1200" height="1059">
+          <span class="ampliar" aria-hidden="true">Ampliar</span>
+        </a>
+        <p class="galeria-legenda" id="foto-legenda">Robô Mandaçaia com rodas mecanum e LiDAR numa bancada</p>
+        <ul class="miniaturas" aria-label="Fotos do projeto"><li><a class="mini" href="img/00.jpg" data-i="0" aria-label="Foto 1 de 4: Robô Mandaçaia com rodas mecanum e LiDAR numa bancada" aria-current="true"><img src="img/00-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/01.jpg" data-i="1" aria-label="Foto 2 de 4: Peças do robô impressas no Espaço CMaker"><img src="img/01-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/02.jpg" data-i="2" aria-label="Foto 3 de 4: Robô montado na bancada, com o LiDAR e o Raspberry Pi"><img src="img/02-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/03.jpg" data-i="3" aria-label="Foto 4 de 4: Render do modelo 3D da base que está no repositório"><img src="img/03-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li></ul>
+      </div>
+      <div class="proj-info">
+        <p class="selos-proj"><span class="estado estado-ok">Concluído</span></p>
+        <h1 id="titulo-projeto">Mandaçaia</h1>
+        <p class="subtitulo">Robô omnidirecional com rodas mecanum para aprender ROS</p>
+        <p class="lead">Robô de estudo com rodas mecanum, que anda em qualquer direção sem precisar girar. Foi feito para aprender ROS e ROS 2 na prática: teleoperação, simulação no Gazebo e leitura de IMU, LiDAR e câmera. As peças do robô foram impressas aqui no Espaço CMaker. O repositório traz os modelos 3D, o código do microcontrolador, os pacotes ROS e uma playlist no YouTube com 11 vídeos, da montagem à instalação do LiDAR no Raspberry Pi.</p>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/GrupoMetaBee/mandacaia">Ver no GitHub</a><a class="botao" href="https://www.youtube.com/watch?v=DP9SVczDPhQ">Assistir ao vídeo</a></p>
+      </div>
+    </section>
+
+    <div class="proj-corpo">
+      <div class="proj-principal">
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (4)</button></div>
+
+        <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
+          <h2 class="titulo-painel">Sobre o projeto</h2>
+          <div class="texto"><h3 class="sub">Detalhes técnicos</h3>
+<ul>
+<li>Rodas mecanum (movimento omnidirecional)</li>
+<li>Código para microcontrolador (Arduino, com a biblioteca AccelStepper), em duas versões</li>
+<li>Pacotes ROS: bringup, description, sensors e teleop</li>
+<li>IMU MPU-6050 e LiDAR ligados a um Raspberry Pi</li>
+<li>Modelo 3D da base em Blender (.blend e .dae)</li>
+<li>Simulação no Gazebo e visualização no RViz</li>
+</ul></div>
+          <a class="video" href="https://www.youtube.com/watch?v=DP9SVczDPhQ"><img src="img/00-p.jpg" alt="" width="240" height="180"><span class="play" aria-hidden="true"></span><span class="video-txt"><b>Assistir ao vídeo</b><small>Abre no YouTube</small></span></a>
+        </section>
+
+        <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
+          <h2 class="titulo-painel">Materiais e equipamentos</h2>
+          <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th></tr></thead><tbody><tr><td>Arduino com CNC Shield</td><td>1 conjunto</td><td>Controla os 4 motores pelos eixos X, Y, Z e A (firmware com AccelStepper)</td></tr><tr><td>Motor de passo</td><td>4 un</td><td>Um por roda, configurado com 800 passos por volta</td></tr><tr><td>Driver de motor de passo</td><td>4 un</td><td>Encaixados no CNC Shield</td></tr><tr><td>Roda mecanum</td><td>4 un</td><td>80 mm de diâmetro (raio de 40 mm no firmware)</td></tr><tr><td>Raspberry Pi</td><td>1 un</td><td>Roda o ROS e lê os sensores</td></tr><tr><td>IMU MPU-6050</td><td>1 un</td><td>Ligada ao Raspberry Pi</td></tr><tr><td>LiDAR</td><td>1 un</td><td>Ligado ao Raspberry Pi</td></tr><tr><td>Peças impressas em 3D</td><td>1 conjunto</td><td>Base e suportes, impressas no Espaço CMaker</td></tr></tbody></table></div>
+          <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Impressora 3D FDM</li><li>Arduino / ESP32</li><li>Computador com Ubuntu e ROS</li><li>Blender</li></ul>
+        </section>
+        <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
+          <h2 class="titulo-painel">Galeria</h2>
+          <ul class="grade-fotos"><li><figure><a href="img/00.jpg" data-i="0"><img src="img/00-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Robô Mandaçaia com rodas mecanum e LiDAR numa bancada<span class="tipo">Modelo 3D</span></figcaption></figure></li><li><figure><a href="img/01.jpg" data-i="1"><img src="img/01-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Peças do robô impressas no Espaço CMaker<span class="tipo">Construção</span></figcaption></figure></li><li><figure><a href="img/02.jpg" data-i="2"><img src="img/02-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Robô montado na bancada, com o LiDAR e o Raspberry Pi<span class="tipo">Protótipo</span></figcaption></figure></li><li><figure><a href="img/03.jpg" data-i="3"><img src="img/03-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Render do modelo 3D da base que está no repositório<span class="tipo">Modelo 3D</span></figcaption></figure></li></ul>
+        </section>
+      </div>
+
+      <aside class="proj-lado" aria-label="Ficha técnica">
+        <section class="caixa-lado">
+          <h2>Ficha técnica</h2>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Concluído</dd></div><div><dt>Categoria</dt><dd>Ensino Superior</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Avançado</dd></div></dl>
+          <h3 class="sub">Tecnologias</h3><ul class="chips"><li>ROS</li><li>ROS 2</li><li>Gazebo</li><li>Arduino</li><li>MPU-6050</li><li>LiDAR</li><li>Raspberry Pi</li><li>Blender</li></ul>
+        </section>
+        <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://github.com/GrupoMetaBee/mandacaia">Código</a></li><li><a href="https://youtube.com/playlist?list=PLdh-VglfBWWj9aUrmlE41Dz8lWXDZ3iBJ">Playlist</a></li><li><a href="https://www.youtube.com/watch?v=DP9SVczDPhQ">Vídeo das peças impressas no CMaker</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/mandacaia-robo-omnidirecional-com-rodas-mecanum-para-aprender-ros">Página no Hub CMaker</a></li></ul></section>
+        <section class="caixa-lado">
+          <h2>Equipe</h2>
+          <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+        </section>
+      </aside>
+    </div>
+
+    <nav class="proj-vizinhos" aria-label="Outros projetos"><a class="viz ant" href="../falhas-de-localizacao/"><small>Projeto anterior</small>Previsão de falhas de localização</a><a class="viz prox" href="../robo-random-walk/"><small>Próximo projeto</small>Robô que desinfeta sozinho</a></nav>
+  </main>
+
+  <dialog class="caixa-foto" id="caixa-foto" aria-label="Foto ampliada">
+    <figure>
+      <img id="caixa-img" src="img/00.jpg" alt="">
+      <figcaption id="caixa-leg"></figcaption>
+    </figure>
+    <div class="caixa-botoes">
+      <button type="button" class="botao" id="caixa-ant">Anterior</button>
+      <button type="button" class="botao" id="caixa-prox">Próxima</button>
+      <button type="button" class="botao botao-principal" id="caixa-fechar">Fechar</button>
+    </div>
+  </dialog>
+
+  <footer class="rodape">
+    <p>Clístenes Grizafis Bento · São José dos Pinhais (PR) · <a href="../../#projetos">Todos os projetos</a></p>
+  </footer>
+  <script>window.FOTOS=[{"src": "img/00.jpg", "leg": "Robô Mandaçaia com rodas mecanum e LiDAR numa bancada", "w": 1200, "h": 1059}, {"src": "img/01.jpg", "leg": "Peças do robô impressas no Espaço CMaker", "w": 1175, "h": 662}, {"src": "img/02.jpg", "leg": "Robô montado na bancada, com o LiDAR e o Raspberry Pi", "w": 664, "h": 491}, {"src": "img/03.jpg", "leg": "Render do modelo 3D da base que está no repositório", "w": 1280, "h": 720}];</script>
+  <script src="../../js/projeto.js" defer></script>
+</body>
+</html>

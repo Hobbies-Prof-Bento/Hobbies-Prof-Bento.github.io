@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Girassom · Clístenes Bento</title>
+  <meta name="description" content="Brinquedo eletrônico de luz e som que cresce com a criança: quatro botões grandes com face de acrílico que acende, um botão giratório com anel de oito…">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Girassom · Clístenes Bento">
+  <meta property="og:description" content="Brinquedo eletrônico de luz e som que cresce com a criança: quatro botões grandes com face de acrílico que acende, um botão giratório com anel de oito…">
+  <meta property="og:image" content="https://hobbies-prof-bento.github.io/projetos/girassom/img/00.jpg">
+  <meta property="og:url" content="https://hobbies-prof-bento.github.io/projetos/girassom/">
+  <link rel="canonical" href="https://hobbies-prof-bento.github.io/projetos/girassom/">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="marca" href="../../" aria-label="Clístenes Bento, página inicial">
+        <img src="../../img/favicon.svg" alt="" width="28" height="28"> Clístenes Bento
+      </a>
+      <nav aria-label="Seções do site"><ul class="menu"><li><a href="../../#sobre">Sobre</a></li><li><a href="../../#projetos">Projetos</a></li><li><a href="../../#jogos">Jogos</a></li><li><a href="../../#palestras">Palestras</a></li><li><a href="../../#cursos">Cursos e vídeos</a></li><li><a href="../../#contato" class="menu-destaque">Contato</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="projeto">
+    <p class="trilha"><a href="../../#projetos">← Todos os projetos</a></p>
+
+    <section class="proj-topo" aria-labelledby="titulo-projeto">
+      <div class="galeria">
+        <a class="galeria-principal" href="img/00.jpg" data-i="0" id="foto-link">
+          <img id="foto" src="img/00.jpg" alt="Render do Girassom v0.4.4, com os quatro botões e o giratório" width="1200" height="1059">
+          <span class="ampliar" aria-hidden="true">Ampliar</span>
+        </a>
+        <p class="galeria-legenda" id="foto-legenda">Render do Girassom v0.4.4, com os quatro botões e o giratório</p>
+        <ul class="miniaturas" aria-label="Fotos do projeto"><li><a class="mini" href="img/00.jpg" data-i="0" aria-label="Foto 1 de 5: Render do Girassom v0.4.4, com os quatro botões e o giratório" aria-current="true"><img src="img/00-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/01.jpg" data-i="1" aria-label="Foto 2 de 5: O Girassom montado, visto de cima"><img src="img/01-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/02.jpg" data-i="2" aria-label="Foto 3 de 5: Botões e anel de luzes acesos"><img src="img/02-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/03.jpg" data-i="3" aria-label="Foto 4 de 5: Montagem na bancada"><img src="img/03-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/04.jpg" data-i="4" aria-label="Foto 5 de 5: A parte de trás, com a eletrônica"><img src="img/04-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li></ul>
+      </div>
+      <div class="proj-info">
+        <p class="selos-proj"><span class="estado estado-dev">Em desenvolvimento</span><span class="selo-proj">versão 0.4.4</span></p>
+        <h1 id="titulo-projeto">Girassom</h1>
+        <p class="subtitulo">Brinquedo de luzes e sons feito na bancada</p>
+        <p class="lead">Brinquedo eletrônico de luz e som que cresce com a criança: quatro botões grandes com face de acrílico que acende, um botão giratório com anel de oito luzes, buzzer com volume limitado e oito jogos, dos 10 meses aos 5 anos. Feito com ESP32, peças impressas em 3D e acrílico cortado a laser. Versão 0.4.4, com CAD, corte a laser, placa, esquema, firmware e manuais abertos no GitHub.</p>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/girassom">Ver no GitHub</a><a class="botao" href="https://cmaker.com.br/projetos/hub/?r=projeto/girassom-brinquedo-de-luzes-e-sons-feito-na-bancada">Ver no Hub CMaker</a></p>
+      </div>
+    </section>
+
+    <div class="proj-corpo">
+      <div class="proj-principal">
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (5)</button></div>
+
+        <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
+          <h2 class="titulo-painel">Sobre o projeto</h2>
+          <div class="texto"><h3 class="sub">Os oito jogos</h3>
+<ul>
+<li><strong>Toca e Brilha</strong> (10 meses +): tudo responde com luz e som, sem regra</li>
+<li><strong>Cadê a Luz?</strong> (18 meses +): apertar o botão que está aceso</li>
+<li><strong>Pianinho</strong> (2 anos +): a luz mostra a próxima nota de três músicas</li>
+<li><strong>Genius</strong> (3 anos +): repetir a sequência que cresce</li>
+<li><strong>Pega-Luz</strong> (4 anos +): apertar antes de apagar, com três vidas</li>
+<li><strong>Roleta</strong> (4 anos +): parar a luz que gira em cima do alvo</li>
+<li><strong>Contar</strong> (4 anos +): apertar tantas vezes quantas luzes acesas</li>
+<li><strong>Cofre</strong> (5 anos +): achar o segredo girando, pelo som e pela luz</li>
+</ul>
+<p>Um menu escondido para os pais escolhe a fase, trava a troca de jogo e ajusta o volume.</p>
+<h3 class="sub">Detalhes técnicos</h3>
+<ul>
+<li>ESP32 DevKit de 30 pinos, firmware em PlatformIO ou Arduino IDE</li>
+<li>Quatro botões com dois LEDs de 5 mm cada e disco de acrílico leitoso de 2 ou 3 mm</li>
+<li>Encoder EC11 com anel de oito LEDs e buzzer passivo com volume limitado</li>
+<li>Bateria 2S de células 18650 com BMS, carregador USB-C e fusível</li>
+<li>Caixa em PETG modelada em OpenSCAD (paramétrica)</li>
+<li>Duas versões de eletrônica: placa de circuito (KiCad) ou fios soldados, cada uma com manual próprio em HTML e PDF</li>
+<li>A versão 0.4.4 já traz correções da primeira montagem</li>
+</ul>
+<h3 class="sub">Licença</h3>
+<p>Firmware e código: MIT. Hardware e documentação: CC BY 4.0.</p></div>
+
+        </section>
+
+        <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
+          <h2 class="titulo-painel">Materiais e equipamentos</h2>
+          <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Referência na placa</th></tr></thead><tbody><tr><td>ESP32 DevKit 30 pinos</td><td>1</td><td>U1</td></tr><tr><td>Chave tatil 12x12x7.3 mm</td><td>4</td><td>SW1-SW4</td></tr><tr><td>LED 5 mm difuso vermelho</td><td>2</td><td>LB1 LC1</td></tr><tr><td>LED 5 mm difuso amarelo</td><td>2</td><td>LB2 LC2</td></tr><tr><td>LED 5 mm difuso verde</td><td>2</td><td>LB3 LC3</td></tr><tr><td>LED 5 mm difuso azul</td><td>2</td><td>LB4 LC4</td></tr><tr><td>LED 3 mm difuso amarelo ou branco quente</td><td>8</td><td>LA1-LA8</td></tr><tr><td>Encoder rotativo EC11 vertical com botao eixo D 20 mm</td><td>1</td><td>ENC1</td></tr><tr><td>Buzzer passivo 12 mm</td><td>1</td><td>BZ1</td></tr><tr><td>Transistor NPN BC337-25 TO-92 (no lugar do S8050)</td><td>1</td><td>Q1</td></tr><tr><td>Diodo 1N4148</td><td>1</td><td>D1</td></tr><tr><td>Resistor 150 ohm 1/4 W</td><td>6</td><td>R1-R3 R19-R21</td></tr><tr><td>Resistor 47 ohm 1/4 W</td><td>2</td><td>R4 R22</td></tr><tr><td>Resistor 220 ohm 1/4 W</td><td>8</td><td>R5-R12</td></tr><tr><td>Resistor 10 k 1/4 W</td><td>2</td><td>R13 R14</td></tr><tr><td>Resistor 100 k 1/4 W</td><td>1</td><td>R15</td></tr><tr><td>Resistor 22 k 1/4 W</td><td>1</td><td>R16</td></tr><tr><td>Resistor 1 k 1/4 W</td><td>1</td><td>R17</td></tr><tr><td>Resistor 100 ohm 1/4 W</td><td>1</td><td>R18</td></tr><tr><td>Capacitor ceramico disco 100 nF 50 V</td><td>1</td><td>C1</td></tr><tr><td>Capacitor eletrolitico 100 uF 35 V 6x11 mm</td><td>1</td><td>C2</td></tr><tr><td>Barra de pinos femea 1x40 passo 2.54 (cortar 2 de 15)</td><td>1</td><td>U1</td></tr><tr><td>Conector XH 3 vias: 2 machos + 2 alojamentos + 10 terminais</td><td>1</td><td>J1</td></tr><tr><td>Placa de circuito impresso 168x120 mm</td><td>1</td><td></td></tr><tr><td>Pack 2S de 18650 soldado a ponto</td><td>1</td><td></td></tr><tr><td>BMS 2S 20 A com balanceamento</td><td>1</td><td></td></tr><tr><td>Carregador step-up 2S USB-C 5 V para 8,4 V 1 A</td><td>1</td><td></td></tr><tr><td>Step-down LM2596 ajustavel HW-411</td><td>1</td><td></td></tr><tr><td>Fusivel de vidro 1 A 5x20 + porta-fusivel de meio de fio</td><td>1</td><td></td></tr><tr><td>Chave gangorra KCD1-101 preta</td><td>1</td><td></td></tr><tr><td>Inserto de latao M3 para plastico (furo 4.2 mm)</td><td>24</td><td></td></tr><tr><td>Parafuso M3 x 16 cabeca cilindrica Allen</td><td>6</td><td></td></tr><tr><td>Parafuso M3 x 8</td><td>10</td><td></td></tr><tr><td>Parafuso M3 x 6</td><td>8</td><td></td></tr><tr><td>Acrilico fundido 2 ou 3 mm para o anel 100x100 mm</td><td>1</td><td></td></tr><tr><td>Acrilico fundido 2 ou 3 mm para os 4 discos 200x50 mm</td><td>1</td><td></td></tr><tr><td>Filamento PETG</td><td>500 g</td><td></td></tr><tr><td>Cabo manga 10 vias 26 AWG (1 m = 10 m de fio colorido)</td><td>1 m</td><td></td></tr><tr><td>Termo-retratil preto 1,6 mm e 2,4 mm</td><td>1 m cada</td><td></td></tr><tr><td>Fita Kapton 10 mm</td><td>1 rolo</td><td></td></tr><tr><td>Abracadeiras pequenas e espuma</td><td></td><td></td></tr><tr><td>Modulo TP4056 micro-USB</td><td>0</td><td></td></tr></tbody></table></div><p class="nota">Lista completa, com observações de compra, no <a href="https://github.com/Hobbies-Prof-Bento/girassom/blob/main/docs/bom.csv">repositório</a>.</p>
+          <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Impressora 3D FDM</li><li>Cortadora Laser CO2</li><li>Estação de Solda</li><li>Multímetro Digital</li><li>Paquímetro</li><li>Alicate de crimpar</li></ul>
+        </section>
+        <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
+          <h2 class="titulo-painel">Galeria</h2>
+          <ul class="grade-fotos"><li><figure><a href="img/00.jpg" data-i="0"><img src="img/00-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Render do Girassom v0.4.4, com os quatro botões e o giratório<span class="tipo">Modelo 3D</span></figcaption></figure></li><li><figure><a href="img/01.jpg" data-i="1"><img src="img/01-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>O Girassom montado, visto de cima<span class="tipo">Protótipo</span></figcaption></figure></li><li><figure><a href="img/02.jpg" data-i="2"><img src="img/02-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Botões e anel de luzes acesos<span class="tipo">Teste</span></figcaption></figure></li><li><figure><a href="img/03.jpg" data-i="3"><img src="img/03-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Montagem na bancada<span class="tipo">Construção</span></figcaption></figure></li><li><figure><a href="img/04.jpg" data-i="4"><img src="img/04-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>A parte de trás, com a eletrônica<span class="tipo">Construção</span></figcaption></figure></li></ul>
+        </section>
+      </div>
+
+      <aside class="proj-lado" aria-label="Ficha técnica">
+        <section class="caixa-lado">
+          <h2>Ficha técnica</h2>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Em andamento</dd></div><div><dt>Versão</dt><dd>0.4.4</dd></div><div><dt>Categoria</dt><dd>Hobista</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Intermediário</dd></div><div><dt>Licença</dt><dd>MIT e CC BY 4.0</dd></div></dl>
+          <h3 class="sub">Tecnologias</h3><ul class="chips"><li>ESP32</li><li>OpenSCAD</li><li>KiCad 7</li><li>PlatformIO</li><li>Arduino IDE</li></ul>
+        </section>
+        <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://github.com/Hobbies-Prof-Bento/girassom">Repositório (CAD, laser, placa, esquema, firmware e manuais)</a></li><li><a href="https://www.instagram.com/hobbies_prof_bento/">Destaque &quot;Girassom&quot; no Instagram</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/girassom-brinquedo-de-luzes-e-sons-feito-na-bancada">Página no Hub CMaker</a></li></ul></section>
+        <section class="caixa-lado">
+          <h2>Equipe</h2>
+          <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+        </section>
+      </aside>
+    </div>
+
+    <nav class="proj-vizinhos" aria-label="Outros projetos"><a class="viz ant" href="../jatai/"><small>Projeto anterior</small>Jataí</a><a class="viz prox" href="../rally-rc/"><small>Próximo projeto</small>RALLY-RC 16</a></nav>
+  </main>
+
+  <dialog class="caixa-foto" id="caixa-foto" aria-label="Foto ampliada">
+    <figure>
+      <img id="caixa-img" src="img/00.jpg" alt="">
+      <figcaption id="caixa-leg"></figcaption>
+    </figure>
+    <div class="caixa-botoes">
+      <button type="button" class="botao" id="caixa-ant">Anterior</button>
+      <button type="button" class="botao" id="caixa-prox">Próxima</button>
+      <button type="button" class="botao botao-principal" id="caixa-fechar">Fechar</button>
+    </div>
+  </dialog>
+
+  <footer class="rodape">
+    <p>Clístenes Grizafis Bento · São José dos Pinhais (PR) · <a href="../../#projetos">Todos os projetos</a></p>
+  </footer>
+  <script>window.FOTOS=[{"src": "img/00.jpg", "leg": "Render do Girassom v0.4.4, com os quatro botões e o giratório", "w": 1200, "h": 1059}, {"src": "img/01.jpg", "leg": "O Girassom montado, visto de cima", "w": 510, "h": 740}, {"src": "img/02.jpg", "leg": "Botões e anel de luzes acesos", "w": 510, "h": 740}, {"src": "img/03.jpg", "leg": "Montagem na bancada", "w": 540, "h": 417}, {"src": "img/04.jpg", "leg": "A parte de trás, com a eletrônica", "w": 300, "h": 560}];</script>
+  <script src="../../js/projeto.js" defer></script>
+</body>
+</html>
