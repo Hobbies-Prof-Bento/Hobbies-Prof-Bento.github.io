@@ -250,3 +250,24 @@ main{max-width:var(--largura); margin:auto; padding:0 20px}
   .viz.prox{text-align:left}
   .bom{font-size:.88rem}
 }
+
+/* álbuns de eventos */
+.pagina-albuns{padding-bottom:48px}
+.pagina-albuns h1{font-size:clamp(1.8rem,3.4vw,2.4rem); margin-top:4px}
+.album-intro{max-width:52em; color:var(--tinta-suave)}
+.album-indice ul{list-style:none; padding:0; margin:18px 0 8px; display:flex; flex-wrap:wrap; gap:8px}
+.album-indice a{display:inline-flex; align-items:center; min-height:40px; padding:6px 12px; border:1px solid var(--borda); border-radius:999px; background:var(--superficie); text-decoration:none; font-weight:600; font-size:.92rem}
+.album-indice span{display:none}
+.album{padding:36px 0 8px; border-top:1px solid var(--borda); margin-top:28px; scroll-margin-top:84px}
+.album-cab{display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 14px}
+.album-cab h2{font-size:clamp(1.25rem,2.4vw,1.55rem); margin:0}
+.album-meta{margin:0; color:var(--tinta-suave); font-weight:600; font-size:.92rem}
+.album-texto{max-width:52em; margin:8px 0 14px}
+.album-grade{list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:10px}
+.album-grade a{display:block; border-radius:10px; overflow:hidden; border:1px solid var(--borda)}
+.album-grade img{width:100%; aspect-ratio:4/3; object-fit:cover; display:block; transition:transform .2s}
+.album-grade a:hover img,.album-grade a:focus-visible img{transform:scale(1.04)}
+.link-album{font-weight:700}
+@media (prefers-reduced-motion:reduce){.album-grade img{transition:none}}
+.oque .link-album,.formacao .link-album{white-space:nowrap; margin-right:.5em}
+.grade-fotos figcaption .link-album{color:var(--tinta); font-size:.84rem}
