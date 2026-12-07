@@ -133,7 +133,7 @@ main{max-width:var(--largura); margin:auto; padding:0 20px}
 .quando{font-size:.85rem; font-weight:700; color:var(--tinta-suave); padding-top:2px}
 @media (max-width:520px){.linha-tempo li{grid-template-columns:1fr; gap:2px}}
 .subtitulo-secao{margin:2.2em 0 .8em; font-size:1.2rem}
-.grade-fotos.fotos-eventos{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.grade-fotos.fotos-eventos{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 
 /* contato e rodapé */
 .contato{padding-bottom:56px}
