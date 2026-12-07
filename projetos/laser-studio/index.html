@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laser Studio MetaBee · Clístenes Bento</title>
+  <meta name="description" content="Aplicativo web gratuito e de código aberto (MIT) que gera caixas, peças e gravações prontas para cortadora a laser. Você informa as medidas, ou responde a…">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Laser Studio MetaBee · Clístenes Bento">
+  <meta property="og:description" content="Aplicativo web gratuito e de código aberto (MIT) que gera caixas, peças e gravações prontas para cortadora a laser. Você informa as medidas, ou responde a…">
+  <meta property="og:image" content="https://hobbies-prof-bento.github.io/projetos/laser-studio/img/00.jpg">
+  <meta property="og:url" content="https://hobbies-prof-bento.github.io/projetos/laser-studio/">
+  <link rel="canonical" href="https://hobbies-prof-bento.github.io/projetos/laser-studio/">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/estilo.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="marca" href="../../" aria-label="Clístenes Bento, página inicial">
+        <img src="../../img/favicon.svg" alt="" width="28" height="28"> Clístenes Bento
+      </a>
+      <nav aria-label="Seções do site"><ul class="menu"><li><a href="../../#sobre">Sobre</a></li><li><a href="../../#projetos">Projetos</a></li><li><a href="../../#jogos">Jogos</a></li><li><a href="../../#palestras">Palestras</a></li><li><a href="../../#cursos">Cursos e vídeos</a></li><li><a href="../../#contato" class="menu-destaque">Contato</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="projeto">
+    <p class="trilha"><a href="../../#projetos">← Todos os projetos</a></p>
+
+    <section class="proj-topo" aria-labelledby="titulo-projeto">
+      <div class="galeria">
+        <a class="galeria-principal" href="img/00.jpg" data-i="0" id="foto-link">
+          <img id="foto" src="img/00.jpg" alt="Do arquivo de corte ao gaveteiro montado: o que o Laser Studio faz" width="1200" height="1059">
+          <span class="ampliar" aria-hidden="true">Ampliar</span>
+        </a>
+        <p class="galeria-legenda" id="foto-legenda">Do arquivo de corte ao gaveteiro montado: o que o Laser Studio faz</p>
+        <ul class="miniaturas" aria-label="Fotos do projeto"><li><a class="mini" href="img/00.jpg" data-i="0" aria-label="Foto 1 de 9: Do arquivo de corte ao gaveteiro montado: o que o Laser Studio faz" aria-current="true"><img src="img/00-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/01.jpg" data-i="1" aria-label="Foto 2 de 9: Gaveteiro de três gavetas na vista 3D, com as peças numeradas"><img src="img/01-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/02.jpg" data-i="2" aria-label="Foto 3 de 9: Vista explodida do gaveteiro, para conferir cada peça antes de cortar"><img src="img/02-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/03.jpg" data-i="3" aria-label="Foto 4 de 9: Aba Medidas: peças do gaveteiro arrumadas na chapa de MDF 3 mm, com a estimativa de chapas e tempo"><img src="img/03-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/04.jpg" data-i="4" aria-label="Foto 5 de 9: Aba Gravar: texto e QR code numa caixa simples, com o logo MetaBee"><img src="img/04-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/05.jpg" data-i="5" aria-label="Foto 6 de 9: Outros tipos: dispensador de resistores, caixa de N lados, caixa com dobradiça, caixa com divisórias, expositor inclinado e engrenagens"><img src="img/05-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/06.jpg" data-i="6" aria-label="Foto 7 de 9: Conversa guiada: o app pergunta tipo e medidas passo a passo, sem IA"><img src="img/06-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/07.jpg" data-i="7" aria-label="Foto 8 de 9: Manual de montagem para imprimir, com resumo, vista 3D e lista de peças"><img src="img/07-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/08.jpg" data-i="8" aria-label="Foto 9 de 9: Como o app funciona, da medida ao arquivo de corte"><img src="img/08-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li></ul>
+      </div>
+      <div class="proj-info">
+        <p class="selos-proj"><span class="estado estado-ok">Disponível</span><span class="selo-proj">versão 1.4</span></p>
+        <h1 id="titulo-projeto">Laser Studio MetaBee</h1>
+        <p class="subtitulo">Gerador de caixas, peças e gravações para cortadora a laser</p>
+        <p class="lead">Aplicativo web gratuito e de código aberto (MIT) que gera caixas, peças e gravações prontas para cortadora a laser. Você informa as medidas, ou responde a uma conversa guiada, e recebe o arquivo de corte em SVG plano ou DXF, com encaixes de dentes e compensação de kerf. Antes de cortar, confere a caixa em 3D, vê a arrumação na chapa e a estimativa de chapas e tempo. Funciona inteiro no navegador, sem instalar nada e sem IA.</p>
+        <p class="acoes"><a class="botao botao-principal" href="https://laser.plataforma-metabee.com.br">Abrir o Laser Studio</a></p>
+      </div>
+    </section>
+
+    <div class="proj-corpo">
+      <div class="proj-principal">
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (9)</button></div>
+
+        <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
+          <h2 class="titulo-painel">Sobre o projeto</h2>
+          <div class="texto"><h3 class="sub">O que dá para fazer</h3>
+<ul>
+<li><strong>Caixas com encaixe de dentes</strong> e compensação de kerf: dispensador de resistores (estilo caixa de lenço), caixa simples, caixa com divisórias, gaveteiro, caixa com dobradiça flexível e caixa de N lados</li>
+<li><strong>Outras peças:</strong> expositor inclinado de balcão, engrenagens e polias (perfil evolvente), etiquetas e chaveiros em série</li>
+<li><strong>Gravação em qualquer peça:</strong> logo, texto com fonte própria (TTF/OTF), QR code e foto pontilhada</li>
+<li><strong>Vista 3D</strong> montada e explodida, com as peças numeradas, e <strong>manual de montagem</strong> para imprimir</li>
+<li><strong>Conferência automática:</strong> monta a caixa em 3D e avisa se alguma peça invade outra ou se sobra buraco</li>
+<li><strong>Estimativa</strong> de chapas, aproveitamento, tempo e custo, a partir de uma biblioteca de materiais</li>
+<li><strong>Arrumação na chapa</strong> com giro de 90° e lote de várias peças</li>
+<li><strong>Conversa guiada:</strong> um roteiro de perguntas, sem IA, para quem prefere responder a preencher campos</li>
+<li><strong>Conversor de SVG:</strong> transforma qualquer SVG em "SVG plano", que abre em softwares de laser que travam com grupos, como o AutoLaser</li>
+</ul>
+<h3 class="sub">Comece pela peça de teste</h3>
+<p>Os valores de kerf, folgas e velocidades que vêm no app são pontos de partida, não medidas da sua máquina. Corte a peça de teste, conte na conversa se ficou justo, frouxo ou se não entrou, e o app ajusta o kerf. Só depois corte a caixa inteira.</p>
+<h3 class="sub">Detalhes técnicos</h3>
+<ul>
+<li>Um arquivo HTML só, em JavaScript; depois de aberto, funciona sem internet</li>
+<li>Saídas: SVG plano (padrão), SVG só com retas e DXF R12 (camadas GRAVAR e CORTAR); preto grava, vermelho corta</li>
+<li>Bibliotecas embutidas: opentype.js e qrcode-generator (MIT)</li>
+<li>Conferências automáticas (montagem 3D, regra do SVG plano e gravações) rodam com Node.js a cada versão</li>
+<li>Publicação estática, com exemplo em Docker e nginx no repositório</li>
+</ul>
+<h3 class="sub">Arquivos</h3>
+<ul>
+<li>Arquivos de corte de exemplo da versão 1.4 (SVG e DXF de cada tipo de caixa e peça, cada um com a sua peça de teste), na pasta <code>laser/</code> do repositório</li>
+<li>Diagrama de como o app funciona</li>
+</ul>
+<h3 class="sub">Licença</h3>
+<p>Código sob licença MIT. O nome e o logo MetaBee são marca da MetaBee e não estão cobertos pela licença.</p></div>
+
+        </section>
+
+        <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
+          <h2 class="titulo-painel">Materiais e equipamentos</h2>
+          <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th><th scope="col">Custo</th></tr></thead><tbody><tr><td>Chapa de MDF</td><td>1 ou mais</td><td>3 mm, tamanho conforme a mesa da cortadora</td><td>Conforme o fornecedor</td></tr><tr><td>Chapa de acrílico (opcional)</td><td>1</td><td>2 mm, já cadastrada na biblioteca de materiais</td><td>Conforme o fornecedor</td></tr><tr><td>Computador com navegador</td><td>1</td><td>Navegador atualizado; funciona sem internet depois de aberto</td><td>Já disponível</td></tr></tbody></table></div>
+          <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Cortadora Laser CO2</li><li>Computador com navegador</li></ul>
+        </section>
+        <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
+          <h2 class="titulo-painel">Galeria</h2>
+          <ul class="grade-fotos"><li><figure><a href="img/00.jpg" data-i="0"><img src="img/00-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Do arquivo de corte ao gaveteiro montado: o que o Laser Studio faz<span class="tipo">Modelo 3D</span></figcaption></figure></li><li><figure><a href="img/01.jpg" data-i="1"><img src="img/01-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Gaveteiro de três gavetas na vista 3D, com as peças numeradas<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/02.jpg" data-i="2"><img src="img/02-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Vista explodida do gaveteiro, para conferir cada peça antes de cortar<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/03.jpg" data-i="3"><img src="img/03-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Aba Medidas: peças do gaveteiro arrumadas na chapa de MDF 3 mm, com a estimativa de chapas e tempo<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/04.jpg" data-i="4"><img src="img/04-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Aba Gravar: texto e QR code numa caixa simples, com o logo MetaBee<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/05.jpg" data-i="5"><img src="img/05-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Outros tipos: dispensador de resistores, caixa de N lados, caixa com dobradiça, caixa com divisórias, expositor inclinado e engrenagens<span class="tipo">Modelo 3D</span></figcaption></figure></li><li><figure><a href="img/06.jpg" data-i="6"><img src="img/06-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Conversa guiada: o app pergunta tipo e medidas passo a passo, sem IA<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/07.jpg" data-i="7"><img src="img/07-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Manual de montagem para imprimir, com resumo, vista 3D e lista de peças<span class="tipo">Print de tela</span></figcaption></figure></li><li><figure><a href="img/08.jpg" data-i="8"><img src="img/08-p.jpg" alt="" width="240" height="180" loading="lazy"><span class="sr">Ampliar: </span></a><figcaption>Como o app funciona, da medida ao arquivo de corte<span class="tipo">Esquema</span></figcaption></figure></li></ul>
+        </section>
+      </div>
+
+      <aside class="proj-lado" aria-label="Ficha técnica">
+        <section class="caixa-lado">
+          <h2>Ficha técnica</h2>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Concluído</dd></div><div><dt>Versão</dt><dd>1.4</dd></div><div><dt>Categoria</dt><dd>Geral</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Iniciante</dd></div><div><dt>Licença</dt><dd>MIT</dd></div></dl>
+          <h3 class="sub">Tecnologias</h3><ul class="chips"><li>JavaScript</li><li>HTML</li><li>SVG</li><li>DXF</li><li>opentype.js</li><li>qrcode-generator</li><li>Node.js</li></ul>
+        </section>
+        <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://laser.plataforma-metabee.com.br">Usar on-line</a></li><li><a href="https://github.com/Hobbies-Prof-Bento/laser-studio">Código-fonte</a></li><li><a href="https://github.com/Hobbies-Prof-Bento/laser-studio#readme">Documentação</a></li></ul></section>
+        <section class="caixa-lado">
+          <h2>Equipe</h2>
+          <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+        </section>
+      </aside>
+    </div>
+
+    <nav class="proj-vizinhos" aria-label="Outros projetos"><a class="viz ant" href="../metabee-lab/"><small>Projeto anterior</small>MetaBee Lab e curso de ROS 2</a><a class="viz prox" href="../jatai/"><small>Próximo projeto</small>Jataí</a></nav>
+  </main>
+
+  <dialog class="caixa-foto" id="caixa-foto" aria-label="Foto ampliada">
+    <figure>
+      <img id="caixa-img" src="img/00.jpg" alt="">
+      <figcaption id="caixa-leg"></figcaption>
+    </figure>
+    <div class="caixa-botoes">
+      <button type="button" class="botao" id="caixa-ant">Anterior</button>
+      <button type="button" class="botao" id="caixa-prox">Próxima</button>
+      <button type="button" class="botao botao-principal" id="caixa-fechar">Fechar</button>
+    </div>
+  </dialog>
+
+  <footer class="rodape">
+    <p>Clístenes Grizafis Bento · São José dos Pinhais (PR) · <a href="../../#projetos">Todos os projetos</a></p>
+  </footer>
+  <script>window.FOTOS=[{"src": "img/00.jpg", "leg": "Do arquivo de corte ao gaveteiro montado: o que o Laser Studio faz", "w": 1200, "h": 1059}, {"src": "img/01.jpg", "leg": "Gaveteiro de três gavetas na vista 3D, com as peças numeradas", "w": 1080, "h": 770}, {"src": "img/02.jpg", "leg": "Vista explodida do gaveteiro, para conferir cada peça antes de cortar", "w": 1080, "h": 770}, {"src": "img/03.jpg", "leg": "Aba Medidas: peças do gaveteiro arrumadas na chapa de MDF 3 mm, com a estimativa de chapas e tempo", "w": 1280, "h": 800}, {"src": "img/04.jpg", "leg": "Aba Gravar: texto e QR code numa caixa simples, com o logo MetaBee", "w": 1280, "h": 800}, {"src": "img/05.jpg", "leg": "Outros tipos: dispensador de resistores, caixa de N lados, caixa com dobradiça, caixa com divisórias, expositor inclinado e engrenagens", "w": 1280, "h": 678}, {"src": "img/06.jpg", "leg": "Conversa guiada: o app pergunta tipo e medidas passo a passo, sem IA", "w": 1280, "h": 800}, {"src": "img/07.jpg", "leg": "Manual de montagem para imprimir, com resumo, vista 3D e lista de peças", "w": 1006, "h": 1280}, {"src": "img/08.jpg", "leg": "Como o app funciona, da medida ao arquivo de corte", "w": 1280, "h": 699}];</script>
+  <script src="../../js/projeto.js" defer></script>
+</body>
+</html>
