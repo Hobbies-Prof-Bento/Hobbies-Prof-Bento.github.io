@@ -28,9 +28,17 @@
       if (j !== null) { e.preventDefault(); abrirAba(j, true); }
     });
   });
+  function abaDoEndereco() {
+    return abas.findIndex(function (a) { return '#' + a.id.replace('aba-', '') === location.hash; });
+  }
   if (abas.length) {
-    var inicial = abas.findIndex(function (a) { return '#' + a.id.replace('aba-', '') === location.hash; });
+    var inicial = abaDoEndereco();
     abrirAba(inicial < 0 ? 0 : inicial);
+    // Links internos para uma aba (ex.: #galeria) abrem a aba e rolam até ela
+    window.addEventListener('hashchange', function () {
+      var k = abaDoEndereco();
+      if (k >= 0) { abrirAba(k, true); abas[k].scrollIntoView({ block: 'start' }); }
+    });
   }
 
   // Galeria do topo: miniaturas trocam a foto principal
