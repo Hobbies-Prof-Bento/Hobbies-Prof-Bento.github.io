@@ -44,16 +44,18 @@
         <h1 id="titulo-projeto">Monstrinho</h1>
         <p class="subtitulo">Animatronic tamagotchi com ESP32, olhos OLED e bracinhos que dançam</p>
         <p class="lead">Bichinho virtual de mesa com cara de Frankenstein: ESP32, dois olhos OLED, som, cabeça que gira, boca que acompanha os sons e bracinhos que dançam. Tem as necessidades de um tamagotchi (fome, humor, energia, higiene e saúde) e cresce de ovo a adulto. É um kit para imprimir, cortar a laser, soldar e montar com um manual ilustrado, com ou sem placa de circuito. Versão 0.1.0, ainda não montada fisicamente.</p>
-        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/animatronic-tamagotchi">Ver no GitHub</a><a class="botao" href="https://cmaker.com.br/projetos/hub/?r=projeto/monstrinho-animatronic-tamagotchi-com-esp32-olhos-oled-e-bracinhos-que-dancam">Ver no Hub CMaker</a></p>
+        <ul class="chips natureza" aria-label="Natureza técnica"><li>Software (SW)</li><li>Hardware / Eletrônica (HW)</li><li>Modelagem / Impressão 3D</li><li>Corte / Gravação a Laser</li><li>Marcenaria / Mecânica</li></ul>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/animatronic-tamagotchi">Ver no GitHub</a><a class="botao" href="#arquivos">Baixar os arquivos</a></p>
       </div>
     </section>
 
     <div class="proj-corpo">
       <div class="proj-principal">
-        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (5)</button></div>
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-arquivos" aria-controls="painel-arquivos" aria-selected="false" tabindex="-1">Esquema e arquivos</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (5)</button></div>
 
         <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
           <h2 class="titulo-painel">Sobre o projeto</h2>
+
           <div class="texto"><h3 class="sub">Detalhes técnicos</h3>
 <ul>
 <li>Movimento: 4 servos SG90 ligados direto no ESP32: cabeça gira ±60°, boca abre até 30° e os dois braços vão de −30° a 120°</li>
@@ -82,11 +84,14 @@
 <p>Firmware, scripts e arquivos OpenSCAD: MIT. Peças, chapas, placa, esquema, manual e imagens: Creative Commons Atribuição 4.0 (CC BY 4.0).</p></div>
 
         </section>
-
         <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
           <h2 class="titulo-painel">Materiais e equipamentos</h2>
           <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th><th scope="col">Custo</th></tr></thead><tbody><tr><td>ESP32 DevKit V1</td><td>1 un</td><td>WROOM-32 30 pinos (fileiras a 25.4 mm)</td><td>R$ 30 (est.)</td></tr><tr><td>Display OLED</td><td>2 un</td><td>SSD1306 0.96in 128x64 I2C 4 pinos (GND VCC SCL SDA)</td><td>R$ 15 cada (est.)</td></tr><tr><td>Amplificador I2S</td><td>1 un</td><td>MAX98357A</td><td>R$ 15 (est.)</td></tr><tr><td>Alto-falante</td><td>1 un</td><td>40 mm 4-8 ohm 2-3 W</td><td>R$ 6 (est.)</td></tr><tr><td>Servo</td><td>4 un</td><td>SG90 com braços (simples e duplo) e parafusos</td><td>R$ 9 cada (est.)</td></tr><tr><td>Bateria</td><td>1 un</td><td>18650 Li-ion 2600-3000 mAh com proteção</td><td>R$ 20 (est.)</td></tr><tr><td>Suporte bateria</td><td>1 un</td><td>1x18650 com fios</td><td>R$ 3 (est.)</td></tr><tr><td>Carregador</td><td>1 un</td><td>TP4056 USB-C com proteção (28x17 mm)</td><td>R$ 4 (est.)</td></tr><tr><td>Boost 5V</td><td>1 un</td><td>MT3608 2A (ajustar 5.1 V)</td><td>R$ 4 (est.)</td></tr><tr><td>Chave liga/desliga</td><td>1 un</td><td>Gangorra KCD11 (recorte 13x19 mm)</td><td>R$ 1,5 (est.)</td></tr><tr><td>Botão</td><td>3 un</td><td>Tátil 12x12x7.3 mm com capa redonda</td><td>R$ 0,8 cada (est.)</td></tr><tr><td>Capacitor</td><td>1 un</td><td>Eletrolítico 1000 uF 10 V (D10 mm)</td><td>R$ 1 (est.)</td></tr><tr><td>Resistor</td><td>2 un</td><td>100k 1/4 W</td><td>R$ 0,1 cada (est.)</td></tr><tr><td>Capacitor</td><td>1 un</td><td>100 nF cerâmico</td><td>R$ 0,1 (est.)</td></tr><tr><td>Fita de cobre adesiva</td><td>1 un</td><td>6 mm x 20 cm</td><td>R$ 3 (est.)</td></tr><tr><td>Cabos</td><td>1 un</td><td>Jumper fêmea-fêmea 20 cm (40 vias)</td><td>R$ 8 (est.)</td></tr><tr><td>PCB placa-mãe</td><td>1 un</td><td>2 camadas 85x56 mm THT; só na versão com PCB</td><td>R$ 6 (est.)</td></tr><tr><td>Barra de pinos fêmea</td><td>1 un</td><td>2.54 mm 1x15 (2) + 1x7 (1); só na versão com PCB</td><td>R$ 3 (est.)</td></tr><tr><td>Barra de pinos macho</td><td>1 un</td><td>2.54 mm 40 vias; só na versão com PCB</td><td>R$ 1 (est.)</td></tr><tr><td>Placa perfurada</td><td>1 un</td><td>5x7 cm; só na versão sem PCB</td><td>R$ 3 (est.)</td></tr><tr><td>Fios</td><td>1 un</td><td>AWG26 silicone 6 cores; só na versão sem PCB</td><td>R$ 8 (est.)</td></tr><tr><td>Termorretrátil</td><td>1 un</td><td>Kit variado</td><td>R$ 3 (est.)</td></tr><tr><td>Parafuso</td><td>20 un</td><td>M2x8 autoatarraxante</td><td>R$ 0,15 cada (est.)</td></tr><tr><td>Parafuso</td><td>4 un</td><td>M2x10 autoatarraxante</td><td>R$ 0,15 cada (est.)</td></tr><tr><td>Parafuso + porca</td><td>6 un</td><td>M3x10</td><td>R$ 0,3 cada (est.)</td></tr><tr><td>Parafuso</td><td>4 un</td><td>M3x6</td><td>R$ 0,2 cada (est.)</td></tr><tr><td>Parafuso</td><td>1 un</td><td>M3x12</td><td>R$ 0,3 (est.)</td></tr><tr><td>Chapa MDF</td><td>0,5 chapa</td><td>3 mm 400x600 mm (uma chapa rende 2 corpos)</td><td>R$ 10 a chapa (est.)</td></tr><tr><td>Chapa acrílico</td><td>1 un</td><td>fumê 3 mm 75x30 mm</td><td>R$ 3 (est.)</td></tr><tr><td>Filamento</td><td>1 un</td><td>PLA verde ~110 g + preto ~25 g + cinza/branco ~40 g</td><td>R$ 18 (est.)</td></tr></tbody></table></div>
           <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Impressora 3D FDM (Bambu Lab P1S)</li><li>Cortadora Laser CO2</li><li>Estação de Solda</li><li>Multímetro Digital</li></ul>
+        </section>
+        <section class="painel" id="painel-arquivos" role="tabpanel" aria-labelledby="aba-arquivos">
+          <h2 class="titulo-painel">Esquema e arquivos</h2>
+          <h3 class="sub">Esquema elétrico</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">PDF</span><span class="arq-info"><b>monstrinho-esquema-eletrico.pdf</b><small>Documento em PDF · 205 KB</small></span><a class="botao botao-pequeno" href="arquivos/monstrinho-esquema-eletrico.pdf" download>Baixar<span class="sr"> monstrinho-esquema-eletrico.pdf</span></a></li></ul><h3 class="sub">Documentação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">PDF</span><span class="arq-info"><b>monstrinho-manual-v0.1.0.pdf</b><small>Documento em PDF · 842 KB</small></span><a class="botao botao-pequeno" href="arquivos/monstrinho-manual-v0.1.0.pdf" download>Baixar<span class="sr"> monstrinho-manual-v0.1.0.pdf</span></a></li></ul><h3 class="sub">Arquivos de fabricação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">ZIP</span><span class="arq-info"><b>monstrinho-v0.1.0-stl-laser-firmware.zip</b><small>Pacote compactado · 356 KB</small></span><a class="botao botao-pequeno" href="arquivos/monstrinho-v0.1.0-stl-laser-firmware.zip" download>Baixar<span class="sr"> monstrinho-v0.1.0-stl-laser-firmware.zip</span></a></li></ul>
         </section>
         <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
           <h2 class="titulo-painel">Galeria</h2>
@@ -97,13 +102,14 @@
       <aside class="proj-lado" aria-label="Ficha técnica">
         <section class="caixa-lado">
           <h2>Ficha técnica</h2>
-          <dl class="ficha"><div><dt>Situação</dt><dd>Em andamento</dd></div><div><dt>Versão</dt><dd>0.1.0</dd></div><div><dt>Categoria</dt><dd>Hobista</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Intermediário</dd></div><div><dt>Licença</dt><dd>MIT</dd></div></dl>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Em andamento</dd></div><div><dt>Versão</dt><dd>0.1.0</dd></div><div><dt>Categoria</dt><dd>Hobista</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Intermediário</dd></div><div><dt>Custo</dt><dd>Cerca de R$ 210 por kit (componentes no varejo, 1 unidade)</dd></div><div><dt>Licença</dt><dd>MIT</dd></div></dl>
           <h3 class="sub">Tecnologias</h3><ul class="chips"><li>ESP32</li><li>PlatformIO</li><li>OpenSCAD</li><li>KiCad 7</li><li>OLED SSD1306</li><li>I2S (MAX98357A)</li></ul>
         </section>
         <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://github.com/Hobbies-Prof-Bento/animatronic-tamagotchi">Repositório com o projeto completo</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/monstrinho-animatronic-tamagotchi-com-esp32-olhos-oled-e-bracinhos-que-dancam">Página no Hub CMaker</a></li></ul></section>
         <section class="caixa-lado">
           <h2>Equipe</h2>
           <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+          <div class="creditos"><p>Clístenes Grizafis Bento (MetaBee).</p></div>
         </section>
       </aside>
     </div>

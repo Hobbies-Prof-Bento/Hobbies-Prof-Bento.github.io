@@ -44,16 +44,18 @@
         <h1 id="titulo-projeto">Laser Studio MetaBee</h1>
         <p class="subtitulo">Gerador de caixas, peças e gravações para cortadora a laser</p>
         <p class="lead">Aplicativo web gratuito e de código aberto (MIT) que gera caixas, peças e gravações prontas para cortadora a laser. Você informa as medidas, ou responde a uma conversa guiada, e recebe o arquivo de corte em SVG plano ou DXF, com encaixes de dentes e compensação de kerf. Antes de cortar, confere a caixa em 3D, vê a arrumação na chapa e a estimativa de chapas e tempo. Funciona inteiro no navegador, sem instalar nada e sem IA.</p>
-        <p class="acoes"><a class="botao botao-principal" href="https://laser.plataforma-metabee.com.br">Abrir o Laser Studio</a></p>
+        <ul class="chips natureza" aria-label="Natureza técnica"><li>Software (SW)</li><li>Corte / Gravação a Laser</li></ul>
+        <p class="acoes"><a class="botao botao-principal" href="https://laser.plataforma-metabee.com.br">Abrir o Laser Studio</a><a class="botao" href="#arquivos">Baixar os arquivos</a></p>
       </div>
     </section>
 
     <div class="proj-corpo">
       <div class="proj-principal">
-        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (9)</button></div>
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-arquivos" aria-controls="painel-arquivos" aria-selected="false" tabindex="-1">Esquema e arquivos</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (9)</button></div>
 
         <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
           <h2 class="titulo-painel">Sobre o projeto</h2>
+
           <div class="texto"><h3 class="sub">O que dá para fazer</h3>
 <ul>
 <li><strong>Caixas com encaixe de dentes</strong> e compensação de kerf: dispensador de resistores (estilo caixa de lenço), caixa simples, caixa com divisórias, gaveteiro, caixa com dobradiça flexível e caixa de N lados</li>
@@ -78,18 +80,21 @@
 </ul>
 <h3 class="sub">Arquivos</h3>
 <ul>
-<li>Arquivos de corte de exemplo da versão 1.4 (SVG e DXF de cada tipo de caixa e peça, cada um com a sua peça de teste), na pasta <code>laser/</code> do repositório</li>
+<li>Arquivos de corte de exemplo da versão 1.4 (SVG e DXF de cada tipo de caixa e peça, cada um com a sua peça de teste)</li>
 <li>Diagrama de como o app funciona</li>
 </ul>
 <h3 class="sub">Licença</h3>
 <p>Código sob licença MIT. O nome e o logo MetaBee são marca da MetaBee e não estão cobertos pela licença.</p></div>
 
         </section>
-
         <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
           <h2 class="titulo-painel">Materiais e equipamentos</h2>
           <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th><th scope="col">Custo</th></tr></thead><tbody><tr><td>Chapa de MDF</td><td>1 ou mais</td><td>3 mm, tamanho conforme a mesa da cortadora</td><td>Conforme o fornecedor</td></tr><tr><td>Chapa de acrílico (opcional)</td><td>1</td><td>2 mm, já cadastrada na biblioteca de materiais</td><td>Conforme o fornecedor</td></tr><tr><td>Computador com navegador</td><td>1</td><td>Navegador atualizado; funciona sem internet depois de aberto</td><td>Já disponível</td></tr></tbody></table></div>
           <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Cortadora Laser CO2</li><li>Computador com navegador</li></ul>
+        </section>
+        <section class="painel" id="painel-arquivos" role="tabpanel" aria-labelledby="aba-arquivos">
+          <h2 class="titulo-painel">Esquema e arquivos</h2>
+          <h3 class="sub">Esquema</h3><figure class="esquema"><a href="arquivos/esquematico-como-funciona.png"><img src="arquivos/esquematico-como-funciona.png" alt="Esquema do projeto Laser Studio MetaBee" loading="lazy"></a><figcaption><a href="arquivos/esquematico-como-funciona.png">Abrir o esquema em tamanho real</a></figcaption></figure><h3 class="sub">Documentação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">WEB</span><span class="arq-info"><b>Código no GitHub: Hobbies-Prof-Bento/laser-studio</b><small>github.com/Hobbies-Prof-Bento/laser-studio#readme</small></span><a class="botao botao-pequeno" href="https://github.com/Hobbies-Prof-Bento/laser-studio#readme">Abrir</a></li></ul><h3 class="sub">Arquivos de fabricação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">ZIP</span><span class="arq-info"><b>laser-studio-exemplos-v1.4.zip</b><small>Pacote compactado · 400 KB</small></span><a class="botao botao-pequeno" href="arquivos/laser-studio-exemplos-v1.4.zip" download>Baixar<span class="sr"> laser-studio-exemplos-v1.4.zip</span></a></li></ul>
         </section>
         <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
           <h2 class="titulo-painel">Galeria</h2>
@@ -100,13 +105,14 @@
       <aside class="proj-lado" aria-label="Ficha técnica">
         <section class="caixa-lado">
           <h2>Ficha técnica</h2>
-          <dl class="ficha"><div><dt>Situação</dt><dd>Concluído</dd></div><div><dt>Versão</dt><dd>1.4</dd></div><div><dt>Categoria</dt><dd>Geral</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Iniciante</dd></div><div><dt>Licença</dt><dd>MIT</dd></div></dl>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Concluído</dd></div><div><dt>Versão</dt><dd>1.4</dd></div><div><dt>Categoria</dt><dd>Geral</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Iniciante</dd></div><div><dt>Tempo</dt><dd>Minutos para gerar o arquivo; o corte depende da máquina</dd></div><div><dt>Custo</dt><dd>App gratuito; o custo é o do material</dd></div><div><dt>Licença</dt><dd>MIT</dd></div></dl>
           <h3 class="sub">Tecnologias</h3><ul class="chips"><li>JavaScript</li><li>HTML</li><li>SVG</li><li>DXF</li><li>opentype.js</li><li>qrcode-generator</li><li>Node.js</li></ul>
         </section>
-        <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://laser.plataforma-metabee.com.br">Usar on-line</a></li><li><a href="https://github.com/Hobbies-Prof-Bento/laser-studio">Código-fonte</a></li><li><a href="https://github.com/Hobbies-Prof-Bento/laser-studio#readme">Documentação</a></li></ul></section>
+        <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://laser.plataforma-metabee.com.br">Usar on-line</a></li><li><a href="https://github.com/Hobbies-Prof-Bento/laser-studio">Código-fonte</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/laser-studio-metabee-gerador-de-caixas-pecas-e-gravacoes-para-cortadora-a-laser">Página no Hub CMaker</a></li></ul></section>
         <section class="caixa-lado">
           <h2>Equipe</h2>
           <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+          <div class="creditos"><p>Clístenes Grizafis Bento (MetaBee)</p></div>
         </section>
       </aside>
     </div>

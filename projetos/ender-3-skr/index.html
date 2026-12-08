@@ -44,16 +44,18 @@
         <h1 id="titulo-projeto">Ender 3 com placa SKR 1.4 Turbo</h1>
         <p class="subtitulo">Firmware pronto e guia passo a passo</p>
         <p class="lead">Para quem trocou a placa de uma Ender 3 comum (sem BLTouch, com um motor no eixo Z e display simples) por uma BigTreeTech SKR 1.4 Turbo com drivers TMC2208. Dá para só gravar o firmware pronto ou ajustar o Marlin às mudanças da sua impressora. O guia está em português e em inglês e tem vídeo mostrando o passo a passo.</p>
-        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/BigTreeTech_SKR1.4_Turbo_TCM2208_ender3">Ver no GitHub</a><a class="botao" href="https://www.youtube.com/watch?v=OS1kGkM-TtE">Assistir ao vídeo</a></p>
+        <ul class="chips natureza" aria-label="Natureza técnica"><li>Software (SW)</li><li>Hardware / Eletrônica (HW)</li><li>Modelagem / Impressão 3D</li></ul>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/BigTreeTech_SKR1.4_Turbo_TCM2208_ender3">Ver no GitHub</a><a class="botao" href="https://www.youtube.com/watch?v=OS1kGkM-TtE">Assistir ao vídeo</a><a class="botao" href="#arquivos">Baixar os arquivos</a></p>
       </div>
     </section>
 
     <div class="proj-corpo">
       <div class="proj-principal">
-        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (5)</button></div>
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-arquivos" aria-controls="painel-arquivos" aria-selected="false" tabindex="-1">Esquema e arquivos</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (5)</button></div>
 
         <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
           <h2 class="titulo-painel">Sobre o projeto</h2>
+
           <div class="texto"><h3 class="sub">Detalhes técnicos</h3>
 <ul>
 <li>Marlin 2.1.2.4 compilado para a BigTreeTech SKR 1.4 Turbo (LPC1769)</li>
@@ -64,13 +66,16 @@
 </ul>
 <h3 class="sub">Licença</h3>
 <p>GPL-3.0, herdada do Marlin.</p></div>
-          <a class="video" href="https://www.youtube.com/watch?v=OS1kGkM-TtE"><img src="img/00-p.jpg" alt="" width="240" height="180"><span class="play" aria-hidden="true"></span><span class="video-txt"><b>Assistir ao vídeo</b><small>Abre no YouTube</small></span></a>
+          <figure class="video-embed" id="video"><div class="video-quadro"><iframe src="https://www.youtube-nocookie.com/embed/OS1kGkM-TtE" title="Vídeo do projeto Ender 3 com placa SKR 1.4 Turbo" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=OS1kGkM-TtE">Abrir o vídeo no YouTube</a></figcaption></figure>
         </section>
-
         <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
           <h2 class="titulo-painel">Materiais e equipamentos</h2>
           <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th></tr></thead><tbody><tr><td>Placa BigTreeTech SKR 1.4 Turbo</td><td>1 un</td><td>Substitui a placa original da Ender 3</td></tr><tr><td>Driver TMC2208 com dissipador</td><td>5 un</td><td>Em modo UART, sem ajuste físico no driver</td></tr><tr><td>Cartão microSD</td><td>1 un</td><td>Para gravar o firmware.bin</td></tr><tr><td>Impressora Creality Ender 3</td><td>1 un</td><td>Com display LCD padrão, sem BLTouch e com um motor no eixo Z</td></tr></tbody></table></div>
           <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Impressora 3D FDM</li><li>Computador com VS Code</li><li>PlatformIO e Auto Build Marlin</li></ul>
+        </section>
+        <section class="painel" id="painel-arquivos" role="tabpanel" aria-labelledby="aba-arquivos">
+          <h2 class="titulo-painel">Esquema e arquivos</h2>
+          <h3 class="sub">Esquema</h3><figure class="esquema"><a href="arquivos/02-mapa-de-conexoes.png"><img src="arquivos/02-mapa-de-conexoes.png" alt="Esquema do projeto Ender 3 com placa SKR 1.4 Turbo" loading="lazy"></a><figcaption><a href="arquivos/02-mapa-de-conexoes.png">Abrir o esquema em tamanho real</a></figcaption></figure><h3 class="sub">Documentação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">WEB</span><span class="arq-info"><b>Código no GitHub: Hobbies-Prof-Bento/BigTreeTech_SKR1.4_Turbo_TCM2208_ender3</b><small>github.com/Hobbies-Prof-Bento/BigTreeTech_SKR1.4_Turbo_TCM2208_ender3</small></span><a class="botao botao-pequeno" href="https://github.com/Hobbies-Prof-Bento/BigTreeTech_SKR1.4_Turbo_TCM2208_ender3">Abrir</a></li></ul><h3 class="sub">Arquivos de fabricação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">ZIP</span><span class="arq-info"><b>firmware-e-configuracao-skr14-ender3.zip</b><small>Pacote compactado · 232 KB</small></span><a class="botao botao-pequeno" href="arquivos/firmware-e-configuracao-skr14-ender3.zip" download>Baixar<span class="sr"> firmware-e-configuracao-skr14-ender3.zip</span></a></li></ul>
         </section>
         <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
           <h2 class="titulo-painel">Galeria</h2>
@@ -88,6 +93,7 @@
         <section class="caixa-lado">
           <h2>Equipe</h2>
           <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+          <div class="creditos"><p>Clístenes Grizafis Bento</p></div>
         </section>
       </aside>
     </div>

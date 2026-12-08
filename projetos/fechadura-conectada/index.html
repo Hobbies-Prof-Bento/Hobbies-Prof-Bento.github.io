@@ -44,16 +44,18 @@
         <h1 id="titulo-projeto">Fechadura conectada</h1>
         <p class="subtitulo">Confira e destranque a porta pelo celular</p>
         <p class="lead">Projeto integrador do 2º período de Engenharia de Software da Faculdade da Indústria de São José dos Pinhais (2020). Uma fechadura com sensor de porta, ligada a um ESP-01 que conversa por MQTT. Pelo app no celular dá para ver se a porta ficou trancada e destrancar quando precisar. O repositório traz o firmware, o app Android e o relatório completo.</p>
-        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/AutomacaoResidencialFechaduraMQTT">Ver no GitHub</a><a class="botao" href="https://cmaker.com.br/projetos/hub/?r=projeto/fechadura-conectada-com-esp-01-e-mqtt-confira-e-destranque-a-porta-pelo-celular">Ver no Hub CMaker</a></p>
+        <ul class="chips natureza" aria-label="Natureza técnica"><li>Software (SW)</li><li>Hardware / Eletrônica (HW)</li></ul>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/AutomacaoResidencialFechaduraMQTT">Ver no GitHub</a><a class="botao" href="#arquivos">Baixar os arquivos</a></p>
       </div>
     </section>
 
     <div class="proj-corpo">
       <div class="proj-principal">
-        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (6)</button></div>
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-arquivos" aria-controls="painel-arquivos" aria-selected="false" tabindex="-1">Esquema e arquivos</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (6)</button></div>
 
         <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
           <h2 class="titulo-painel">Sobre o projeto</h2>
+          <div class="destaques-proj"><div class="destaque-proj"><h3>Apresentado em</h3><p>Trabalho Integrador do 2º período de Engenharia de Software (2020)</p></div></div>
           <div class="texto"><h3 class="sub">Detalhes técnicos</h3>
 <ul>
 <li>ESP-01 (ESP8266) programado pela IDE do Arduino</li>
@@ -64,11 +66,14 @@
 </ul></div>
 
         </section>
-
         <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
           <h2 class="titulo-painel">Materiais e equipamentos</h2>
           <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th></tr></thead><tbody><tr><td>ESP-01 (ESP8266)</td><td>1 un</td><td>Wi-Fi e MQTT, programado pela IDE do Arduino</td></tr><tr><td>Módulo relé 5 V</td><td>1 un</td><td>Ligado ao GPIO2, aciona a trava para destrancar</td></tr><tr><td>Botão (push button)</td><td>1 un</td><td>Faz o papel do sensor de porta, ligado ao pino TX (GPIO1)</td></tr><tr><td>Resistor</td><td>1 un</td><td>Junto ao botão, no circuito do relatório</td></tr><tr><td>Módulo fonte para protoboard</td><td>1 un</td><td>Saídas de 3,3 V para o ESP-01 e 5 V para o relé</td></tr><tr><td>Protoboard</td><td>1 un</td><td>Montagem do protótipo</td></tr><tr><td>Jumpers</td><td>1 kit</td><td>Ligações</td></tr><tr><td>Arduino Uno R3</td><td>1 un</td><td>Usado só para gravar o ESP-01</td></tr></tbody></table></div>
           <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Arduino Uno R3 (gravador do ESP-01)</li><li>Protoboard</li><li>Computador com IDE do Arduino</li><li>Fritzing</li><li>Tinkercad</li></ul>
+        </section>
+        <section class="painel" id="painel-arquivos" role="tabpanel" aria-labelledby="aba-arquivos">
+          <h2 class="titulo-painel">Esquema e arquivos</h2>
+          <h3 class="sub">Esquema</h3><figure class="esquema"><a href="arquivos/esquematico-circuito-esp01.png"><img src="arquivos/esquematico-circuito-esp01.png" alt="Esquema do projeto Fechadura conectada" loading="lazy"></a><figcaption><a href="arquivos/esquematico-circuito-esp01.png">Abrir o esquema em tamanho real</a></figcaption></figure><h3 class="sub">Documentação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">PDF</span><span class="arq-info"><b>relatorio-trabalho-integrador.pdf</b><small>Documento em PDF · 1,2 MB</small></span><a class="botao botao-pequeno" href="arquivos/relatorio-trabalho-integrador.pdf" download>Baixar<span class="sr"> relatorio-trabalho-integrador.pdf</span></a></li></ul><h3 class="sub">Arquivos de fabricação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">INO</span><span class="arq-info"><b>fechadura-esp01-v4.ino</b><small>Código para Arduino · 5 KB</small></span><a class="botao botao-pequeno" href="arquivos/fechadura-esp01-v4.ino" download>Baixar<span class="sr"> fechadura-esp01-v4.ino</span></a></li><li class="arquivo"><span class="arq-ext" aria-hidden="true">ZIP</span><span class="arq-info"><b>app-android-mqttdoor.zip</b><small>Pacote compactado · 113 KB</small></span><a class="botao botao-pequeno" href="arquivos/app-android-mqttdoor.zip" download>Baixar<span class="sr"> app-android-mqttdoor.zip</span></a></li></ul>
         </section>
         <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
           <h2 class="titulo-painel">Galeria</h2>
@@ -85,7 +90,8 @@
         <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://github.com/Hobbies-Prof-Bento/AutomacaoResidencialFechaduraMQTT">Firmware e relatório</a></li><li><a href="https://github.com/Hobbies-Prof-Bento/mqttMobile">App Android</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/fechadura-conectada-com-esp-01-e-mqtt-confira-e-destranque-a-porta-pelo-celular">Página no Hub CMaker</a></li></ul></section>
         <section class="caixa-lado">
           <h2>Equipe</h2>
-          <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li><li><span class="inicial" aria-hidden="true">D</span><span><b>Diego Murilo Sousa da Luz</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">G</span><span><b>Gabriel Rodrigues Carvalho Junior</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">L</span><span><b>Leonardo Pestilo dos Santos</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">L</span><span><b>Luiz Henrique Pereira Isbaes</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">O</span><span><b>Ozeias Mateus Santos Thomaz</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">V</span><span><b>Vitor de Campos Podanoski</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">P</span><span><b>Prof. Me. Rafael Pires Machado</b><small>Orientação</small></span></li></ul>
+          <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li><li><span class="inicial" aria-hidden="true">D</span><span><b>Diego Murilo Sousa da Luz</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">G</span><span><b>Gabriel Rodrigues Carvalho Junior</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">L</span><span><b>Leonardo Pestilo dos Santos</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">L</span><span><b>Luiz Henrique Pereira Isbaes</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">O</span><span><b>Ozeias Mateus Santos Thomaz</b><small>Desenvolvimento</small></span></li><li><span class="inicial" aria-hidden="true">P</span><span><b>Prof. Me. Rafael Pires Machado</b><small>Orientação</small></span></li><li><span class="inicial" aria-hidden="true">V</span><span><b>Vitor de Campos Podanoski</b><small>Desenvolvimento</small></span></li></ul>
+
         </section>
       </aside>
     </div>

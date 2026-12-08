@@ -44,16 +44,18 @@
         <h1 id="titulo-projeto">Keyguard para comunicação alternativa</h1>
         <p class="subtitulo">Placa sob medida para o tablet</p>
         <p class="lead">Placa com um furo sobre cada botão do aplicativo de comunicação alternativa, para quem tem tremor, movimentos involuntários ou pouco controle da mão. Ela guia o dedo e deixa apoiar a mão sem acionar nada. A placa é gerada sob medida a partir das medidas do tablet e de uma captura de tela do app, em acrílico cortado a laser ou impressa em 3D. Guia e ferramentas na versão 0.1, ainda sem teste com usuários.</p>
-        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/keyguard-caa">Guia no GitHub</a><a class="botao" href="https://cmaker.com.br/projetos/hub/?r=projeto/keyguard-para-comunicacao-alternativa-caa-placa-sob-medida-para-o-tablet">Ver no Hub CMaker</a></p>
+        <ul class="chips natureza" aria-label="Natureza técnica"><li>Software (SW)</li><li>Modelagem / Impressão 3D</li><li>Corte / Gravação a Laser</li></ul>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/keyguard-caa">Guia no GitHub</a><a class="botao" href="#arquivos">Baixar os arquivos</a></p>
       </div>
     </section>
 
     <div class="proj-corpo">
       <div class="proj-principal">
-        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (6)</button></div>
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-arquivos" aria-controls="painel-arquivos" aria-selected="false" tabindex="-1">Esquema e arquivos</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (6)</button></div>
 
         <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
           <h2 class="titulo-painel">Sobre o projeto</h2>
+
           <div class="texto"><h3 class="sub">Detalhes técnicos</h3>
 <ul>
 <li>Acrílico de 3 mm cortado a laser ou peça impressa em PETG; espessura entre 3 e 5 mm</li>
@@ -67,11 +69,14 @@
 <p>Guia e arquivos de exemplo: CC BY 4.0.</p></div>
 
         </section>
-
         <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
           <h2 class="titulo-painel">Materiais e equipamentos</h2>
           <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th></tr></thead><tbody><tr><td>Chapa de acrílico de 3 mm</td><td>1 un</td><td>Cortada a laser do tamanho da tela (opção 1)</td></tr><tr><td>Filamento PETG</td><td>1 peça</td><td>Placa impressa com 3 a 5 mm de espessura (opção 2)</td></tr><tr><td>Tablet com app de comunicação alternativa</td><td>1 un</td><td>Exemplo do guia: Samsung Galaxy Tab A9+</td></tr><tr><td>Fita, sanduíche ou encaixe impresso</td><td>1</td><td>Os três jeitos de prender a placa no tablet</td></tr></tbody></table></div>
           <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Cortadora Laser CO2</li><li>Impressora 3D FDM</li></ul>
+        </section>
+        <section class="painel" id="painel-arquivos" role="tabpanel" aria-labelledby="aba-arquivos">
+          <h2 class="titulo-painel">Esquema e arquivos</h2>
+          <h3 class="sub">Esquema</h3><figure class="esquema"><a href="arquivos/02-como-ajuda.png"><img src="arquivos/02-como-ajuda.png" alt="Esquema do projeto Keyguard para comunicação alternativa" loading="lazy"></a><figcaption><a href="arquivos/02-como-ajuda.png">Abrir o esquema em tamanho real</a></figcaption></figure><h3 class="sub">Documentação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">WEB</span><span class="arq-info"><b>Código no GitHub: Hobbies-Prof-Bento/keyguard-caa</b><small>github.com/Hobbies-Prof-Bento/keyguard-caa</small></span><a class="botao botao-pequeno" href="https://github.com/Hobbies-Prof-Bento/keyguard-caa">Abrir</a></li></ul><h3 class="sub">Arquivos de fabricação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">ZIP</span><span class="arq-info"><b>keyguard-caa-exemplos-tab-a9plus.zip</b><small>Pacote compactado · 346 KB</small></span><a class="botao botao-pequeno" href="arquivos/keyguard-caa-exemplos-tab-a9plus.zip" download>Baixar<span class="sr"> keyguard-caa-exemplos-tab-a9plus.zip</span></a></li></ul>
         </section>
         <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
           <h2 class="titulo-painel">Galeria</h2>
@@ -82,13 +87,14 @@
       <aside class="proj-lado" aria-label="Ficha técnica">
         <section class="caixa-lado">
           <h2>Ficha técnica</h2>
-          <dl class="ficha"><div><dt>Situação</dt><dd>Ideia</dd></div><div><dt>Versão</dt><dd>0.1.0</dd></div><div><dt>Categoria</dt><dd>Geral</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Intermediário</dd></div><div><dt>Licença</dt><dd>CC BY 4.0</dd></div></dl>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Ideia / concepção</dd></div><div><dt>Versão</dt><dd>0.1.0</dd></div><div><dt>Categoria</dt><dd>Geral</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Intermediário</dd></div></dl>
           <h3 class="sub">Tecnologias</h3><ul class="chips"><li>Python (shapely, ezdxf, manifold3d)</li><li>SVG</li><li>DXF</li><li>STL</li></ul>
         </section>
         <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://github.com/Hobbies-Prof-Bento/keyguard-caa">Repositório com o guia e os arquivos de exemplo</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/keyguard-para-comunicacao-alternativa-caa-placa-sob-medida-para-o-tablet">Página no Hub CMaker</a></li></ul></section>
         <section class="caixa-lado">
           <h2>Equipe</h2>
           <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+          <div class="creditos"><p>Clístenes Grizafis Bento (MetaBee)</p></div>
         </section>
       </aside>
     </div>

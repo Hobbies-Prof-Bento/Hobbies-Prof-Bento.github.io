@@ -44,16 +44,18 @@
         <h1 id="titulo-projeto">Vacuum form caseira</h1>
         <p class="subtitulo">Termoformadora a vácuo de MDF feita em três versões</p>
         <p class="lead">Máquina de termoformagem a vácuo feita em casa, com estrutura de MDF cortada a laser, resistências tubulares para aquecer a chapa de plástico e um aspirador de pó como fonte de vácuo. Foram três versões até chegar no resultado: a terceira ganhou alavanca e corrediças metálicas para descer o quadro sobre o molde, funcionou e foi premiada. Já formou chapas de PETG e formas de chocolate.</p>
+        <ul class="chips natureza" aria-label="Natureza técnica"><li>Corte / Gravação a Laser</li><li>Marcenaria / Mecânica</li><li>Materiais / Sustentabilidade</li></ul>
         <p class="acoes"><a class="botao botao-principal" href="https://www.youtube.com/watch?v=bahKBK6mcZk">Ver a construção no YouTube</a><a class="botao" href="https://www.youtube.com/watch?v=bahKBK6mcZk">Assistir ao vídeo</a></p>
       </div>
     </section>
 
     <div class="proj-corpo">
       <div class="proj-principal">
-        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (7)</button></div>
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-arquivos" aria-controls="painel-arquivos" aria-selected="false" tabindex="-1">Esquema</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (7)</button></div>
 
         <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
           <h2 class="titulo-painel">Sobre o projeto</h2>
+
           <div class="texto"><h3 class="sub">Como funciona</h3>
 <ol>
 <li>A chapa de plástico (nos testes, PETG) fica presa num quadro</li>
@@ -73,13 +75,16 @@
 <p>A resistência e o plástico ficam muito quentes. Trabalhe com a área ventilada, sem nada inflamável por perto, e mantenha sempre um extintor de incêndio ao alcance, como aparece no vídeo.</p>
 <h3 class="sub">Arquivos</h3>
 <p>Os vetores para corte a laser, os STL e as instruções completas ainda não foram publicados. Aqui estão as fotos de cada versão e o esquema de como a máquina funciona.</p></div>
-          <a class="video" href="https://www.youtube.com/watch?v=bahKBK6mcZk"><img src="img/00-p.jpg" alt="" width="240" height="180"><span class="play" aria-hidden="true"></span><span class="video-txt"><b>Assistir ao vídeo</b><small>Abre no YouTube</small></span></a>
+          <figure class="video-embed" id="video"><div class="video-quadro"><iframe src="https://www.youtube-nocookie.com/embed/bahKBK6mcZk" title="Vídeo do projeto Vacuum form caseira" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=bahKBK6mcZk">Abrir o vídeo no YouTube</a></figcaption></figure>
         </section>
-
         <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
           <h2 class="titulo-painel">Materiais e equipamentos</h2>
           <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th><th scope="col">Custo</th></tr></thead><tbody><tr><td>Chapa de MDF 3 mm</td><td>várias</td><td>estrutura, caixa de aquecimento e mesa de vácuo furada, cortadas a laser</td><td>—</td></tr><tr><td>Resistência tubular blindada</td><td>1 conjunto</td><td>aquece a chapa de plástico</td><td>—</td></tr><tr><td>Aspirador de pó doméstico</td><td>1 un</td><td>fonte de vácuo, ligado à mesa pela mangueira</td><td>—</td></tr><tr><td>Corrediça telescópica metálica</td><td>1 par</td><td>guia a descida do quadro (versão 3)</td><td>—</td></tr><tr><td>Cabo de madeira</td><td>1 un</td><td>alavanca para baixar o quadro (versão 3)</td><td>—</td></tr><tr><td>Grampos de aperto</td><td>alguns</td><td>prendem a chapa no quadro (versões 1 e 2)</td><td>—</td></tr><tr><td>Tomada, fios e caixa elétrica</td><td>1 conjunto</td><td>alimentação das resistências</td><td>—</td></tr><tr><td>Fita aluminizada</td><td>1 rolo</td><td>vedação da mesa de vácuo</td><td>—</td></tr><tr><td>Chapa de PETG</td><td>conforme o uso</td><td>material termoformado nos testes</td><td>—</td></tr><tr><td>Extintor de incêndio</td><td>1 un</td><td>segurança, sempre por perto</td><td>—</td></tr></tbody></table></div>
           <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Cortadora Laser CO2</li><li>Impressora 3D FDM</li><li>Ferramentas manuais</li></ul>
+        </section>
+        <section class="painel" id="painel-arquivos" role="tabpanel" aria-labelledby="aba-arquivos">
+          <h2 class="titulo-painel">Esquema</h2>
+          <h3 class="sub">Esquema</h3><figure class="esquema"><a href="arquivos/esquematico-como-funciona.png"><img src="arquivos/esquematico-como-funciona.png" alt="Esquema do projeto Vacuum form caseira" loading="lazy"></a><figcaption><a href="arquivos/esquematico-como-funciona.png">Abrir o esquema em tamanho real</a></figcaption></figure>
         </section>
         <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
           <h2 class="titulo-painel">Galeria</h2>
@@ -97,6 +102,7 @@
         <section class="caixa-lado">
           <h2>Equipe</h2>
           <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+          <div class="creditos"><p>Clístenes Grizafis Bento.</p></div>
         </section>
       </aside>
     </div>

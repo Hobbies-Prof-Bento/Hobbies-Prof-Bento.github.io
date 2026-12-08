@@ -44,16 +44,18 @@
         <h1 id="titulo-projeto">RALLY-RC 16</h1>
         <p class="subtitulo">Carrinho de rally de controle remoto imprimível, pilotado pelo celular</p>
         <p class="lead">Carrinho de rally de cerca de 25 cm (escala ~1/16) para correr na terra, feito com impressora 3D, corte a laser e eletrônica barata encontrada no Brasil. Usa ESP32 e é pilotado pelo celular, numa página web servida pelo próprio carro, ou por um controle físico montado à parte. Até 5 carros correm juntos, cada um no seu canal de rádio. São 5 versões no mesmo chassi, de R$ 234 a R$ 824, mais o Mirim, um carrinho menor. Versão 0.5.0, ainda não testada em pista.</p>
-        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/rally-rc">Ver no GitHub</a><a class="botao" href="https://cmaker.com.br/projetos/hub/?r=projeto/rally-rc-16-carrinho-de-rally-de-controle-remoto-imprimivel-pilotado-pelo-celular">Ver no Hub CMaker</a></p>
+        <ul class="chips natureza" aria-label="Natureza técnica"><li>Software (SW)</li><li>Hardware / Eletrônica (HW)</li><li>Modelagem / Impressão 3D</li><li>Corte / Gravação a Laser</li><li>Marcenaria / Mecânica</li></ul>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/Hobbies-Prof-Bento/rally-rc">Ver no GitHub</a><a class="botao" href="#arquivos">Baixar os arquivos</a></p>
       </div>
     </section>
 
     <div class="proj-corpo">
       <div class="proj-principal">
-        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (6)</button></div>
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-arquivos" aria-controls="painel-arquivos" aria-selected="false" tabindex="-1">Esquema e arquivos</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (6)</button></div>
 
         <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
           <h2 class="titulo-painel">Sobre o projeto</h2>
+
           <div class="texto"><h3 class="sub">Detalhes técnicos</h3>
 <ul>
 <li>Tamanho: cerca de 249 × 200 mm, entre-eixos de 160 mm, rodas de 80 mm com pneu de TPU com cravos</li>
@@ -81,11 +83,14 @@
 <p>Firmware, scripts e arquivos OpenSCAD: MIT. Peças, chapas, renders, manuais e documentação: Creative Commons Atribuição 4.0 (CC BY 4.0).</p></div>
 
         </section>
-
         <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
           <h2 class="titulo-painel">Materiais e equipamentos</h2>
           <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th><th scope="col">Custo</th></tr></thead><tbody><tr><td>ESP32 DevKit V1</td><td>1 un</td><td>WROOM-32</td><td>R$ 35</td></tr><tr><td>Ponte H MX1508</td><td>1 un</td><td>2 canais, aciona os 2 motores</td><td>R$ 10</td></tr><tr><td>Regulador MP1584</td><td>1 un</td><td>ajustado para 5,5 V (servo e ESP32)</td><td>R$ 7</td></tr><tr><td>Servo MG90S</td><td>1 un</td><td>engrenagem metálica, direção (com adaptador impresso)</td><td>R$ 21</td></tr><tr><td>Motor TT amarelo 1:48</td><td>2 un</td><td>3 a 6 V, um por roda traseira</td><td>R$ 14</td></tr><tr><td>Bateria 18650</td><td>2 un</td><td>2500 mAh, alta descarga</td><td>R$ 54</td></tr><tr><td>Suporte 2x18650 em série</td><td>1 un</td><td>com fios</td><td>R$ 17</td></tr><tr><td>Chave KCD1-101</td><td>1 un</td><td>retangular</td><td>R$ 2</td></tr><tr><td>Fusível, capacitores, resistores e fios</td><td>1 kit</td><td>fusível mini + porta-fusível, 1000 uF, 470 uF, 3x 100 nF, 100k/33k, fio de silicone, jumpers, termorretrátil</td><td>R$ 43 (est.)</td></tr><tr><td>Parafusos, porcas e arruelas</td><td>1 kit</td><td>M3 e M4 (lista completa no doc 01)</td><td>R$ 25 (est.)</td></tr><tr><td>Compensado</td><td>2 chapas</td><td>4 mm 230x125 mm (chassi) e 3 mm 150x95 mm (deck)</td><td>R$ 10 (est.)</td></tr><tr><td>Filamento PETG</td><td>~315 g</td><td>peças estruturais, rodas e carroceria</td><td>R$ 18</td></tr><tr><td>Filamento TPU 95A</td><td>~175 g</td><td>4 pneus e 2 para-choques</td><td>R$ 23</td></tr><tr><td>Velcro, abraçadeiras e grampos</td><td>1 kit</td><td>prender bateria, módulos e carroceria</td><td>R$ 15 (est.)</td></tr></tbody></table></div>
           <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Impressora 3D FDM (Bambu Lab P1S)</li><li>Cortadora Laser CO2</li><li>Estação de Solda</li><li>Multímetro Digital</li></ul>
+        </section>
+        <section class="painel" id="painel-arquivos" role="tabpanel" aria-labelledby="aba-arquivos">
+          <h2 class="titulo-painel">Esquema e arquivos</h2>
+          <h3 class="sub">Esquema</h3><figure class="esquema"><a href="arquivos/rally-rc-ligacoes-do-carro.png"><img src="arquivos/rally-rc-ligacoes-do-carro.png" alt="Esquema do projeto RALLY-RC 16" loading="lazy"></a><figcaption><a href="arquivos/rally-rc-ligacoes-do-carro.png">Abrir o esquema em tamanho real</a></figcaption></figure><h3 class="sub">Documentação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">PDF</span><span class="arq-info"><b>rally-rc-manual-de-montagem-v0.4.0.pdf</b><small>Documento em PDF · 1,4 MB</small></span><a class="botao botao-pequeno" href="arquivos/rally-rc-manual-de-montagem-v0.4.0.pdf" download>Baixar<span class="sr"> rally-rc-manual-de-montagem-v0.4.0.pdf</span></a></li></ul><h3 class="sub">Arquivos de fabricação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">ZIP</span><span class="arq-info"><b>rally-rc-v0.5.0-stl-laser-firmware.zip</b><small>Pacote compactado · 1,2 MB</small></span><a class="botao botao-pequeno" href="arquivos/rally-rc-v0.5.0-stl-laser-firmware.zip" download>Baixar<span class="sr"> rally-rc-v0.5.0-stl-laser-firmware.zip</span></a></li></ul>
         </section>
         <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
           <h2 class="titulo-painel">Galeria</h2>
@@ -96,13 +101,14 @@
       <aside class="proj-lado" aria-label="Ficha técnica">
         <section class="caixa-lado">
           <h2>Ficha técnica</h2>
-          <dl class="ficha"><div><dt>Situação</dt><dd>Em andamento</dd></div><div><dt>Versão</dt><dd>0.5.0</dd></div><div><dt>Categoria</dt><dd>Hobista</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Intermediário</dd></div><div><dt>Licença</dt><dd>MIT</dd></div></dl>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Em andamento</dd></div><div><dt>Versão</dt><dd>0.5.0</dd></div><div><dt>Categoria</dt><dd>Hobista</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Intermediário</dd></div><div><dt>Custo</dt><dd>R$ 294 (Super econômico; de R$ 234 a R$ 824 conforme a versão)</dd></div><div><dt>Licença</dt><dd>MIT</dd></div></dl>
           <h3 class="sub">Tecnologias</h3><ul class="chips"><li>ESP32</li><li>ESP-NOW</li><li>Wi-Fi</li><li>OpenSCAD</li><li>impressão 3D</li><li>corte a laser</li></ul>
         </section>
         <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://github.com/Hobbies-Prof-Bento/rally-rc">Repositório com o projeto completo (OpenSCAD, firmware, documentação)</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/rally-rc-16-carrinho-de-rally-de-controle-remoto-imprimivel-pilotado-pelo-celular">Página no Hub CMaker</a></li></ul></section>
         <section class="caixa-lado">
           <h2>Equipe</h2>
           <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+          <div class="creditos"><p>Clístenes Grizafis Bento (MetaBee).</p></div>
         </section>
       </aside>
     </div>

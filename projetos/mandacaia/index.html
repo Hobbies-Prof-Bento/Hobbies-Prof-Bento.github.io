@@ -44,16 +44,18 @@
         <h1 id="titulo-projeto">Mandaçaia</h1>
         <p class="subtitulo">Robô omnidirecional com rodas mecanum para aprender ROS</p>
         <p class="lead">Robô de estudo com rodas mecanum, que anda em qualquer direção sem precisar girar. Foi feito para aprender ROS e ROS 2 na prática: teleoperação, simulação no Gazebo e leitura de IMU, LiDAR e câmera. As peças do robô foram impressas aqui no Espaço CMaker. O repositório traz os modelos 3D, o código do microcontrolador, os pacotes ROS e uma playlist no YouTube com 11 vídeos, da montagem à instalação do LiDAR no Raspberry Pi.</p>
-        <p class="acoes"><a class="botao botao-principal" href="https://github.com/GrupoMetaBee/mandacaia">Ver no GitHub</a><a class="botao" href="https://www.youtube.com/watch?v=DP9SVczDPhQ">Assistir ao vídeo</a></p>
+        <ul class="chips natureza" aria-label="Natureza técnica"><li>Software (SW)</li><li>Hardware / Eletrônica (HW)</li><li>Modelagem / Impressão 3D</li><li>Marcenaria / Mecânica</li></ul>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/GrupoMetaBee/mandacaia">Ver no GitHub</a><a class="botao" href="https://www.youtube.com/watch?v=DP9SVczDPhQ">Assistir ao vídeo</a><a class="botao" href="#arquivos">Baixar os arquivos</a></p>
       </div>
     </section>
 
     <div class="proj-corpo">
       <div class="proj-principal">
-        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (4)</button></div>
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-arquivos" aria-controls="painel-arquivos" aria-selected="false" tabindex="-1">Esquema e arquivos</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (4)</button></div>
 
         <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
           <h2 class="titulo-painel">Sobre o projeto</h2>
+          <div class="destaques-proj"><div class="destaque-proj"><h3>Apresentado em</h3><p>Desafio de melhorias para estudantes do 3º período de Engenharia Mecatrônica e de Produção da UniSenai PR (2025)</p></div></div>
           <div class="texto"><h3 class="sub">Detalhes técnicos</h3>
 <ul>
 <li>Rodas mecanum (movimento omnidirecional)</li>
@@ -63,13 +65,16 @@
 <li>Modelo 3D da base em Blender (.blend e .dae)</li>
 <li>Simulação no Gazebo e visualização no RViz</li>
 </ul></div>
-          <a class="video" href="https://www.youtube.com/watch?v=DP9SVczDPhQ"><img src="img/00-p.jpg" alt="" width="240" height="180"><span class="play" aria-hidden="true"></span><span class="video-txt"><b>Assistir ao vídeo</b><small>Abre no YouTube</small></span></a>
+          <figure class="video-embed" id="video"><div class="video-quadro"><iframe src="https://www.youtube-nocookie.com/embed/DP9SVczDPhQ" title="Vídeo do projeto Mandaçaia" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=DP9SVczDPhQ">Abrir o vídeo no YouTube</a></figcaption></figure>
         </section>
-
         <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
           <h2 class="titulo-painel">Materiais e equipamentos</h2>
-          <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th></tr></thead><tbody><tr><td>Arduino com CNC Shield</td><td>1 conjunto</td><td>Controla os 4 motores pelos eixos X, Y, Z e A (firmware com AccelStepper)</td></tr><tr><td>Motor de passo</td><td>4 un</td><td>Um por roda, configurado com 800 passos por volta</td></tr><tr><td>Driver de motor de passo</td><td>4 un</td><td>Encaixados no CNC Shield</td></tr><tr><td>Roda mecanum</td><td>4 un</td><td>80 mm de diâmetro (raio de 40 mm no firmware)</td></tr><tr><td>Raspberry Pi</td><td>1 un</td><td>Roda o ROS e lê os sensores</td></tr><tr><td>IMU MPU-6050</td><td>1 un</td><td>Ligada ao Raspberry Pi</td></tr><tr><td>LiDAR</td><td>1 un</td><td>Ligado ao Raspberry Pi</td></tr><tr><td>Peças impressas em 3D</td><td>1 conjunto</td><td>Base e suportes, impressas no Espaço CMaker</td></tr></tbody></table></div>
+          <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th></tr></thead><tbody><tr><td>Arduino com CNC Shield</td><td>1 conjunto</td><td>Controla os 4 motores pelos eixos X, Y, Z e A (firmware com AccelStepper)</td></tr><tr><td>Motor de passo</td><td>4 un</td><td>Um por roda, configurado com 800 passos por volta</td></tr><tr><td>Driver de motor de passo</td><td>4 un</td><td>Encaixados no CNC Shield</td></tr><tr><td>Roda mecanum</td><td>4 un</td><td>80 mm de diâmetro (raio de 40 mm no firmware)</td></tr><tr><td>Raspberry Pi</td><td>1 un</td><td>Roda o ROS e lê os sensores</td></tr><tr><td>IMU MPU-6050</td><td>1 un</td><td>Ligada ao Raspberry Pi por I2C</td></tr><tr><td>LiDAR ROBOTIS LDS-01</td><td>1 un</td><td>Ligado ao Raspberry Pi por USB (driver hls_lfcd_lds_driver)</td></tr><tr><td>Peças impressas em 3D</td><td>1 conjunto</td><td>Base e suportes, impressas no Espaço CMaker</td></tr></tbody></table></div>
           <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Impressora 3D FDM</li><li>Arduino / ESP32</li><li>Computador com Ubuntu e ROS</li><li>Blender</li></ul>
+        </section>
+        <section class="painel" id="painel-arquivos" role="tabpanel" aria-labelledby="aba-arquivos">
+          <h2 class="titulo-painel">Esquema e arquivos</h2>
+          <h3 class="sub">Esquema</h3><figure class="esquema"><a href="arquivos/esquematico-arquitetura-mandacaia.png"><img src="arquivos/esquematico-arquitetura-mandacaia.png" alt="Esquema do projeto Mandaçaia" loading="lazy"></a><figcaption><a href="arquivos/esquematico-arquitetura-mandacaia.png">Abrir o esquema em tamanho real</a></figcaption></figure><h3 class="sub">Documentação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">WEB</span><span class="arq-info"><b>Código no GitHub: GrupoMetaBee/mandacaia</b><small>github.com/GrupoMetaBee/mandacaia</small></span><a class="botao botao-pequeno" href="https://github.com/GrupoMetaBee/mandacaia">Abrir</a></li></ul><h3 class="sub">Arquivos de fabricação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">ZIP</span><span class="arq-info"><b>mandacaia-firmware-e-modelo-3d.zip</b><small>Pacote compactado · 515 KB</small></span><a class="botao botao-pequeno" href="arquivos/mandacaia-firmware-e-modelo-3d.zip" download>Baixar<span class="sr"> mandacaia-firmware-e-modelo-3d.zip</span></a></li></ul>
         </section>
         <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
           <h2 class="titulo-painel">Galeria</h2>
@@ -87,6 +92,7 @@
         <section class="caixa-lado">
           <h2>Equipe</h2>
           <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+          <div class="creditos"><p>Clístenes Grizafis Bento (MetaBee)</p></div>
         </section>
       </aside>
     </div>

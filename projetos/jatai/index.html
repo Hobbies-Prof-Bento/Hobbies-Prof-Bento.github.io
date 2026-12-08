@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jataí · Clístenes Bento</title>
-  <meta name="description" content="Robô móvel autônomo (AMR) de tração diferencial em formato hexagonal, inspirado no logo da MetaBee: 450 mm entre faces e 513 mm de ponta a ponta. Está em…">
+  <meta name="description" content="Robô móvel autônomo de tração diferencial em formato hexagonal, em construção na MetaBee. Cada lado tem um balancim que liga a roda de tração ao rodízio…">
   <meta name="theme-color" content="#1a1a2e">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Jataí · Clístenes Bento">
-  <meta property="og:description" content="Robô móvel autônomo (AMR) de tração diferencial em formato hexagonal, inspirado no logo da MetaBee: 450 mm entre faces e 513 mm de ponta a ponta. Está em…">
+  <meta property="og:description" content="Robô móvel autônomo de tração diferencial em formato hexagonal, em construção na MetaBee. Cada lado tem um balancim que liga a roda de tração ao rodízio…">
   <meta property="og:image" content="https://hobbies-prof-bento.github.io/projetos/jatai/img/00.jpg">
   <meta property="og:url" content="https://hobbies-prof-bento.github.io/projetos/jatai/">
   <link rel="canonical" href="https://hobbies-prof-bento.github.io/projetos/jatai/">
@@ -40,21 +40,25 @@
         <ul class="miniaturas" aria-label="Fotos do projeto"><li><a class="mini" href="img/00.jpg" data-i="0" aria-label="Foto 1 de 6: Render do Jataí montado, versão Pro" aria-current="true"><img src="img/00-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/01.jpg" data-i="1" aria-label="Foto 2 de 6: Como o robô é organizado, em blocos"><img src="img/01-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/02.jpg" data-i="2" aria-label="Foto 3 de 6: O balancim de cada lado e as versões Pro e Low cost"><img src="img/02-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/03.jpg" data-i="3" aria-label="Foto 4 de 6: Vista explodida do CAD"><img src="img/03-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/04.jpg" data-i="4" aria-label="Foto 5 de 6: Balancim com o motor, a roda e o rodízio"><img src="img/04-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li><li><a class="mini" href="img/05.jpg" data-i="5" aria-label="Foto 6 de 6: Vista lateral sem as chapas"><img src="img/05-p.jpg" alt="" width="120" height="90" loading="lazy"></a></li></ul>
       </div>
       <div class="proj-info">
-        <p class="selos-proj"><span class="estado estado-dev">Em desenvolvimento</span><span class="selo-proj">versão 1.0.0</span></p>
+        <p class="selos-proj"><span class="estado estado-dev">Em desenvolvimento</span></p>
         <h1 id="titulo-projeto">Jataí</h1>
         <p class="subtitulo">Robô diferencial com suspensão de balancim, com CAD aberto</p>
-        <p class="lead">Robô móvel autônomo (AMR) de tração diferencial em formato hexagonal, inspirado no logo da MetaBee: 450 mm entre faces e 513 mm de ponta a ponta. Está em construção. A parte mecânica (CAD) é aberta; eletrônica, firmware e software ficam fechados por enquanto.</p>
-        <p class="acoes"><a class="botao botao-principal" href="https://github.com/GrupoMetaBee/jatai">Ver o CAD no GitHub</a><a class="botao" href="https://cmaker.com.br/projetos/hub/?r=projeto/jatai-robo-diferencial-com-suspensao-de-balancim-com-cad-aberto">Ver no Hub CMaker</a></p>
+        <p class="lead">Robô móvel autônomo de tração diferencial em formato hexagonal, em construção na MetaBee. Cada lado tem um balancim que liga a roda de tração ao rodízio da frente. É modular: cada parte tem o seu microcontrolador, ligado por rede CAN a um computador com ROS 2, e usa LiDAR, IMU e ultrassônicos. As peças são impressas em 3D e cortadas a laser, e o CAD paramétrico está aberto no GitHub.</p>
+        <ul class="chips natureza" aria-label="Natureza técnica"><li>Software (SW)</li><li>Hardware / Eletrônica (HW)</li><li>Modelagem / Impressão 3D</li><li>Corte / Gravação a Laser</li><li>Marcenaria / Mecânica</li></ul>
+        <p class="acoes"><a class="botao botao-principal" href="https://github.com/GrupoMetaBee/jatai">Ver o CAD no GitHub</a><a class="botao" href="#arquivos">Baixar os arquivos</a></p>
       </div>
     </section>
 
     <div class="proj-corpo">
       <div class="proj-principal">
-        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (6)</button></div>
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-arquivos" aria-controls="painel-arquivos" aria-selected="false" tabindex="-1">Esquema e arquivos</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (6)</button></div>
 
         <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
           <h2 class="titulo-painel">Sobre o projeto</h2>
-          <div class="texto"><h3 class="sub">Como funciona</h3>
+
+          <div class="texto"><h3 class="sub">Sobre o projeto</h3>
+<p>Robô móvel autônomo (AMR) de tração diferencial em formato hexagonal, inspirado no logo da MetaBee: 450 mm entre faces e 513 mm de ponta a ponta. Está em construção. A parte mecânica (CAD) é aberta; eletrônica, firmware e software ficam fechados por enquanto.</p>
+<h3 class="sub">Como funciona</h3>
 <ul>
 <li>Suspensão de balancim em cada lado: a roda de tração fica atrás do pivô e o rodízio na frente; o braço gira num parafuso M8 com dois rolamentos 608 e uma mola empurra a roda contra o chão</li>
 <li>Rodízios traseiros fixos</li>
@@ -76,11 +80,14 @@
 <p>Scripts: MIT. Modelos e desenhos: CC BY 4.0.</p></div>
 
         </section>
-
         <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
           <h2 class="titulo-painel">Materiais e equipamentos</h2>
           <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th></tr></thead><tbody><tr><td>Chapa de MDF 6 mm</td><td>2 decks em 4 metades + talas</td><td>Decks hexagonais, cortados a laser</td></tr><tr><td>Chapa de MDF 3 mm</td><td>6 paredes</td><td>Paredes da caixa</td></tr><tr><td>Chapa de acrílico 3 mm</td><td>conforme sensores</td><td>Placas adaptadoras dos sensores</td></tr><tr><td>Filamento ABS</td><td>conforme peças</td><td>Braço, garfo do pivô, cubo, postes e peças que levam carga ou esquentam</td></tr><tr><td>Filamento PLA</td><td>conforme peças</td><td>Berços, canaletas e suportes de sensores</td></tr><tr><td>Rolamento 608</td><td>4 un</td><td>Dois por pivô do balancim</td></tr><tr><td>Parafuso M8</td><td>2 un</td><td>Eixo do pivô de cada balancim</td></tr><tr><td>Mola de compressão</td><td>2 un</td><td>Fio 1,2 mm, diâmetro externo 14 mm, livre 38 a 40 mm</td></tr><tr><td>Rodízio Schioppa GL 210 BP</td><td>4 un</td><td>2 nos balancins e 2 fixos atrás</td></tr><tr><td>Motor de vidro elétrico 12 V</td><td>2 un</td><td>Tração, com pinhão de 8 dentes</td></tr><tr><td>Roda impressa de 125 mm com pneu</td><td>2 un</td><td>Uma por lado</td></tr></tbody></table></div>
           <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Impressora 3D FDM (Bambu Lab P1S)</li><li>Cortadora Laser CO2 600 x 400 mm</li><li>Estação de Solda</li><li>Multímetro Digital</li></ul>
+        </section>
+        <section class="painel" id="painel-arquivos" role="tabpanel" aria-labelledby="aba-arquivos">
+          <h2 class="titulo-painel">Esquema e arquivos</h2>
+          <h3 class="sub">Esquema</h3><figure class="esquema"><a href="arquivos/01-como-o-jatai-e-organizado.png"><img src="arquivos/01-como-o-jatai-e-organizado.png" alt="Esquema do projeto Jataí" loading="lazy"></a><figcaption><a href="arquivos/01-como-o-jatai-e-organizado.png">Abrir o esquema em tamanho real</a></figcaption></figure><h3 class="sub">Documentação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">WEB</span><span class="arq-info"><b>Código no GitHub: GrupoMetaBee/jatai</b><small>github.com/GrupoMetaBee/jatai</small></span><a class="botao botao-pequeno" href="https://github.com/GrupoMetaBee/jatai">Abrir</a></li></ul><h3 class="sub">Arquivos de fabricação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">ZIP</span><span class="arq-info"><b>jatai-cad-chapas-dxf-e-scripts.zip</b><small>Pacote compactado · 191 KB</small></span><a class="botao botao-pequeno" href="arquivos/jatai-cad-chapas-dxf-e-scripts.zip" download>Baixar<span class="sr"> jatai-cad-chapas-dxf-e-scripts.zip</span></a></li></ul>
         </section>
         <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
           <h2 class="titulo-painel">Galeria</h2>
@@ -91,13 +98,14 @@
       <aside class="proj-lado" aria-label="Ficha técnica">
         <section class="caixa-lado">
           <h2>Ficha técnica</h2>
-          <dl class="ficha"><div><dt>Situação</dt><dd>Em andamento</dd></div><div><dt>Versão</dt><dd>1.0.0</dd></div><div><dt>Categoria</dt><dd>Pós-graduação</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Avançado</dd></div><div><dt>Licença</dt><dd>MIT e CC BY 4.0 (CAD)</dd></div></dl>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Em andamento</dd></div><div><dt>Categoria</dt><dd>Pos Graduação</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Avançado</dd></div><div><dt>Licença</dt><dd>MIT</dd></div></dl>
           <h3 class="sub">Tecnologias</h3><ul class="chips"><li>ROS 2 Jazzy</li><li>Gazebo Harmonic</li><li>ESP32</li><li>CAN</li><li>CadQuery</li><li>impressão 3D</li><li>corte a laser</li></ul>
         </section>
         <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://github.com/GrupoMetaBee/jatai">CAD aberto (STL, DXF, STEP e scripts)</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/jatai-robo-diferencial-com-suspensao-de-balancim-com-cad-aberto">Página no Hub CMaker</a></li></ul></section>
         <section class="caixa-lado">
           <h2>Equipe</h2>
           <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+          <div class="creditos"><p>Clístenes Grizafis Bento (MetaBee)</p></div>
         </section>
       </aside>
     </div>

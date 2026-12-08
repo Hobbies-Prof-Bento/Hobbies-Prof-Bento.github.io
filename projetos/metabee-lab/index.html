@@ -44,16 +44,18 @@
         <h1 id="titulo-projeto">MetaBee Lab e curso de ROS 2</h1>
         <p class="subtitulo">Laboratório de ROS 2 no navegador, com curso de robótica móvel</p>
         <p class="lead">Laboratório online de robótica com ROS 2 Humble que roda direto no navegador, sem instalar nada. Cada aluno tem login próprio e encontra quatro terminais, editor de código, um visualizador no estilo RViz e o simulador SimulaBee. Junto vem o curso de robótica móvel da MetaBee, com 16 módulos: 4 de nivelamento (Linux, Python e C++) e 12 de robótica, até a navegação autônoma com SLAM, AMCL e Nav2.</p>
+        <ul class="chips natureza" aria-label="Natureza técnica"><li>Software (SW)</li></ul>
         <p class="acoes"><a class="botao botao-principal" href="https://lab.plataforma-metabee.com.br">Abrir o laboratório</a><a class="botao" href="https://www.youtube.com/watch?v=2xNlvILXcco">Assistir ao vídeo</a></p>
       </div>
     </section>
 
     <div class="proj-corpo">
       <div class="proj-principal">
-        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (5)</button></div>
+        <div class="abas" role="tablist" aria-label="Informações do projeto"><button type="button" role="tab" id="aba-sobre" aria-controls="painel-sobre" aria-selected="true">Sobre</button><button type="button" role="tab" id="aba-materiais" aria-controls="painel-materiais" aria-selected="false" tabindex="-1">Materiais</button><button type="button" role="tab" id="aba-arquivos" aria-controls="painel-arquivos" aria-selected="false" tabindex="-1">Esquema e arquivos</button><button type="button" role="tab" id="aba-galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria (5)</button></div>
 
         <section class="painel" id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre">
           <h2 class="titulo-painel">Sobre o projeto</h2>
+
           <div class="texto"><h3 class="sub">O que tem no laboratório</h3>
 <ul>
 <li>Mundo real (simulador SimulaBee): o robô, as paredes e o alvo, com tempo, colisões e bateria</li>
@@ -75,13 +77,16 @@
 <li>16 módulos: 4 de nivelamento (Linux, Python e C++) e 12 de robótica, do básico até a navegação autônoma</li>
 <li>Aulas em texto e imagem, sem videoaulas, praticadas no próprio laboratório</li>
 </ul></div>
-          <a class="video" href="https://www.youtube.com/watch?v=2xNlvILXcco"><img src="img/00-p.jpg" alt="" width="240" height="180"><span class="play" aria-hidden="true"></span><span class="video-txt"><b>Assistir ao vídeo</b><small>Abre no YouTube</small></span></a>
+          <figure class="video-embed" id="video"><div class="video-quadro"><iframe src="https://www.youtube-nocookie.com/embed/2xNlvILXcco" title="Vídeo do projeto MetaBee Lab e curso de ROS 2" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=2xNlvILXcco">Abrir o vídeo no YouTube</a></figcaption></figure>
         </section>
-
         <section class="painel" id="painel-materiais" role="tabpanel" aria-labelledby="aba-materiais">
           <h2 class="titulo-painel">Materiais e equipamentos</h2>
           <div class="rolagem"><table class="bom"><thead><tr><th scope="col">Item</th><th scope="col">Qtd.</th><th scope="col">Especificação</th><th scope="col">Custo</th></tr></thead><tbody><tr><td>Computador com navegador</td><td>1</td><td>Não precisa instalar o ROS 2</td><td>—</td></tr><tr><td>Conexão com a internet</td><td>1</td><td>—</td><td>—</td></tr><tr><td>Acesso ao curso e ao laboratório</td><td>1</td><td>Login individual</td><td>Consultar a MetaBee</td></tr></tbody></table></div>
           <h3 class="sub">Equipamentos usados</h3><ul class="chips"><li>Computador com navegador e acesso à internet</li></ul>
+        </section>
+        <section class="painel" id="painel-arquivos" role="tabpanel" aria-labelledby="aba-arquivos">
+          <h2 class="titulo-painel">Esquema e arquivos</h2>
+          <h3 class="sub">Esquema</h3><figure class="esquema"><a href="arquivos/esquematico-metabee-lab.png"><img src="arquivos/esquematico-metabee-lab.png" alt="Esquema do projeto MetaBee Lab e curso de ROS 2" loading="lazy"></a><figcaption><a href="arquivos/esquematico-metabee-lab.png">Abrir o esquema em tamanho real</a></figcaption></figure><h3 class="sub">Documentação</h3><ul class="arquivos"><li class="arquivo"><span class="arq-ext" aria-hidden="true">WEB</span><span class="arq-info"><b>Documentação on-line</b><small>lab.plataforma-metabee.com.br</small></span><a class="botao botao-pequeno" href="https://lab.plataforma-metabee.com.br">Abrir</a></li></ul>
         </section>
         <section class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
           <h2 class="titulo-painel">Galeria</h2>
@@ -92,13 +97,14 @@
       <aside class="proj-lado" aria-label="Ficha técnica">
         <section class="caixa-lado">
           <h2>Ficha técnica</h2>
-          <dl class="ficha"><div><dt>Situação</dt><dd>Concluído</dd></div><div><dt>Categoria</dt><dd>Empresa / Negócio</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Iniciante</dd></div></dl>
+          <dl class="ficha"><div><dt>Situação</dt><dd>Concluído</dd></div><div><dt>Categoria</dt><dd>Empresa/Negócio</dd></div><div><dt>Instituição</dt><dd>MetaBee</dd></div><div><dt>Dificuldade</dt><dd>Iniciante</dd></div><div><dt>Licença</dt><dd>Proprietário</dd></div></dl>
           <h3 class="sub">Tecnologias</h3><ul class="chips"><li>ROS 2 Humble</li><li>Nav2</li><li>SLAM</li><li>AMCL</li><li>simulador SimulaBee</li><li>navegador web</li></ul>
         </section>
         <section class="caixa-lado"><h2>Links do projeto</h2><ul class="lista-links"><li><a href="https://lab.plataforma-metabee.com.br">Laboratório</a></li><li><a href="https://www.youtube.com/watch?v=2xNlvILXcco">Vídeo do laboratório</a></li><li><a href="https://www.youtube.com/watch?v=SSdob6uewDM">Vídeo do curso</a></li><li><a href="https://cmaker.com.br/projetos/hub/?r=projeto/metabee-lab-laboratorio-de-ros-2-no-navegador-com-curso-de-robotica-movel">Página no Hub CMaker</a></li></ul></section>
         <section class="caixa-lado">
           <h2>Equipe</h2>
           <ul class="equipe"><li><span class="inicial" aria-hidden="true">C</span><span><b>Clístenes Grizafis Bento</b><small>Líder</small></span></li></ul>
+          <div class="creditos"><p>Clístenes Grizafis Bento, MetaBee Inovação e Robótica.</p></div>
         </section>
       </aside>
     </div>
